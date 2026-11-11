@@ -1,0 +1,13 @@
+{
+  "name": "Pars Academy – آکادمی پارس",
+  "short_name": "Pars Academy",
+  "description": "Multi-course interactive reading and learning",
+  "start_url": "./index.html#/home",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f6fb",
+  "theme_color": "#0b3a6b",
+  "icons": [
+    {"src": "icons/logo.jpg", "sizes": "1264x1264", "type": "image/jpeg", "purpose": "any"}
+  ]
+}

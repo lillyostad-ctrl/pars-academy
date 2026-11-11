@@ -1,0 +1,385 @@
+import { STR } from './i18n.js';
+
+const BUILTIN = ['data/pmbok8.json'];
+const KEY = 'pars-learn:v1';
+const STEPS = ['project', 'read', 'match', 'quiz'];
+const PASS = 0.7;
+const def = { lang: 'fa', library: [], progress: {}, custom: [], notes: {}, bm: {}, last: null };
+let S;
+try { S = { ...def, ...JSON.parse(localStorage.getItem(KEY) || '{}') }; } catch { S = { ...def }; }
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} };
+
+let BOOKS = [];
+let game = null, Q = null, toast = '';
+
+/* ---------- helpers ---------- */
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const t = k => STR[S.lang][k] ?? k;
+const L = o => (o == null ? '' : typeof o === 'string' ? o : o[S.lang] ?? o.en ?? Object.values(o)[0] ?? '');
+const nf = n => Number(n).toLocaleString(S.lang === 'fa' ? 'fa-IR' : 'en-US');
+const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const book = id => BOOKS.find(b => b.id === id);
+const chap = (b, id) => b?.chapters.find(c => c.id === id);
+
+const hasC = (c, k) => !c ? false : k === 'match' ? c.terms.length > 0 : k === 'quiz' ? c.quiz.length > 0 : true;
+const P = {
+  get: (b, c) => S.progress[b]?.[c] || {},
+  set(b, c, key, val) { ((S.progress[b] ||= {})[c] ||= {})[key] = val; save(); },
+  done: (b, c, k) => !!S.progress[b]?.[c]?.[k]?.done,
+  req: (b, c) => { const ch = chap(book(b), c); return STEPS.filter(k => hasC(ch, k)); },
+  chPct(b, c) { const r = P.req(b, c); return r.length ? Math.round(r.filter(k => P.done(b, c, k)).length / r.length * 100) : 0; },
+  chDone: (b, c) => { const r = P.req(b, c); return r.length > 0 && r.every(k => P.done(b, c, k)); },
+  bookDone: bk => bk.chapters.filter(c => P.chDone(bk.id, c.id)).length,
+  bookPct: bk => bk.chapters.length ? Math.round(P.bookDone(bk) / bk.chapters.length * 100) : 0,
+  chOpen: (bk, c) => c.dependsOn.every(d => P.chDone(bk.id, d)),
+  nextStep: (b, c) => P.req(b, c).find(k => !P.done(b, c, k)) || null,
+  examOpen: bk => P.bookDone(bk) === bk.chapters.length,
+};
+
+const I = {
+  logo: '<img src="icons/logo.jpg" alt="">',
+  search: '<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>',
+  bell: '<svg viewBox="0 0 24 24"><path d="M6 8a6 6 0 0112 0c0 7 3 9 3 9H3s3-2 3-9M10 21h4"/></svg>',
+  user: '<svg viewBox="0 0 24 24" style="fill:#444;stroke:none"><circle cx="12" cy="8" r="4.5"/><path d="M3.5 21c.8-4.5 4.4-6 8.5-6s7.700 1.500 8.500 6z"/></svg>',
+  home: '<svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v10h-6v-6H9v6H3z"/></svg>',
+  learn: '<svg viewBox="0 0 24 24"><path d="M2 5h7a3 3 0 013 3v13a2 2 0 00-2-2H2zM22 5h-7a3 3 0 00-3 3v13a2 2 0 012-2h8z"/></svg>',
+  cat: '<svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="1.500"/><rect x="13" y="3" width="8" height="8" rx="1.500"/><rect x="3" y="13" width="8" height="8" rx="1.500"/><rect x="13" y="13" width="8" height="8" rx="1.500"/></svg>',
+  play: '<svg viewBox="0 0 24 24" style="fill:currentColor"><path d="M7 4l13 8-13 8z"/></svg>',
+  lock: '<svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></svg>',
+  check: '<svg viewBox="0 0 24 24"><path d="M5 12.500l4.500 4.500L19 7"/></svg>',
+  arrow: '<svg viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></svg>',
+  mark: '<svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg>',
+  menu: '<svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>',
+  list: '<svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>',
+  doc: '<svg viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 13h6M9 17h6"/></svg>',
+  project: '<svg class="big" viewBox="0 0 48 48"><circle cx="22" cy="26" r="16"/><circle cx="22" cy="26" r="10"/><circle cx="22" cy="26" r="3.500"/><path d="M24 24l14-14M34 6l1 5 5 1"/></svg>',
+  read: '<svg class="big" viewBox="0 0 48 48"><path d="M4 10h13a5 5 0 015 5v24a4 4 0 00-4-4H4zM44 10H31a5 5 0 00-5 5v24a4 4 0 014-4h14z"/></svg>',
+  match: '<svg class="big" viewBox="0 0 48 48"><rect x="4" y="12" width="40" height="24" rx="12"/><path d="M15 20v8M11 24h8M32 21h.1M37 27h.1"/></svg>',
+  quiz: '<svg class="big" viewBox="0 0 48 48"><rect x="8" y="8" width="32" height="34" rx="4"/><path d="M17 6h14v6H17zM15 22l3 3 5-6M27 22h7M15 33l3 3 5-6M27 33h7"/></svg>',
+  folder: '<svg viewBox="0 0 24 24"><path d="M3 6a2 2 0 012-2h5l2 2h7a2 2 0 012 2v10a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg>',
+  note: '<svg viewBox="0 0 24 24"><path d="M5 3h10l4 4v14H5z"/><path d="M9 12h6M9 16h6"/></svg>',
+};
+
+/* ---------- data ---------- */
+function validPack(p) {
+  return p && typeof p.id === 'string' && p.title && Array.isArray(p.chapters) && p.chapters.length &&
+    p.chapters.every(c => c.id && c.title && Array.isArray(c.read) && Array.isArray(c.terms) && Array.isArray(c.quiz));
+}
+async function loadBooks() {
+  const out = [];
+  for (const u of BUILTIN) { try { const r = await fetch(u); if (r.ok) out.push(await r.json()); } catch {} }
+  BOOKS = [...out, ...S.custom.filter(validPack)].map(b => ({ parts: [], ...b, chapters: b.chapters.map(c => ({ dependsOn: [], part: 0, ...c })) }));
+}
+
+/* ---------- shell ---------- */
+const route = () => { const p = (location.hash.replace(/^#\/?/, '') || 'home').split('/').map(decodeURIComponent); return p; };
+const go = h => { location.hash = h; };
+
+function shell(active, body) {
+  const nav = [['home', t('home'), I.home], ['learn', t('learning'), I.learn], ['catalog', t('catalog'), I.cat]];
+  return `
+  <header class="top">
+    <a class="logo" href="#/home">${I.logo}<span><b>${S.lang === 'fa' ? 'آکادمی <i>پارس</i>' : 'Pars <i>Academy</i>'}</b><small>${t('tagline')}</small></span></a>
+    <nav class="nav">${nav.map(([k, l]) => `<a href="#/${k}" class="${active === k ? 'on' : ''}">${l}</a>`).join('')}</nav>
+    <form class="search" data-a="search" role="search">${I.search}<input name="q" placeholder="${esc(t('search'))}" aria-label="${esc(t('search'))}"></form>
+    <span class="spacer"></span>
+    <button class="ibtn lang" data-a="lang" aria-label="Language">${t('lang')}</button>
+    <button class="ibtn bell" aria-label="Notifications">${I.bell}</button>
+    <button class="ibtn" aria-label="Profile">${I.user}</button>
+  </header>
+  <main>${body}</main>
+  <nav class="tabs">${nav.map(([k, l, ic]) => `<a href="#/${k}" class="${active === k ? 'on' : ''}">${ic}<span>${l}</span></a>`).join('')}</nav>`;
+}
+
+function render() {
+  document.documentElement.lang = S.lang;
+  document.documentElement.dir = S.lang === 'fa' ? 'rtl' : 'ltr';
+  const r = route();
+  let html;
+  if (r[0] === 'learn') html = shell('learn', learnView(r[1], r[2], r[3]));
+  else if (r[0] === 'catalog') html = shell('catalog', catalogView());
+  else if (r[0] === 'search') html = shell('catalog', searchView(r[1] || ''));
+  else html = shell('home', homeView());
+  if (html == null) return;
+  const app = document.getElementById('app');
+  const keep = document.querySelector('.side')?.scrollTop;
+  app.innerHTML = html;
+  if (keep) document.querySelector('.side') && (document.querySelector('.side').scrollTop = keep);
+  if (toast) { const el = document.createElement('div'); el.className = 'note good'; el.textContent = toast; document.querySelector('main')?.prepend(el); toast = ''; }
+}
+
+/* ---------- home / catalog ---------- */
+function cover(b) { return `<div class="cover" style="background:${esc(b.color || '#0e4a85')}">${esc(L(b.title)).slice(0, 28)}</div>`; }
+function bookCard(b) {
+  const mine = S.library.includes(b.id);
+  return `<article class="card bk">${cover(b)}<div class="info"><h3 dir="auto">${esc(L(b.title))}</h3>
+    <span class="mute">${nf(b.chapters.length)} ${t('chapters')}${mine ? ' · ' + nf(P.bookPct(b)) + '%' : ''}</span>
+    ${mine ? `<a class="btn" href="#/learn/${b.id}">${t('open')}</a>` : `<button class="btn" data-a="add" data-id="${b.id}">${t('add')}</button>`}</div></article>`;
+}
+function importBtn() { return `<label class="btn ghost" style="cursor:pointer">${t('importPack')}<input type="file" accept="application/json,.json" data-a="import" hidden></label>`; }
+
+function homeView() {
+  const mine = BOOKS.filter(b => S.library.includes(b.id));
+  const avail = BOOKS.filter(b => !S.library.includes(b.id));
+  const last = S.last && book(S.last.b) && chap(book(S.last.b), S.last.c) ? S.last : null;
+  return `
+  <section class="card welcome"><h1>${t('welcome')} 👋</h1><p class="mute">${t('welcomeSub')}</p>
+    ${last ? `<a class="btn" href="#/learn/${last.b}/${last.c}">${t('continue')} <span class="flip">${I.play}</span></a>` : ''}</section>
+  <h2 class="sec">${t('myCourses')}</h2>
+  ${mine.length ? `<div class="grid">${mine.map(bookCard).join('')}</div>` : `<div class="card empty">${t('emptyLib')}</div>`}
+  <h2 class="sec">${t('addCourse')}</h2>
+  <div class="grid">${avail.map(bookCard).join('')}</div>
+  ${avail.length ? '' : `<p class="mute">${t('allAdded')}</p>`}
+  <p>${importBtn()}</p>`;
+}
+function catalogView() {
+  return `<h2 class="sec" style="margin-top:0">${t('catalog')}</h2><div class="grid">${BOOKS.map(bookCard).join('')}</div><p>${importBtn()}</p>`;
+}
+function searchView(q) {
+  const n = q.toLowerCase();
+  const hits = [];
+  BOOKS.forEach(b => {
+    if (L(b.title).toLowerCase().includes(n)) hits.push({ b, title: L(b.title), sub: t('catalog') });
+    b.chapters.forEach(c => {
+      const hay = [L(c.title), L(c.summary), ...c.terms.map(x => L(x.t) + ' ' + L(x.d))].join(' ').toLowerCase();
+      if (hay.includes(n)) hits.push({ b, c, title: L(c.title), sub: L(b.title) });
+    });
+  });
+  return `<h2 class="sec" style="margin-top:0">${t('results')} “${esc(q)}”</h2><div class="card">${hits.length ? hits.map(h =>
+    `<a class="hit-row" href="#/${S.library.includes(h.b.id) ? 'learn/' + h.b.id + (h.c ? '/' + h.c.id : '') : 'catalog'}"><b>${esc(h.title)}</b><br><span class="mute">${esc(h.sub)}</span></a>`).join('') : `<div class="empty">${t('noResults')}</div>`}</div>`;
+}
+
+/* ---------- learn ---------- */
+function learnView(bid, cid, step) {
+  if (!bid) {
+    const mine = BOOKS.filter(b => S.library.includes(b.id));
+    return `<h2 class="sec" style="margin-top:0">${t('learning')}</h2>${mine.length ? `<div class="grid">${mine.map(bookCard).join('')}</div>` : `<div class="card empty">${t('emptyLib')}<br><br><a class="btn" href="#/home">${t('addCourse')}</a></div>`}`;
+  }
+  const bk = book(bid);
+  if (!bk) { go('#/learn'); return null; }
+  if (!S.library.includes(bid)) { S.library.push(bid); save(); }
+  if (cid === 'exam') return learnLayout(bk, null, examView(bk));
+  if (!cid) {
+    const c = bk.chapters.find(c => P.chOpen(bk, c) && !P.chDone(bid, c.id)) || bk.chapters[0];
+    location.replace(`#/learn/${bid}/${c.id}`); return null;
+  }
+  const c = chap(bk, cid);
+  if (!c) { go(`#/learn/${bid}`); return null; }
+  if (!P.chOpen(bk, c)) { toast = t('locked2'); location.replace(`#/learn/${bid}`); return null; }
+  S.last = { b: bid, c: cid }; save();
+  let main;
+  if (step && STEPS.includes(step)) {
+    const k = STEPS.indexOf(step);
+    if (STEPS.slice(0, k).some(s => hasC(c, s) && !P.done(bid, cid, s))) { location.replace(`#/learn/${bid}/${cid}`); return null; }
+    main = stepView(bk, c, step);
+  } else main = chapterView(bk, c);
+  return learnLayout(bk, c, main);
+}
+
+function learnLayout(bk, cur, main) {
+  const list = bk.chapters.map(c => {
+    const done = P.chDone(bk.id, c.id), lock = !P.chOpen(bk, c);
+    return `<li><a href="#/learn/${bk.id}/${c.id}" class="${cur?.id === c.id ? 'on' : ''} ${lock ? 'lock' : ''}" data-a="closeDrawer">
+      <span style="color:var(--blue)">${I.play}</span><span>${t('chapter')} ${nf(bk.chapters.indexOf(c) + 1)}: <bdi>${esc(L(c.title))}</bdi></span>
+      <span class="st">${done ? `<span class="ok">${I.check}</span>` : lock ? I.lock : ''}</span></a></li>`;
+  }).join('');
+  const open = P.examOpen(bk);
+  return `<div class="learn">
+    <aside class="card side" id="side">
+      <div class="bookhead">${cover(bk)}<div style="flex:1"><h2 dir="auto">${esc(L(bk.title))}</h2>
+        <div class="rowsb"><span>${nf(P.bookDone(bk))} ${t('of')} ${nf(bk.chapters.length)} ${t('chapters')}</span><span>${nf(P.bookPct(bk))}%</span></div>
+        <div class="bar"><i style="width:${P.bookPct(bk)}%"></i></div></div></div>
+      <div class="sidetitle">${I.list}<span>${t('courseContent')}</span></div>
+      <ul class="chl">${list}</ul>
+      <div class="card exam"><ul class="chl" style="padding:4px"><li><a href="#/learn/${bk.id}/exam" class="${open ? '' : 'lock'} ${cur ? '' : 'on'}" data-a="closeDrawer">${I.quiz.replace('class="big"', 'style="width:22px;height:22px"')}<span>${t('finalExam')}</span><span class="st">${open ? (S.progress[bk.id]?._exam?.done ? `<span class="ok">${I.check}</span>` : '') : I.lock}</span></a></li></ul></div>
+    </aside>
+    <section>${main}</section></div>`;
+}
+
+function spineHtml(bk, c) {
+  const groups = {};
+  bk.chapters.forEach((x, i) => (groups[x.part ?? 0] ||= []).push([x, i]));
+  return Object.keys(groups).map(pi => `<div class="part"><small>${t('part')} ${nf(+pi + 1)}${bk.parts[pi] ? ' · ' + esc(L(bk.parts[pi])) : ''}</small>
+    <div class="pips">${groups[pi].map(([x, i]) => `<a class="pip ${x.id === c.id ? 'cur' : P.chDone(bk.id, x.id) ? 'done' : ''}" href="#/learn/${bk.id}/${x.id}" title="${t('chapter')} ${nf(i + 1)}: ${esc(L(x.title))}"></a>`).join('')}</div></div>`).join('');
+}
+
+function chapterView(bk, c) {
+  const idx = bk.chapters.indexOf(c) + 1, pct = P.chPct(bk.id, c.id), next = P.nextStep(bk.id, c.id);
+  const bm = !!S.bm[bk.id + '/' + c.id];
+  const base = `#/learn/${bk.id}/${c.id}/`;
+  const deps = c.dependsOn.map(d => chap(bk, d)).filter(Boolean);
+  const first = P.nextStep(bk.id, c.id);
+  const cards = STEPS.map((k, i) => {
+    const done = P.done(bk.id, c.id, k), avail = STEPS.slice(0, i).every(s => !hasC(c, s) || P.done(bk.id, c.id, s));
+    const isNext = k === first;
+    const btn = !hasC(c, k) ? `<span class="btn lockb">${t('comingSoon')}</span>` : done ? `<a class="btn ghost" href="${base}${k}">${t('review')}</a>`
+      : avail ? `<a class="btn" href="${base}${k}">${I.play} ${t('start')}</a>`
+      : `<span class="btn lockb">${I.lock} ${t('locked')}</span>`;
+    return `<div class="card step ${isNext ? 'next' : ''} ${done ? 'done' : ''}">${I[k]}<h3>${i + 1}. ${t('s_' + k)}</h3><p>${t('d_' + k)}</p>${btn}</div>${i < 3 ? `<div class="arrow">${I.arrow}</div>` : ''}`;
+  }).join('');
+  const stepper = STEPS.map(k => `<div class="sp ${hasC(c, k) ? '' : 'na'} ${P.done(bk.id, c.id, k) ? 'done' : k === first ? 'cur' : ''}"><i>${P.done(bk.id, c.id, k) ? I.check : ''}</i>${t('t_' + k)}</div>`).join('');
+  return `
+  <div class="hero">
+    <div class="hbtns"><button class="btn white menu" data-a="drawer">${I.menu} ${t('chaptersBtn')}</button>
+      ${next ? `<a class="btn white" href="${base}${next}">${t('continue')} <span class="flip">${I.play}</span></a>` : ''}
+      <button class="btn sq ${bm ? 'on' : ''}" data-a="bm" aria-label="${t('bookmark')}">${I.mark}</button></div>
+    <div class="eyebrow">${t('chapter')} ${nf(idx)}</div>
+    <h1 dir="auto">${esc(L(c.title))}</h1><p dir="auto">${esc(L(c.summary))}</p>
+    <div class="hprog"><div class="bar"><i style="width:${pct}%"></i></div><span>${nf(pct)}% ${t('complete')}</span></div>
+  </div>
+  <div class="meta">
+    <div class="card"><h4>${t('spine')}</h4><div class="spine">${spineHtml(bk, c)}</div></div>
+    <div class="card"><h4>${t('deps')}</h4>${deps.length ? `<div class="chips">${deps.map(d => `<a class="chip ${P.chDone(bk.id, d.id) ? 'done' : ''}" href="#/learn/${bk.id}/${d.id}">${t('chapter')} ${nf(bk.chapters.indexOf(d) + 1)}: <bdi>${esc(L(d.title))}</bdi></a>`).join('')}</div>` : `<span class="mute">${t('noDeps')}</span>`}</div>
+  </div>
+  <div class="steps">${cards}</div>
+  <div class="bottom">
+    <div class="card"><h3>${t('progress')}</h3><div class="stepper">${stepper}</div></div>
+    <div class="card"><h3>${I.folder.replace('<svg', '<svg style="vertical-align:-4px;margin-inline-end:8px"')}${t('resources')}</h3>
+      <div class="res"><span class="off">${I.doc} ${t('pdf')}</span><button data-a="terms">${I.doc} ${t('terms')}</button><button data-a="notes">${I.note} ${t('notes')}</button></div></div>
+  </div>`;
+}
+
+/* ---------- steps ---------- */
+function stepShell(bk, c, step, inner) {
+  return `<div class="card page"><a class="crumb" href="#/learn/${bk.id}/${c.id}">${I.arrow.replace('<svg', '<svg class="bk"')}${t('back')} · ${t('chapter')} ${nf(bk.chapters.indexOf(c) + 1)}: <bdi>${esc(L(c.title))}</bdi></a>
+  <h2>${t('s_' + step)}</h2>${inner}</div>`;
+}
+function nextBtn(bk, c, step) {
+  const n = P.nextStep(bk.id, c.id);
+  return n ? `<a class="btn" href="#/learn/${bk.id}/${c.id}/${n}">${t('next')} <span class="flip">${I.arrow.replace('<svg', '<svg style="width:18px"')}</span></a>`
+    : `<a class="btn" href="#/learn/${bk.id}/${c.id}">${t('complete')} ✓</a>`;
+}
+
+function stepView(bk, c, step) {
+  const done = P.done(bk.id, c.id, step);
+  if (!hasC(c, step)) return stepShell(bk, c, step, `<div class="note">${t('comingSoon')}</div>`);
+  if (step === 'project') {
+    const old = P.get(bk.id, c.id).project?.text || '';
+    return stepShell(bk, c, step, `<p class="q" dir="auto">${esc(L(c.project))}</p>
+      <textarea id="proj" placeholder="${esc(t('yourAnswer'))}">${esc(old)}</textarea>
+      <div id="msg"></div>
+      <div class="actions"><button class="btn" data-a="saveProject">${t('saveComplete')}</button>${done ? nextBtn(bk, c, step) : ''}</div>`);
+  }
+  if (step === 'read') {
+    return stepShell(bk, c, step, `<div class="read">${c.read.map(s => `<h3 dir="auto">${esc(L(s.h))}</h3>${(Array.isArray(s.p) ? s.p : [L(s.p)]).map(x => `<p dir="auto">${esc(x)}</p>`).join('')}`).join('')}</div>
+      <div class="actions">${done ? `<span class="note good" style="margin:0">${t('readDone')}</span>${nextBtn(bk, c, step)}` : `<button class="btn" data-a="markRead">${t('markRead')}</button>`}</div>`);
+  }
+  if (step === 'match') {
+    const terms = c.terms.slice(0, 6);
+    if (!game || game.key !== bk.id + c.id) game = { key: bk.id + c.id, L: shuffle(terms.map((_, i) => i)), R: shuffle(terms.map((_, i) => i)), sel: null, hit: new Set(), bad: null, miss: 0 };
+    const win = game.hit.size === terms.length;
+    if (win && !done) P.set(bk.id, c.id, 'match', { done: true, mistakes: game.miss });
+    const cell = (side, i) => {
+      const cls = game.hit.has(i) ? 'hit' : (side === 'l' && game.sel === i ? 'sel' : '') + (game.bad === side + i ? ' bad' : '');
+      const txt = side === 'l' ? L(terms[i].t) : L(terms[i].d);
+      return `<button class="mi ${cls}" data-a="pick" data-side="${side}" data-i="${i}">${esc(txt)}</button>`;
+    };
+    const rows = game.L.map((li, r) => cell('l', li) + cell('r', game.R[r])).join('');
+    return stepShell(bk, c, step, `<p class="mute">${t('matchHelp')} · ${t('mistakes')}: ${nf(game.miss)}</p><div class="match">${rows}</div>
+      ${win ? `<div class="note good">${t('matchWin')}</div><div class="actions">${nextBtn(bk, c, step)}</div>` : ''}`);
+  }
+  // quiz
+  return quizView(bk, c, c.quiz, bk.id + c.id, e => stepShell(bk, c, 'quiz', e), (score, ok) => { if (ok) P.set(bk.id, c.id, 'quiz', { done: true, score }); }, () => nextBtn(bk, c, 'quiz'));
+}
+
+function quizView(bk, c, qs, key, wrap, onFinish, afterBtn) {
+  if (!Q || Q.key !== key) Q = { key, qs, i: 0, picked: null, checked: false, score: 0, fin: false };
+  if (Q.fin) {
+    const pct = Q.score / Q.qs.length, ok = pct >= PASS;
+    return wrap(`<div style="text-align:center;padding:20px 0"><div class="count">${t('score')}</div><div class="score">${nf(Math.round(pct * 100))}%</div>
+      <p class="q">${ok ? '✓ ' + t('passed') : t('failed')}</p>
+      <div class="actions" style="justify-content:center">${ok ? afterBtn() : ''}<button class="btn ghost" data-a="retry">${t('retry')}</button></div></div>`);
+  }
+  const q = Q.qs[Q.i];
+  const opts = q.o.map((o, i) => {
+    let cls = Q.picked === i ? 'sel' : '';
+    if (Q.checked) cls = i === q.a ? 'right' : Q.picked === i ? 'wrong' : '';
+    return `<button class="opt ${cls}" data-a="opt" data-i="${i}">${esc(L(o))}</button>`;
+  }).join('');
+  const fb = Q.checked ? `<div class="note ${Q.picked === q.a ? 'good' : ''}"><b>${Q.picked === q.a ? t('correct') : t('incorrect')}</b> ${esc(L(q.why))}</div>` : '';
+  const last = Q.i === Q.qs.length - 1;
+  return wrap(`<div class="count">${t('question')} ${nf(Q.i + 1)} ${t('of')} ${nf(Q.qs.length)}</div><div class="bar" style="margin-bottom:6px"><i style="width:${Q.i / Q.qs.length * 100}%"></i></div>
+    <p class="q">${esc(L(q.q))}</p>${opts}${fb}
+    <div class="actions">${Q.checked ? `<button class="btn" data-a="qnext">${last ? t('finish') : t('nextQ')}</button>` : `<button class="btn" data-a="qcheck" ${Q.picked == null ? 'disabled' : ''}>${t('checkAns')}</button>`}</div>`);
+}
+function quizFinishHook(bk, c) {
+  const ok = Q.score / Q.qs.length >= PASS;
+  if (Q.exam) { if (ok) { (S.progress[bk.id] ||= {})._exam = { done: true, score: Math.round(Q.score / Q.qs.length * 100) }; save(); } }
+  else if (ok) P.set(bk.id, c.id, 'quiz', { done: true, score: Math.round(Q.score / Q.qs.length * 100) });
+}
+
+function examView(bk) {
+  const wrap = e => `<div class="card page"><h2>${t('finalExam')}</h2>${e}</div>`;
+  if (!P.examOpen(bk)) return wrap(`<p class="mute">${I.lock} ${t('examLocked')}</p>`);
+  const pool = bk.finalExam?.length ? bk.finalExam : shuffle(bk.chapters.flatMap(c => c.quiz)).slice(0, 15);
+  if (!pool.length) return wrap(`<p class="note">${t('comingSoon')}</p>`);
+  if (!Q || Q.key !== 'exam' + bk.id) { Q = null; }
+  if (!Q) {
+    Q = { key: 'exam' + bk.id, qs: pool, i: 0, picked: null, checked: false, score: 0, fin: false, exam: true, started: false };
+  }
+  if (!Q.started && !Q.fin) return wrap(`<p class="q">${t('examIntro')}</p>${S.progress[bk.id]?._exam?.done ? `<p class="note good">${t('passed')}: ${nf(S.progress[bk.id]._exam.score)}%</p>` : ''}<div class="actions"><button class="btn" data-a="examStart">${t('start')}</button></div>`);
+  return quizView(bk, null, Q.qs, Q.key, wrap, () => {}, () => `<a class="btn" href="#/home">${t('home')}</a>`);
+}
+
+/* ---------- modal ---------- */
+function modal(html) { const m = document.getElementById('modal'); m.innerHTML = `<div class="dlg" role="dialog" aria-modal="true">${html}<div class="actions"><button class="btn ghost" data-a="close">${t('close')}</button></div></div>`; m.hidden = false; }
+const closeModal = () => { document.getElementById('modal').hidden = true; };
+
+/* ---------- events ---------- */
+const cur = () => { const r = route(); return { bk: book(r[1]), c: chap(book(r[1]), r[2]) }; };
+
+document.addEventListener('click', e => {
+  if (e.target.id === 'modal') return closeModal();
+  const el = e.target.closest('[data-a]'); if (!el || el.tagName === 'FORM' || el.tagName === 'INPUT') return;
+  const a = el.dataset.a, { bk, c } = cur();
+  switch (a) {
+    case 'lang': S.lang = S.lang === 'fa' ? 'en' : 'fa'; save(); render(); break;
+    case 'add': if (!S.library.includes(el.dataset.id)) S.library.push(el.dataset.id); save(); go('#/learn/' + el.dataset.id); break;
+    case 'drawer': document.getElementById('side').classList.add('open'); { const s = document.createElement('div'); s.className = 'scrim'; s.dataset.a = 'closeDrawer'; document.body.append(s); } break;
+    case 'closeDrawer': document.querySelector('.scrim')?.remove(); document.getElementById('side')?.classList.remove('open'); break;
+    case 'bm': { const k = bk.id + '/' + c.id; S.bm[k] = !S.bm[k]; save(); render(); break; }
+    case 'close': closeModal(); break;
+    case 'terms': modal(`<h3>${t('terms')}</h3><dl>${c.terms.map(x => `<dt>${esc(L(x.t))}</dt><dd>${esc(L(x.d))}</dd>`).join('')}</dl>`); break;
+    case 'notes': { const k = bk.id + '/' + c.id; modal(`<h3>${t('notes')}</h3><textarea id="notes" data-note="${k}">${esc(S.notes[k] || '')}</textarea><p class="mute">${t('notesSaved')}</p>`); break; }
+    case 'saveProject': {
+      const v = document.getElementById('proj').value.trim();
+      if (v.length < 20) { document.getElementById('msg').innerHTML = `<div class="note">${t('minChars')}</div>`; break; }
+      P.set(bk.id, c.id, 'project', { done: true, text: v }); render(); break;
+    }
+    case 'markRead': P.set(bk.id, c.id, 'read', { done: true }); render(); break;
+    case 'pick': {
+      const side = el.dataset.side, i = +el.dataset.i;
+      game.bad = null;
+      if (side === 'l') game.sel = i;
+      else if (game.sel != null) { if (game.sel === i) { game.hit.add(i); game.sel = null; } else { game.miss++; game.bad = 'r' + i; } }
+      render(); break;
+    }
+    case 'opt': if (!Q.checked) { Q.picked = +el.dataset.i; render(); } break;
+    case 'qcheck': Q.checked = true; if (Q.picked === Q.qs[Q.i].a) Q.score++; render(); break;
+    case 'qnext':
+      if (Q.i === Q.qs.length - 1) { Q.fin = true; quizFinishHook(bk, c); } else { Q.i++; Q.picked = null; Q.checked = false; }
+      render(); break;
+    case 'retry': { const ex = Q.exam; Q = null; if (ex) { Q = null; } render(); if (ex) { const b = cur().bk; Q = { key: 'exam' + b.id, qs: shuffle(b.chapters.flatMap(x => x.quiz)).slice(0, 15), i: 0, picked: null, checked: false, score: 0, fin: false, exam: true, started: true }; render(); } break; }
+    case 'examStart': Q.started = true; render(); break;
+  }
+});
+document.addEventListener('input', e => { if (e.target.dataset.note) { S.notes[e.target.dataset.note] = e.target.value; save(); } });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') { closeModal(); document.querySelector('.scrim')?.click(); } });
+document.addEventListener('submit', e => {
+  if (e.target.dataset.a === 'search') { e.preventDefault(); const q = new FormData(e.target).get('q').trim(); if (q) go('#/search/' + encodeURIComponent(q)); }
+});
+document.addEventListener('change', async e => {
+  if (e.target.dataset.a !== 'import') return;
+  try {
+    const p = JSON.parse(await e.target.files[0].text());
+    if (!validPack(p)) throw 0;
+    S.custom = S.custom.filter(x => x.id !== p.id).concat(p);
+    if (!S.library.includes(p.id)) S.library.push(p.id);
+    save(); await loadBooks(); toast = t('importOk'); go('#/learn/' + p.id);
+  } catch { toast = t('importBad'); render(); }
+  render();
+});
+window.addEventListener('hashchange', () => { game = game && null; if (Q && !Q.exam) Q = null; if (route()[2] !== 'exam') { if (Q?.exam) Q = null; } document.querySelector('.scrim')?.remove(); render(); window.scrollTo(0, 0); });
+
+(async () => { await loadBooks(); render(); })();
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
