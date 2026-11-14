@@ -397,7 +397,18 @@
         }
       ],
       "terms": [],
-      "quiz": []
+      "quiz": [],
+      "caseScenarios": [
+        "SC-M1-1",
+        "SC-M1-2",
+        "SC-M1-3",
+        "SC-M2-1",
+        "SC-M2-2",
+        "SC-M2-3",
+        "SC-M3-1",
+        "SC-M3-2",
+        "SC-M3-3"
+      ]
     },
     {
       "id": "S1",
@@ -732,7 +743,12 @@
         }
       ],
       "terms": [],
-      "quiz": []
+      "quiz": [],
+      "caseScenarios": [
+        "SC-M4-1",
+        "SC-M4-2",
+        "SC-M4-3"
+      ]
     },
     {
       "id": "S2",
@@ -1243,7 +1259,12 @@
         }
       ],
       "terms": [],
-      "quiz": []
+      "quiz": [],
+      "caseScenarios": [
+        "SC-M5-1",
+        "SC-M5-2",
+        "SC-M5-3"
+      ]
     },
     {
       "id": "S3",
@@ -1560,7 +1581,12 @@
         }
       ],
       "terms": [],
-      "quiz": []
+      "quiz": [],
+      "caseScenarios": [
+        "SC-M6-1",
+        "SC-M6-2",
+        "SC-M6-3"
+      ]
     },
     {
       "id": "S4",
@@ -1871,7 +1897,12 @@
         }
       ],
       "terms": [],
-      "quiz": []
+      "quiz": [],
+      "caseScenarios": [
+        "SC-M7-1",
+        "SC-M7-2",
+        "SC-M7-3"
+      ]
     },
     {
       "id": "S5",
@@ -2067,7 +2098,12 @@
         }
       ],
       "terms": [],
-      "quiz": []
+      "quiz": [],
+      "caseScenarios": [
+        "SC-M8-1",
+        "SC-M8-2",
+        "SC-M8-3"
+      ]
     },
     {
       "id": "S6",
@@ -2340,7 +2376,10 @@
         }
       ],
       "terms": [],
-      "quiz": []
+      "quiz": [],
+      "caseScenarios": [
+        "SC-M9-1"
+      ]
     },
     {
       "id": "S7",
@@ -2695,7 +2734,11 @@
         }
       ],
       "terms": [],
-      "quiz": []
+      "quiz": [],
+      "caseScenarios": [
+        "SC-M9-2",
+        "SC-M9-3"
+      ]
     },
     {
       "id": "S8",
@@ -2928,7 +2971,11 @@
         }
       ],
       "terms": [],
-      "quiz": []
+      "quiz": [],
+      "caseScenarios": [
+        "SC-M10-1",
+        "SC-M10-2"
+      ]
     },
     {
       "id": "S9",
@@ -3146,7 +3193,2313 @@
         }
       ],
       "terms": [],
-      "quiz": []
+      "quiz": [],
+      "caseScenarios": [
+        "SC-M10-3"
+      ]
     }
-  ]
+  ],
+  "case": {
+    "title": {
+      "en": "PMBOK 8: One Project, Ten Challenges",
+      "fa": "PMBOK ۸: یک پروژه، ده چالش"
+    },
+    "note": {
+      "en": "Ten learning modules aligned with PMBOK 8 topics, not ten official consecutive chapters.",
+      "fa": "ده بخش آموزشی منطبق با مباحث PMBOK ۸ که لزوماً معادل ده فصل متوالی کتاب نیست."
+    },
+    "meters_note": {
+      "en": "Per-option numbers are authored estimates of relative effect, not figures from the book.",
+      "fa": "اعداد هر گزینه برآورد نویسنده از اثر نسبی است، نه رقم‌های کتاب."
+    },
+    "project": {
+      "name": {
+        "en": "Mehr Smart Community Learning Center",
+        "fa": "مرکز یادگیری هوشمند مهر"
+      },
+      "org": {
+        "en": "Mehrabad Municipality",
+        "fa": "شهرداری مهرآباد"
+      },
+      "desc": {
+        "en": "The municipality owns an old, underused building and proposes transforming it into a modern community learning center with classrooms, study rooms, accessible facilities, and an online reservation system.",
+        "fa": "شهرداری مهرآباد ساختمانی قدیمی و کم‌استفاده در اختیار دارد و قصد دارد آن را به یک مرکز یادگیری مدرن شامل کلاس‌های آموزشی، فضای مطالعه، امکانات دسترس‌پذیر و سامانه رزرو اینترنتی تبدیل کند."
+      },
+      "constraints": {
+        "en": "Initial sponsor constraints: $1,200,000 and 12 months. No baseline has been approved yet.",
+        "fa": "محدودیت‌های اولیهٔ حامی: ۶۰ میلیارد تومان و ۱۲ ماه. هنوز هیچ خط‌مبنایی تصویب نشده است."
+      }
+    },
+    "characters": [
+      {
+        "id": "nazanin",
+        "name": {
+          "en": "Nazanin Farhadi",
+          "fa": "نازنین فرهادی"
+        },
+        "role": {
+          "en": "Sponsor Representative",
+          "fa": "نماینده حامی پروژه"
+        },
+        "from": 2
+      },
+      {
+        "id": "arman",
+        "name": {
+          "en": "Arman Rostami",
+          "fa": "آرمان رستمی"
+        },
+        "role": {
+          "en": "Project Manager",
+          "fa": "مدیر پروژه"
+        },
+        "from": 2
+      },
+      {
+        "id": "maryam",
+        "name": {
+          "en": "Maryam Bahrami",
+          "fa": "مریم بهرامی"
+        },
+        "role": {
+          "en": "Future Operations Representative",
+          "fa": "نماینده بهره‌بردار آینده"
+        },
+        "from": 5
+      },
+      {
+        "id": "niloofar",
+        "name": {
+          "en": "Niloofar Salehi",
+          "fa": "نیلوفر صالحی"
+        },
+        "role": {
+          "en": "IT Lead",
+          "fa": "مسئول فناوری اطلاعات"
+        },
+        "from": 9
+      },
+      {
+        "id": "kaveh",
+        "name": {
+          "en": "Kaveh Naderi",
+          "fa": "کاوه نادری"
+        },
+        "role": {
+          "en": "Construction Contractor",
+          "fa": "پیمانکار بازسازی"
+        },
+        "from": 9
+      }
+    ],
+    "meters": [
+      {
+        "id": "value",
+        "label": {
+          "en": "Value delivered",
+          "fa": "ارزش‌آفرینی"
+        },
+        "kind": "level",
+        "start": 0,
+        "min": 0,
+        "max": 300,
+        "lowerIsBetter": false,
+        "threshold": null,
+        "source": "Std §3.4, p. 40"
+      },
+      {
+        "id": "satisfaction",
+        "label": {
+          "en": "Stakeholder satisfaction",
+          "fa": "رضایت ذی‌نفعان"
+        },
+        "kind": "level",
+        "start": 0,
+        "min": -50,
+        "max": 200,
+        "lowerIsBetter": false,
+        "threshold": null,
+        "source": "Guide §2.5.1, pp. 68-69"
+      },
+      {
+        "id": "risk",
+        "label": {
+          "en": "Risk exposure",
+          "fa": "مواجهه با ریسک"
+        },
+        "kind": "level",
+        "start": 120,
+        "min": 0,
+        "max": 300,
+        "lowerIsBetter": true,
+        "threshold": 150,
+        "source": "Guide §2.7.1, p. 94"
+      },
+      {
+        "id": "cost",
+        "label": {
+          "en": "Budget left",
+          "fa": "بودجهٔ باقی‌مانده"
+        },
+        "kind": "spend",
+        "start": 100,
+        "min": 0,
+        "max": 100,
+        "lowerIsBetter": false,
+        "threshold": null,
+        "source": "Guide §2.4.1, pp. 59-60"
+      }
+    ],
+    "modules": [
+      {
+        "id": "M1",
+        "n": 1,
+        "pmbok": "The Standard, Chapter 1",
+        "title": {
+          "en": "Introduction to Project Management",
+          "fa": "مقدمه و مفاهیم پایه مدیریت پروژه"
+        },
+        "situation": {
+          "en": "The municipality has identified an unused building and proposed transforming it into a learning center. Some officials consider it a construction project, while others see it as an ongoing municipal service. No formal project definition exists yet.",
+          "fa": "شهرداری مهرآباد تصمیم گرفته است یک ساختمان قدیمی و کم‌استفاده را به مرکز یادگیری هوشمند مهر تبدیل کند. برخی مدیران این فعالیت را یک پروژه عمرانی می‌دانند و برخی دیگر آن را بخشی از خدمات جاری شهرداری تلقی می‌کنند. هنوز تعریف رسمی و مشخصی از پروژه وجود ندارد."
+        },
+        "deliverable": {
+          "en": "A one-page project identification statement explaining its temporary nature, unique result, and relationship to ongoing operations.",
+          "fa": "بیانیه یک‌صفحه‌ای شناسایی پروژه و تشریح ماهیت موقت، نتیجه منحصربه‌فرد و تفاوت آن با عملیات جاری."
+        }
+      },
+      {
+        "id": "M2",
+        "n": 2,
+        "pmbok": "The Standard, Chapter 2",
+        "title": {
+          "en": "A System for Value Delivery",
+          "fa": "نظام ارزش‌آفرینی در پروژه"
+        },
+        "situation": {
+          "en": "Nazanin Farhadi, the mayor's representative, says: A beautiful building is not enough. Citizens must actually benefit from it. Arman Rostami is appointed project manager. The municipal education department will eventually operate the center.",
+          "fa": "خانم نازنین فرهادی، نماینده شهردار، اعلام می‌کند: «هدف ما صرفاً بازسازی یک ساختمان زیبا نیست؛ این مرکز باید برای شهروندان ارزش واقعی ایجاد کند.» آقای آرمان رستمی به‌عنوان مدیر پروژه انتخاب می‌شود. قرار است پس از افتتاح، اداره آموزش شهرداری مسئول بهره‌برداری از مرکز باشد."
+        },
+        "deliverable": {
+          "en": "A value statement, three proposed success indicators, and an initial description of organizational roles and environmental factors.",
+          "fa": "بیانیه ارزش پروژه، سه شاخص پیشنهادی موفقیت و معرفی نقش‌ها و عوامل محیطی مؤثر."
+        }
+      },
+      {
+        "id": "M3",
+        "n": 3,
+        "pmbok": "The Standard, Chapter 3",
+        "title": {
+          "en": "Project Management Principles",
+          "fa": "اصول مدیریت پروژه"
+        },
+        "situation": {
+          "en": "During an early site visit, Arman discovers that some rooms have poor natural lighting. One official suggests cheaper materials to improve appearance within the funding ceiling. Younger staff members have ideas but feel their opinions are ignored.",
+          "fa": "آرمان در بازدید اولیه متوجه می‌شود برخی اتاق‌ها نور طبیعی مناسبی ندارند. یکی از مدیران پیشنهاد می‌کند برای زیباتر شدن ساختمان و رعایت سقف مالی، از مصالح ارزان‌تر استفاده شود. هم‌زمان، کارکنان جوان‌تر ایده‌های مناسبی دارند اما احساس می‌کنند نظراتشان جدی گرفته نمی‌شود."
+        },
+        "deliverable": {
+          "en": "Six practical team commitments connected to the six PMBOK 8 project management principles.",
+          "fa": "تدوین شش تعهد رفتاری و مدیریتی برای تیم بر اساس شش اصل مدیریت پروژه در PMBOK ۸."
+        }
+      },
+      {
+        "id": "M4",
+        "n": 4,
+        "pmbok": "The Standard, Chapter 4",
+        "title": {
+          "en": "Project Life Cycles and Development Approaches",
+          "fa": "چرخه حیات و رویکردهای توسعه پروژه"
+        },
+        "situation": {
+          "en": "The municipality wants to know how work will progress. Building renovation must follow engineering specifications and approval stages. However, residents are unsure exactly how they want the online reservation system to work.",
+          "fa": "شهرداری می‌خواهد بداند کار چگونه پیش خواهد رفت. بازسازی ساختمان باید مطابق نقشه‌های مهندسی و مراحل تأیید فنی انجام شود؛ اما شهروندان هنوز درباره جزئیات سامانه رزرو اینترنتی نظر قطعی ندارند و ترجیح می‌دهند نسخه‌های اولیه آن را مشاهده کنند."
+        },
+        "deliverable": {
+          "en": "A proposed project life cycle with major phases, development approaches, and delivery/review cadence.",
+          "fa": "طراحی چرخه حیات پروژه، رویکرد توسعه هر بخش و تناوب تحویل و بازبینی."
+        }
+      },
+      {
+        "id": "M5",
+        "n": 5,
+        "pmbok": "The Guide, Chapter 2.1",
+        "title": {
+          "en": "Governance Performance Domain",
+          "fa": "حوزه عملکرد حاکمیت پروژه"
+        },
+        "situation": {
+          "en": "The project approach has been proposed, but decision-making authority remains unclear. Nazanin represents the sponsor, Arman manages delivery, Maryam Bahrami represents future operations, and a municipal technical committee reviews construction decisions. Two officials have issued conflicting instructions.",
+          "fa": "رویکرد اجرای پروژه پیشنهاد شده، اما اختیار تصمیم‌گیری افراد مشخص نیست. خانم نازنین فرهادی نماینده حامی پروژه، آرمان رستمی مدیر پروژه، خانم مریم بهرامی نماینده بهره‌بردار آینده و کمیته فنی شهرداری مسئول بررسی تصمیم‌های تخصصی هستند. دو مقام شهرداری دستورهای متناقضی صادر کرده‌اند."
+        },
+        "deliverable": {
+          "en": "A governance framework showing roles, decision rights, reporting, and escalation.",
+          "fa": "چارچوب حاکمیت شامل نقش‌ها، اختیارات تصمیم‌گیری، گزارش‌دهی و مسیر ارجاع مسائل."
+        }
+      },
+      {
+        "id": "M6",
+        "n": 6,
+        "pmbok": "The Guide, Chapter 2.2",
+        "title": {
+          "en": "Scope Performance Domain",
+          "fa": "حوزه عملکرد محدوده پروژه"
+        },
+        "situation": {
+          "en": "With governance agreed, Maryam collects the initial needs: two classrooms, a reading hall, accessible restrooms, an entrance ramp, furniture, internet connectivity, and a reservation system. A council member proposes adding a café, although it was not included in the original concept.",
+          "fa": "پس از توافق درباره حاکمیت پروژه، مریم بهرامی نیازهای اولیه مرکز را جمع‌آوری می‌کند: دو کلاس آموزشی، سالن مطالعه، سرویس‌های بهداشتی دسترس‌پذیر، رمپ ورودی، مبلمان، اینترنت و سامانه رزرو. یکی از اعضای شورای شهر پیشنهاد می‌دهد یک کافه نیز به مجموعه اضافه شود، درحالی‌که چنین فضایی در طرح اولیه وجود نداشته است."
+        },
+        "deliverable": {
+          "en": "Requirements list, initial scope statement, WBS, and a documented scope-change decision.",
+          "fa": "فهرست الزامات، بیانیه محدوده، ساختار شکست کار و تصمیم مستند درباره درخواست تغییر محدوده."
+        }
+      },
+      {
+        "id": "M7",
+        "n": 7,
+        "pmbok": "The Guide, Chapter 2.3",
+        "title": {
+          "en": "Schedule Performance Domain",
+          "fa": "حوزه عملکرد زمان‌بندی پروژه"
+        },
+        "situation": {
+          "en": "The deliverables are now defined. Structural repairs must be completed before interior finishing. Furniture can be installed only after the rooms are ready. The reservation system can be developed alongside renovation, but final testing requires equipment and network availability. The sponsor reminds Arman of the 12-month opening target.",
+          "fa": "پس از تعیین محدوده، تیم فنی اعلام می‌کند ابتدا باید تعمیرات سازه‌ای انجام شود و سپس عملیات تکمیل داخلی آغاز گردد. مبلمان زمانی قابل نصب است که فضاهای مربوط آماده شده باشند. توسعه سامانه رزرو می‌تواند هم‌زمان با بازسازی انجام شود، اما آزمون نهایی آن به تجهیزات و شبکه مرکز وابسته است. حامی پروژه بر هدف افتتاح ۱۲ماهه تأکید می‌کند."
+        },
+        "deliverable": {
+          "en": "Activity list, dependency network, draft schedule, milestones, and schedule baseline proposal.",
+          "fa": "فهرست فعالیت‌ها، شبکه وابستگی، برنامه زمان‌بندی اولیه، نقاط عطف و پیشنهاد خط مبنای زمان‌بندی."
+        }
+      },
+      {
+        "id": "M8",
+        "n": 8,
+        "pmbok": "The Guide, Chapter 2.4",
+        "title": {
+          "en": "Finance Performance Domain",
+          "fa": "حوزه عملکرد مالی پروژه"
+        },
+        "situation": {
+          "en": "The municipality confirms the $1.2 million funding ceiling. Preliminary estimates total $1.05 million before reserves: renovation $650,000, furniture and equipment $150,000, IT and reservation system $170,000, design, inspection and training $80,000. The remaining $150,000 has not been allocated or formally approved as contingency.",
+          "fa": "شهرداری سقف تأمین مالی ۶۰ میلیارد تومان را تأیید می‌کند. برآوردهای اولیه براساس محدوده و زمان‌بندی، مجموعاً ۵۲٫۵ میلیارد تومان است: بازسازی ۳۲٫۵ میلیارد، مبلمان و تجهیزات ۷٫۵ میلیارد، فناوری اطلاعات و سامانه رزرو ۸٫۵ میلیارد، طراحی، نظارت و آموزش ۴ میلیارد تومان. مبلغ باقی‌مانده، یعنی ۷٫۵ میلیارد تومان، هنوز تخصیص نیافته و به‌عنوان ذخیره احتیاطی نیز تصویب نشده است."
+        },
+        "deliverable": {
+          "en": "Cost estimate, proposed cost baseline, reserve recommendation, and initial cash-flow forecast.",
+          "fa": "برآورد هزینه، خط مبنای پیشنهادی، پیشنهاد ذخایر و پیش‌بینی اولیه جریان نقدی."
+        }
+      },
+      {
+        "id": "M9",
+        "n": 9,
+        "pmbok": "The Guide, Chapters 2.5 and 2.6",
+        "title": {
+          "en": "Stakeholders and Resources Performance Domains",
+          "fa": "حوزه‌های عملکرد ذی‌نفعان و منابع"
+        },
+        "situation": {
+          "en": "The project is preparing for implementation. Some local residents worry about renovation noise. Maryam wants staff training before handover. Niloofar Salehi, the IT lead, needs a specialist who is also assigned to another municipal project. Kaveh Naderi, the construction contractor, needs timely building access.",
+          "fa": "پروژه در آستانه اجرا قرار دارد. برخی ساکنان محله از سر و صدای عملیات بازسازی نگران هستند. مریم بهرامی درخواست می‌کند کارکنان مرکز پیش از تحویل آموزش ببینند. خانم نیلوفر صالحی، مسئول فناوری اطلاعات، به متخصصی نیاز دارد که هم‌زمان در پروژه دیگری مشغول است. آقای کاوه نادری، پیمانکار بازسازی، نیز خواستار دسترسی به‌موقع به ساختمان است."
+        },
+        "deliverable": {
+          "en": "Stakeholder register, engagement and communication plan, resource requirements, and responsibility assignment matrix.",
+          "fa": "دفتر ثبت ذی‌نفعان، برنامه مشارکت و ارتباطات، نیازمندی‌های منابع و ماتریس تخصیص مسئولیت‌ها."
+        }
+      },
+      {
+        "id": "M10",
+        "n": 10,
+        "pmbok": "The Guide, Chapters 2.7 and 3",
+        "title": {
+          "en": "Risk Performance Domain and Tailoring",
+          "fa": "حوزه عملکرد ریسک و متناسب‌سازی مدیریت پروژه"
+        },
+        "situation": {
+          "en": "The project plans are now integrated. Before full implementation, new information appears: the building may contain hidden structural defects, a key equipment supplier might deliver late, and some residents may be unwilling to use the online system. Strict municipal reporting procedures may also be unnecessarily burdensome for the small software team.",
+          "fa": "برنامه‌های اصلی پروژه اکنون تدوین شده‌اند. پیش از اجرای کامل، اطلاعات تازه‌ای به دست می‌آید: احتمال وجود آسیب‌های پنهان سازه‌ای، احتمال تأخیر یکی از تأمین‌کنندگان تجهیزات و احتمال استقبال نکردن بخشی از شهروندان از سامانه رزرو اینترنتی. همچنین مشخص می‌شود برخی تشریفات گزارش‌دهی شهرداری برای تیم کوچک توسعه نرم‌افزار بیش از حد سنگین است."
+        },
+        "deliverable": {
+          "en": "Risk register, risk response plan, tailoring recommendations, and integrated project management plan ready for authorization and ongoing control.",
+          "fa": "دفتر ثبت ریسک، برنامه پاسخ به ریسک، پیشنهادهای متناسب‌سازی و برنامه یکپارچه مدیریت پروژه برای تصویب و کنترل مستمر."
+        }
+      }
+    ],
+    "scenarios": [
+      {
+        "id": "SC-M1-1",
+        "module": "M1",
+        "q": {
+          "en": "What characteristics make this initiative a project rather than routine municipal operations?",
+          "fa": "چه ویژگی‌هایی باعث می‌شود این اقدام یک «پروژه» باشد و نه بخشی از عملیات روزمره شهرداری؟"
+        },
+        "options": [
+          {
+            "text": {
+              "en": "It involves building work, so any construction activity counts as a project while every service the municipality delivers counts as operations.",
+              "fa": "این اقدام کار ساختمانی دارد، پس هر فعالیت عمرانی پروژه است و هر خدمتی که شهرداری ارائه می‌دهد عملیات به شمار می‌رود."
+            },
+            "c": {
+              "value": 3,
+              "satisfaction": 6,
+              "risk": 3,
+              "cost": 5
+            }
+          },
+          {
+            "text": {
+              "en": "It is large and costly compared with routine budgets, so its size and the amount of money involved are what turn it into a project.",
+              "fa": "این اقدام نسبت به بودجه‌های جاری بزرگ و پرهزینه است، پس همین بزرگی و حجم پول آن را به یک پروژه تبدیل می‌کند."
+            },
+            "c": {
+              "value": 2,
+              "satisfaction": 3,
+              "risk": 2,
+              "cost": 1
+            }
+          },
+          {
+            "text": {
+              "en": "It will leave a lasting result that citizens use for years, so the permanence of the finished center is what makes it a project.",
+              "fa": "این اقدام نتیجه‌ای ماندگار برای شهروندان بر جا می‌گذارد، پس پایداری مرکز ساخته‌شده است که آن را به پروژه تبدیل می‌کند."
+            },
+            "c": {
+              "value": 5,
+              "satisfaction": 0,
+              "risk": 6,
+              "cost": 1
+            }
+          },
+          {
+            "text": {
+              "en": "It is temporary with a defined end, set in a unique context, and moves the municipality toward a future state that creates value.",
+              "fa": "این اقدام موقت است، پایان مشخص و بستری منحصربه‌فرد دارد و شهرداری را به وضع آیندهٔ ارزش‌آفرین می‌برد."
+            },
+            "c": {
+              "value": 9,
+              "satisfaction": 7,
+              "risk": -5,
+              "cost": 3
+            }
+          }
+        ],
+        "correct": 3,
+        "why": {
+          "en": "A project is a temporary initiative in a unique context undertaken to create value; it has a beginning and an end even though its deliverables often persist, and it moves an organization from a current state to a future state.",
+          "fa": "پروژه ابتکاری موقت در بستری منحصربه‌فرد برای ایجاد ارزش است؛ آغاز و پایان دارد، هرچند خروجی‌هایش اغلب پس از آن می‌مانند، و سازمان را از وضع فعلی به وضع آینده می‌برد."
+        },
+        "source": "Std §1.2 p. 5; §1.3.1 pp. 6-7",
+        "event": null
+      },
+      {
+        "id": "SC-M1-2",
+        "module": "M1",
+        "q": {
+          "en": "What is the difference between creating the learning center and operating it after opening?",
+          "fa": "ایجاد مرکز یادگیری چه تفاوتی با اداره و بهره‌برداری از آن پس از افتتاح دارد؟"
+        },
+        "options": [
+          {
+            "text": {
+              "en": "Running the center is the project's final phase, so the project manager should lead daily operations after the opening.",
+              "fa": "اداره‌کردن مرکز آخرین فاز پروژه است، پس مدیر پروژه باید پس از افتتاح هدایت عملیات روزمره را بر عهده بگیرد."
+            },
+            "c": {
+              "value": 6,
+              "satisfaction": 2,
+              "risk": 3,
+              "cost": 2
+            }
+          },
+          {
+            "text": {
+              "en": "Operations should stay out of the project until opening day so the project team can finish the building without distraction, and brief the operations staff only in the week before opening.",
+              "fa": "عملیات باید تا روز افتتاح از پروژه دور بماند تا تیم پروژه بدون حواس‌پرتی ساختمان را تمام کند، و کارکنان عملیات را فقط یک هفته پیش از افتتاح توجیه کنیم."
+            },
+            "c": {
+              "value": 2,
+              "satisfaction": 4,
+              "risk": 0,
+              "cost": 4
+            }
+          },
+          {
+            "text": {
+              "en": "Creating and operating the center are one continuous project that ends only after the center has run successfully for a full year.",
+              "fa": "ایجاد و بهره‌برداری مرکز یک پروژهٔ پیوسته است که فقط پس از یک سال اجرای موفق مرکز پایان می‌یابد."
+            },
+            "c": {
+              "value": 3,
+              "satisfaction": 1,
+              "risk": 1,
+              "cost": 2
+            }
+          },
+          {
+            "text": {
+              "en": "Creating the center is the project and ends at handover; operating it is ongoing operations, so deliverables and knowledge transfer at planned points.",
+              "fa": "ایجاد مرکز پروژه است و با تحویل پایان می‌یابد؛ بهره‌برداری عملیات جاری است و خروجی‌ها و دانش در نقاط برنامه‌ریزی‌شده منتقل می‌شوند."
+            },
+            "c": {
+              "value": 9,
+              "satisfaction": 7,
+              "risk": -5,
+              "cost": 3
+            }
+          }
+        ],
+        "correct": 3,
+        "why": {
+          "en": "Ongoing operations are outside a project's scope, but the two intersect when deliverables, people and knowledge transfer at handover; engaging operations teams early in planning supports long-term sustainability.",
+          "fa": "عملیات جاری خارج از دامنهٔ پروژه است، اما در زمان تحویل، خروجی‌ها، افراد و دانش میان این دو منتقل می‌شود؛ درگیرکردن تیم عملیات از ابتدای برنامه‌ریزی به پایداری بلندمدت کمک می‌کند."
+        },
+        "source": "Std §1.3.3 pp. 9-10",
+        "event": null
+      },
+      {
+        "id": "SC-M1-3",
+        "module": "M1",
+        "q": {
+          "en": "How might this initiative relate to the municipality's broader education program and other city projects?",
+          "fa": "این پروژه چه ارتباطی می‌تواند با برنامه توسعه آموزش شهر و سایر پروژه‌های شهرداری داشته باشد؟"
+        },
+        "options": [
+          {
+            "text": {
+              "en": "Merge it into the education program and drop its separate objectives, so a single plan covers every related activity.",
+              "fa": "آن را در برنامهٔ آموزش ادغام کنیم و اهداف جداگانه‌اش را کنار بگذاریم تا یک طرح همهٔ فعالیت‌های مرتبط را پوشش دهد."
+            },
+            "c": {
+              "value": 5,
+              "satisfaction": 5,
+              "risk": 3,
+              "cost": 3
+            }
+          },
+          {
+            "text": {
+              "en": "Ask other city projects to pause until it is finished, so nothing competes with it for resources or stakeholders, and restart them only after the learning center has opened to the public.",
+              "fa": "از دیگر پروژه‌های شهر بخواهیم تا پایان این پروژه متوقف شوند تا چیزی بر سر منابع و ذی‌نفعان با آن رقابت نکند، و فقط پس از افتتاح عمومی مرکز آنها را از سر بگیریم."
+            },
+            "c": {
+              "value": 2,
+              "satisfaction": 5,
+              "risk": -2,
+              "cost": 2
+            }
+          },
+          {
+            "text": {
+              "en": "Check whether it belongs in a program or portfolio, coordinated for benefits no single project delivers and prioritized against others sharing resources.",
+              "fa": "بررسی کنیم پروژه باید در یک برنامه یا سبد باشد تا برای منافعی که تنها به دست نمی‌آید هماهنگ و در برابر پروژه‌های دارای منابع مشترک اولویت‌بندی شود."
+            },
+            "c": {
+              "value": 9,
+              "satisfaction": 7,
+              "risk": -6,
+              "cost": 3
+            }
+          },
+          {
+            "text": {
+              "en": "Run it as a stand-alone effort, because a project's value should never depend on how other municipal initiatives are managed.",
+              "fa": "آن را مستقل اجرا کنیم، چون ارزش یک پروژه نباید به شیوهٔ مدیریت دیگر ابتکارهای شهرداری وابسته باشد."
+            },
+            "c": {
+              "value": 7,
+              "satisfaction": 3,
+              "risk": 3,
+              "cost": 1
+            }
+          }
+        ],
+        "correct": 2,
+        "why": {
+          "en": "Projects can be stand-alone or part of a program or portfolio; a program is coordinated to obtain benefits not available individually, and a portfolio prioritizes work, since programs, projects and operations share stakeholders and compete for resources.",
+          "fa": "پروژه‌ها می‌توانند مستقل یا بخشی از برنامه یا سبد باشند؛ برنامه برای کسب منافعی هماهنگ می‌شود که به‌تنهایی به دست نمی‌آیند و سبد کارها را اولویت‌بندی می‌کند، چون برنامه‌ها، پروژه‌ها و عملیات ذی‌نفعان مشترک دارند و بر سر منابع رقابت می‌کنند."
+        },
+        "source": "Std §1.3.4 p. 10; Table 1-1 p. 12",
+        "event": null
+      },
+      {
+        "id": "SC-M2-1",
+        "module": "M2",
+        "q": {
+          "en": "What value should the center create for students, local residents, and the municipality?",
+          "fa": "این مرکز باید چه ارزشی برای دانش‌آموزان، شهروندان و شهرداری ایجاد کند؟"
+        },
+        "options": [
+          {
+            "text": {
+              "en": "Use one financial return figure for every group, because the municipality funds the project and therefore defines its value.",
+              "fa": "یک رقم بازده مالی را برای همهٔ گروه‌ها به کار ببریم، چون شهرداری پروژه را تأمین مالی می‌کند و پس ارزش آن را تعیین می‌کند."
+            },
+            "c": {
+              "value": 1,
+              "satisfaction": 3,
+              "risk": 1,
+              "cost": 1
+            }
+          },
+          {
+            "text": {
+              "en": "Define value as the opening of a finished building, because that is the product the budget actually pays for.",
+              "fa": "ارزش را راه‌اندازی یک ساختمان تکمیل‌شده تعریف کنیم، چون این همان محصولی است که بودجه برایش پرداخت می‌شود."
+            },
+            "c": {
+              "value": 7,
+              "satisfaction": 2,
+              "risk": 6,
+              "cost": 2
+            }
+          },
+          {
+            "text": {
+              "en": "Define value separately for each group, in measurable and qualitative terms, because stakeholders perceive value in different ways.",
+              "fa": "ارزش را برای هر گروه جداگانه و با سنجه‌های کمّی و کیفی تعریف کنیم، چون ذی‌نفعان ارزش را به شیوه‌های متفاوت درک می‌کنند."
+            },
+            "c": {
+              "value": 8,
+              "satisfaction": 6,
+              "risk": -6,
+              "cost": 1
+            }
+          },
+          {
+            "text": {
+              "en": "Let student representatives alone decide what counts as value, because they are the main users of the center.",
+              "fa": "تنها به نمایندگان دانش‌آموزان اجازه دهیم ارزش را تعیین کنند، چون آنان کاربران اصلی مرکزند."
+            },
+            "c": {
+              "value": 5,
+              "satisfaction": 6,
+              "risk": 2,
+              "cost": 4
+            }
+          }
+        ],
+        "correct": 2,
+        "why": {
+          "en": "Value is the excess of financial and nonfinancial benefits over investment, and different stakeholders perceive it differently: governments and NGOs may prioritize societal impact, customers convenience, organizations performance and financial measures.",
+          "fa": "ارزش یعنی مازاد منافع مالی و غیرمالی بر سرمایه‌گذاری، و ذی‌نفعان مختلف آن را متفاوت درک می‌کنند: دولت‌ها و نهادهای غیردولتی ممکن است اثر اجتماعی را در اولویت بگذارند، مشتریان سهولت را و سازمان‌ها عملکرد و سنجه‌های مالی را."
+        },
+        "source": "Std §1.2 p. 6; §3.4 p. 40",
+        "event": null
+      },
+      {
+        "id": "SC-M2-2",
+        "module": "M2",
+        "q": {
+          "en": "What is the difference between delivering a renovated facility (output) and increasing community access to education (outcome)?",
+          "fa": "چه تفاوتی میان «خروجی پروژه» مانند ساختمان بازسازی‌شده و «پیامد پروژه» مانند افزایش دسترسی به آموزش وجود دارد؟"
+        },
+        "options": [
+          {
+            "text": {
+              "en": "Measure only outputs such as rooms and seats during the project, and measure outcomes five years later when operations has data.",
+              "fa": "در طول پروژه فقط خروجی‌ها مثل اتاق‌ها و صندلی‌ها را بسنجیم و پیامدها را پنج سال بعد، وقتی عملیات داده دارد، اندازه بگیریم."
+            },
+            "c": {
+              "value": 2,
+              "satisfaction": 2,
+              "risk": 1,
+              "cost": 1
+            }
+          },
+          {
+            "text": {
+              "en": "Treat the facility as the output and access to education as the outcome, with a way to evidence it and enabling deliverables like training.",
+              "fa": "ساختمان را خروجی و دسترسی به آموزش را پیامد بدانیم، شیوهٔ اثبات آن را تعیین کنیم و خروجی‌هایی مثل آموزش بیفزاییم که آن را ممکن کند."
+            },
+            "c": {
+              "value": 8,
+              "satisfaction": 7,
+              "risk": -5,
+              "cost": 3
+            }
+          },
+          {
+            "text": {
+              "en": "Treat the finished facility as the outcome, because once it is complete the community's access to education follows automatically.",
+              "fa": "ساختمان تکمیل‌شده را همان پیامد بدانیم، چون پس از تکمیل آن، دسترسی جامعه به آموزش خودبه‌خود حاصل می‌شود."
+            },
+            "c": {
+              "value": 6,
+              "satisfaction": -2,
+              "risk": 5,
+              "cost": 2
+            }
+          },
+          {
+            "text": {
+              "en": "Treat access to education as a measure of operations only, tracked after handover and not part of how the project is judged, leaving the project to be judged only on time and cost.",
+              "fa": "دسترسی به آموزش را فقط شاخص عملیات بدانیم که پس از تحویل پیگیری می‌شود و بخشی از قضاوت دربارهٔ پروژه نیست، و پروژه را فقط بر پایهٔ زمان و هزینه بسنجیم."
+            },
+            "c": {
+              "value": 3,
+              "satisfaction": 5,
+              "risk": -2,
+              "cost": 2
+            }
+          }
+        ],
+        "correct": 1,
+        "why": {
+          "en": "An output is what a process produces; an outcome is the end result that deliverables produce, which creates benefits and so value. A deliverable may not achieve the intended outcome alone, so teams may add deliverables, such as training, that enable it.",
+          "fa": "خروجی آن چیزی است که فرایند تولید می‌کند؛ پیامد نتیجهٔ نهایی‌ای است که خروجی‌ها پدید می‌آورند و از آن منافع و سپس ارزش حاصل می‌شود. ممکن است یک خروجی به‌تنهایی به پیامد موردنظر نرسد، پس تیم می‌تواند خروجی‌هایی مثل آموزش بیفزاید که آن را ممکن کنند."
+        },
+        "source": "Std §1.2 p. 5; §2.1.1 p. 16; §3.4.1 p. 41",
+        "event": {
+          "en": "At the first review, the sponsor asks how access to education will actually be measured.",
+          "fa": "در نخستین بازبینی، حامی می‌پرسد دسترسی به آموزش در عمل چگونه اندازه‌گیری می‌شود."
+        }
+      },
+      {
+        "id": "SC-M2-3",
+        "module": "M2",
+        "q": {
+          "en": "Which organizational conditions, existing policies, and project roles must Arman understand before proceeding?",
+          "fa": "آرمان پیش از ادامه کار باید چه عوامل محیطی، مقررات سازمانی و نقش‌های مرتبط با پروژه را شناسایی کند؟"
+        },
+        "options": [
+          {
+            "text": {
+              "en": "Copy the plan of an earlier municipal building project, so it inherits the policies and constraints that already worked.",
+              "fa": "طرح یک پروژهٔ ساختمانی پیشین شهرداری را کپی کنیم تا سیاست‌ها و محدودیت‌هایی که قبلاً جواب داده‌اند به ارث برسد."
+            },
+            "c": {
+              "value": 4,
+              "satisfaction": 7,
+              "risk": 0,
+              "cost": 3
+            }
+          },
+          {
+            "text": {
+              "en": "Focus on the sponsor's expectations and leave external conditions to the municipality's legal department until a conflict appears.",
+              "fa": "روی انتظارات حامی تمرکز کنیم و شرایط بیرونی را تا بروز تعارض به واحد حقوقی شهرداری واگذاریم."
+            },
+            "c": {
+              "value": 3,
+              "satisfaction": 3,
+              "risk": -1,
+              "cost": 4
+            }
+          },
+          {
+            "text": {
+              "en": "Identify the environmental factors outside the project and the organizational assets inside it, such as laws, policies and past knowledge, before planning.",
+              "fa": "پیش از برنامه‌ریزی، عوامل محیطی بیرون از پروژه و دارایی‌های فرایندی درون سازمان، مثل قوانین، سیاست‌ها و دانش گذشته، را شناسایی کنیم."
+            },
+            "c": {
+              "value": 8,
+              "satisfaction": 7,
+              "risk": -5,
+              "cost": 3
+            }
+          },
+          {
+            "text": {
+              "en": "Start planning now and discover constraints as issues arise, because every project's conditions differ and cannot be known in advance.",
+              "fa": "همین حالا برنامه‌ریزی را شروع کنیم و محدودیت‌ها را هنگام بروز مسئله بشناسیم، چون شرایط هر پروژه متفاوت است و از پیش دانستنی نیست."
+            },
+            "c": {
+              "value": 1,
+              "satisfaction": 2,
+              "risk": 2,
+              "cost": 3
+            }
+          }
+        ],
+        "correct": 2,
+        "why": {
+          "en": "Projects operate inside internal and external environments whose influences may be favorable, unfavorable or neutral; the two main categories are enterprise environmental factors, from outside the project and enterprise, and organizational process assets, internal to the organization.",
+          "fa": "پروژه‌ها در محیط‌های داخلی و بیرونی فعالیت می‌کنند که اثرشان می‌تواند مطلوب، نامطلوب یا خنثی باشد؛ دو دستهٔ اصلی عوامل محیطی سازمانی (بیرون از پروژه و سازمان) و دارایی‌های فرایندی سازمانی (درون سازمان) هستند."
+        },
+        "source": "Std §2.2 p. 17; §1.3.2 pp. 7-8",
+        "event": null
+      },
+      {
+        "id": "SC-M3-1",
+        "module": "M3",
+        "q": {
+          "en": "How should Arman balance value, quality, sustainability, and the longer-term needs of the community?",
+          "fa": "آرمان چگونه باید میان ارزش‌آفرینی، کیفیت، پایداری و نیازهای بلندمدت شهروندان تعادل برقرار کند؟"
+        },
+        "options": [
+          {
+            "text": {
+              "en": "Hold the lighting decision until the municipality publishes sustainability requirements, so the team does not decide before the rules are clear.",
+              "fa": "تصمیم دربارهٔ نور را تا انتشار الزامات پایداری از سوی شهرداری نگه داریم تا پیش از روشن‌شدن قواعد تصمیمی گرفته نشود."
+            },
+            "c": {
+              "value": 3,
+              "satisfaction": 4,
+              "risk": -1,
+              "cost": 2
+            }
+          },
+          {
+            "text": {
+              "en": "Set the highest quality level for every room regardless of cost, because quality should outrank every other consideration.",
+              "fa": "بالاترین سطح کیفیت را برای همهٔ اتاق‌ها بی‌توجه به هزینه تعیین کنیم، چون کیفیت باید بر هر ملاحظهٔ دیگر مقدم باشد."
+            },
+            "c": {
+              "value": 4,
+              "satisfaction": 6,
+              "risk": 3,
+              "cost": 5
+            }
+          },
+          {
+            "text": {
+              "en": "Accept the cheaper materials now to stay within the ceiling, and plan to improve the lighting later when operations has funds.",
+              "fa": "فعلاً مصالح ارزان‌تر را بپذیریم تا در سقف بودجه بمانیم و بهبود نور را به زمانی موکول کنیم که عملیات بودجه داشته باشد."
+            },
+            "c": {
+              "value": 7,
+              "satisfaction": 0,
+              "risk": 4,
+              "cost": 2
+            }
+          },
+          {
+            "text": {
+              "en": "Treat the lighting as a whole-system question: compare options on lifetime value, quality thresholds and environmental and social impact, not just cost.",
+              "fa": "نور را مسئله‌ای سیستمی ببینیم: گزینه‌ها را از نظر ارزش طول عمر، آستانه‌های کیفیت و اثر زیست‌محیطی و اجتماعی بسنجیم، نه فقط هزینه."
+            },
+            "c": {
+              "value": 9,
+              "satisfaction": 7,
+              "risk": -5,
+              "cost": 1
+            }
+          }
+        ],
+        "correct": 3,
+        "why": {
+          "en": "Quality means meeting acceptance criteria and fitness for use at target efficiency; sustainability considers people, planet and economic impact (the triple bottom line); and a holistic view weighs interdependencies across the whole project instead of isolated choices.",
+          "fa": "کیفیت یعنی برآورده‌شدن معیارهای پذیرش و تناسب با کاربرد با کارایی هدف؛ پایداری اثر بر مردم، سیاره و اقتصاد (سه‌گانهٔ مسئولیت) را در نظر می‌گیرد؛ و نگاه کل‌نگر وابستگی‌ها را در کل پروژه می‌سنجد، نه تصمیم‌های جدا از هم را."
+        },
+        "source": "Std §3.5 p. 43; §3.7 pp. 49-50; §3.3 pp. 37-40",
+        "event": {
+          "en": "A supplier offers a cheaper skylight option that cuts natural light in two rooms.",
+          "fa": "یکی از تأمین‌کنندگان گزینهٔ ارزان‌تری برای نورگیر پیشنهاد می‌کند که نور طبیعی دو اتاق را کم می‌کند."
+        }
+      },
+      {
+        "id": "SC-M3-2",
+        "module": "M3",
+        "q": {
+          "en": "What should accountable leadership look like when the sponsor pushes for a quick decision that may reduce quality?",
+          "fa": "اگر حامی پروژه خواستار تصمیمی سریع باشد که احتمال کاهش کیفیت را دارد، رهبری پاسخ‌گو چه رفتاری را ایجاب می‌کند؟"
+        },
+        "options": [
+          {
+            "text": {
+              "en": "Follow the sponsor's instruction, because authority over the decision rests with the sponsor and the team's role is to carry it out.",
+              "fa": "دستور حامی را اجرا کنیم، چون اختیار تصمیم با حامی است و نقش تیم اجرای آن است."
+            },
+            "c": {
+              "value": 1,
+              "satisfaction": 2,
+              "risk": 4,
+              "cost": 2
+            }
+          },
+          {
+            "text": {
+              "en": "Delay the decision until the sponsor accepts the team's view, so quality is never compromised by pressure.",
+              "fa": "تصمیم را به تعویق بیندازیم تا حامی نظر تیم را بپذیرد و کیفیت زیر فشار قربانی نشود."
+            },
+            "c": {
+              "value": 3,
+              "satisfaction": 5,
+              "risk": -2,
+              "cost": 3
+            }
+          },
+          {
+            "text": {
+              "en": "Show the quality and value consequences with evidence, offer alternatives, and own the decision that follows, leading by example.",
+              "fa": "پیامدهای کیفی و ارزشی را با شواهد نشان دهیم، گزینه‌های جایگزین بدهیم و مسئولیت تصمیمِ پس از آن را بپذیریم و با الگوبودن رهبری کنیم."
+            },
+            "c": {
+              "value": 8,
+              "satisfaction": 7,
+              "risk": -5,
+              "cost": 2
+            }
+          },
+          {
+            "text": {
+              "en": "Take the question straight to the municipal council to bypass the sponsor's representative and protect the quality standard.",
+              "fa": "موضوع را مستقیماً به شورای شهر ببریم تا نمایندهٔ حامی دور زده شود و استاندارد کیفیت حفظ شود."
+            },
+            "c": {
+              "value": 3,
+              "satisfaction": 7,
+              "risk": 2,
+              "cost": 4
+            }
+          }
+        ],
+        "correct": 2,
+        "why": {
+          "en": "Accountable leaders are responsible for their actions, lead by example, show integrity and fairness, make responsible decisions, and foster psychological safety; leadership differs from authority, which is a position of control.",
+          "fa": "رهبران پاسخ‌گو در برابر اعمال خود مسئول‌اند، با الگوبودن رهبری می‌کنند، درست‌کاری و انصاف دارند، تصمیم‌های مسئولانه می‌گیرند و امنیت روانی را تقویت می‌کنند؛ رهبری با اختیار فرق دارد، چون اختیار موقعیتی از کنترل است."
+        },
+        "source": "Std §3.6 pp. 47-48",
+        "event": null
+      },
+      {
+        "id": "SC-M3-3",
+        "module": "M3",
+        "q": {
+          "en": "How can Arman create an empowered team culture while considering the entire project rather than isolated decisions?",
+          "fa": "آرمان چگونه می‌تواند فرهنگ مشارکت و توانمندسازی تیم را تقویت کند و در تصمیم‌های خود نگاه کل‌نگر داشته باشد؟"
+        },
+        "options": [
+          {
+            "text": {
+              "en": "Bring younger staff into the discussion, clarify roles and team agreements, and weigh their ideas alongside cost, quality and the whole project.",
+              "fa": "کارکنان جوان را در بحث شرکت دهیم، نقش‌ها و توافق‌های تیمی را روشن کنیم و ایده‌هایشان را در کنار هزینه، کیفیت و کل پروژه بسنجیم."
+            },
+            "c": {
+              "value": 8,
+              "satisfaction": 6,
+              "risk": -6,
+              "cost": 3
+            }
+          },
+          {
+            "text": {
+              "en": "Collect their ideas in a suggestion box and decide privately, so the discussion does not slow the decision.",
+              "fa": "ایده‌ها را در صندوق پیشنهادها جمع کنیم و خودمان در خفا تصمیم بگیریم تا بحث تصمیم را کند نکند."
+            },
+            "c": {
+              "value": 3,
+              "satisfaction": 1,
+              "risk": 4,
+              "cost": 2
+            }
+          },
+          {
+            "text": {
+              "en": "Give younger staff full authority over material choices, to show the team that their ideas now decide the outcome, and step back from the discussion entirely.",
+              "fa": "اختیار کامل انتخاب مصالح را به کارکنان جوان بدهیم تا تیم ببیند ایده‌هایشان اکنون نتیجه را تعیین می‌کند، و خودمان از بحث کاملاً کنار بکشیم."
+            },
+            "c": {
+              "value": 5,
+              "satisfaction": 5,
+              "risk": 2,
+              "cost": 5
+            }
+          },
+          {
+            "text": {
+              "en": "Keep material decisions with senior officials until the younger staff have shown they can work within the budget.",
+              "fa": "تصمیم دربارهٔ مصالح را نزد مدیران ارشد نگه داریم تا کارکنان جوان نشان دهند می‌توانند در چارچوب بودجه کار کنند."
+            },
+            "c": {
+              "value": 4,
+              "satisfaction": 5,
+              "risk": -1,
+              "cost": 3
+            }
+          }
+        ],
+        "correct": 0,
+        "why": {
+          "en": "An empowered culture rests on mutual trust, clarity on roles, responsibilities and team agreements, and people free to contribute ideas proactively; a holistic view then connects those contributions to the whole project.",
+          "fa": "فرهنگ توانمند بر اعتماد متقابل، روشنی نقش‌ها، مسئولیت‌ها و توافق‌های تیمی و آزادی مشارکت فعالانهٔ افراد با ایده‌هایشان بنا می‌شود؛ نگاه کل‌نگر سپس این مشارکت‌ها را به کل پروژه وصل می‌کند."
+        },
+        "source": "Std §3.8 pp. 53-54; §3.3 pp. 37-40",
+        "event": null
+      },
+      {
+        "id": "SC-M4-1",
+        "module": "M4",
+        "q": {
+          "en": "Which development approach—predictive, adaptive, or hybrid—is appropriate for different parts of the project, and why?",
+          "fa": "برای بخش‌های مختلف پروژه، کدام رویکرد مناسب‌تر است: پیش‌بینانه، تطبیقی یا ترکیبی؟ چرا؟"
+        },
+        "options": [
+          {
+            "text": {
+              "en": "Use an adaptive approach for both parts, because uncertainty is high in any municipal project and early feedback helps everywhere.",
+              "fa": "برای هر دو بخش رویکرد تطبیقی به کار ببریم، چون در هر پروژهٔ شهرداری عدم‌قطعیت بالاست و بازخورد زودهنگام در همه‌جا مفید است."
+            },
+            "c": {
+              "value": 3,
+              "satisfaction": 6,
+              "risk": 3,
+              "cost": 4
+            }
+          },
+          {
+            "text": {
+              "en": "Develop the reservation system adaptively first, then switch the whole project to a predictive approach once its design is stable.",
+              "fa": "ابتدا سامانهٔ رزرو را تطبیقی پیش ببریم و سپس، وقتی طراحی‌اش پایدار شد، کل پروژه را به رویکرد پیش‌بینانه منتقل کنیم."
+            },
+            "c": {
+              "value": 2,
+              "satisfaction": 2,
+              "risk": 1,
+              "cost": 2
+            }
+          },
+          {
+            "text": {
+              "en": "Use a predictive approach for both parts, so the municipality has one control framework and planned reviews between phases.",
+              "fa": "برای هر دو بخش رویکرد پیش‌بینانه به کار ببریم تا شهرداری یک چارچوب کنترلی و بازنگری‌های برنامه‌ریزی‌شده میان فازها داشته باشد."
+            },
+            "c": {
+              "value": 4,
+              "satisfaction": 3,
+              "risk": -2,
+              "cost": 2
+            }
+          },
+          {
+            "text": {
+              "en": "Use a predictive approach for the renovation and an adaptive one for the reservation system, joined at a defined integration point.",
+              "fa": "برای بازسازی رویکرد پیش‌بینانه و برای سامانهٔ رزرو رویکرد تطبیقی به کار ببریم و این دو را در یک نقطهٔ یکپارچه‌سازی مشخص به هم وصل کنیم."
+            },
+            "c": {
+              "value": 9,
+              "satisfaction": 6,
+              "risk": -6,
+              "cost": 1
+            }
+          }
+        ],
+        "correct": 3,
+        "why": {
+          "en": "Different deliverables in one project may use different approaches; predictive suits stable requirements, costly change and regulation, adaptive suits uncertain requirements and valuable user feedback, and a hybrid combines them.",
+          "fa": "خروجی‌های مختلف یک پروژه می‌توانند رویکردهای متفاوتی داشته باشند؛ رویکرد پیش‌بینانه برای نیازمندی‌های پایدار، تغییر پرهزینه و الزامات نظارتی مناسب است، رویکرد تطبیقی برای نیازمندی‌های نامطمئن و بازخورد ارزشمند کاربران، و ترکیبی این دو را به هم می‌پیوندد."
+        },
+        "source": "Std §4.2.3 pp. 65-66; §4.3.1 pp. 67-68",
+        "event": {
+          "en": "Residents ask to try an early version of the reservation system before the building work is finished.",
+          "fa": "ساکنان می‌خواهند پیش از پایان کار ساختمانی، نسخهٔ اولیهٔ سامانهٔ رزرو را امتحان کنند."
+        }
+      },
+      {
+        "id": "SC-M4-2",
+        "module": "M4",
+        "q": {
+          "en": "What major phases should the project pass through from authorization to handover?",
+          "fa": "پروژه از تصویب اولیه تا تحویل و بهره‌برداری باید چه مراحل اصلی را طی کند؟"
+        },
+        "options": [
+          {
+            "text": {
+              "en": "Place stage gates only at the end of the project, so nothing delays the work while it is under way.",
+              "fa": "دروازه‌ها را فقط در پایان پروژه بگذاریم تا هیچ‌چیز کار در حال انجام را کند نکند."
+            },
+            "c": {
+              "value": 5,
+              "satisfaction": 5,
+              "risk": 1,
+              "cost": 5
+            }
+          },
+          {
+            "text": {
+              "en": "Define phases such as feasibility, design, build, check and transfer, each with entry and exit criteria and a go or no-go gate.",
+              "fa": "فازهایی مثل امکان‌سنجی، طراحی، ساخت، بررسی و انتقال را با معیارهای ورود و خروج و دروازه‌ای برای تصمیم ادامه یا توقف تعریف کنیم."
+            },
+            "c": {
+              "value": 9,
+              "satisfaction": 7,
+              "risk": -5,
+              "cost": 3
+            }
+          },
+          {
+            "text": {
+              "en": "Give each department its own phase and let each decide when its work is ready to move on.",
+              "fa": "برای هر واحد فاز جداگانه تعریف کنیم و بگذاریم هر واحد خودش تصمیم بگیرد کار آماده انتقال است."
+            },
+            "c": {
+              "value": 2,
+              "satisfaction": 1,
+              "risk": 2,
+              "cost": 2
+            }
+          },
+          {
+            "text": {
+              "en": "Use two phases, planning and execution, with a single approval at the start, so the project moves without interruptions.",
+              "fa": "دو فاز، برنامه‌ریزی و اجرا، با یک تأیید در آغاز در نظر بگیریم تا پروژه بدون وقفه پیش برود."
+            },
+            "c": {
+              "value": 4,
+              "satisfaction": 4,
+              "risk": 0,
+              "cost": 2
+            }
+          }
+        ],
+        "correct": 1,
+        "why": {
+          "en": "A phase is a set of related activities that ends in deliverables; phases have entrance and exit criteria and phase gates, where a review compares progress with the criteria and results in a decision to continue, modify, repeat, pause or end.",
+          "fa": "فاز مجموعه‌ای از فعالیت‌های مرتبط است که به خروجی‌ها ختم می‌شود؛ فازها معیار ورود و خروج و دروازه دارند و در بازبینی دروازه، پیشرفت با معیارها سنجیده و دربارهٔ ادامه، اصلاح، تکرار، توقف یا پایان تصمیم گرفته می‌شود."
+        },
+        "source": "Std §4.1 pp. 57-58; Figure 4-4 p. 62",
+        "event": null
+      },
+      {
+        "id": "SC-M4-3",
+        "module": "M4",
+        "q": {
+          "en": "How frequently should the municipality review building progress and demonstrate the evolving reservation system?",
+          "fa": "گزارش پیشرفت بازسازی و نمایش نسخه‌های سامانه رزرو با چه تناوبی انجام شود؟"
+        },
+        "options": [
+          {
+            "text": {
+              "en": "Demonstrate the reservation system only when each component is finished, and review the building every two weeks.",
+              "fa": "سامانهٔ رزرو را فقط وقتی هر مؤلفه تمام شد نمایش دهیم و ساختمان را هر دو هفته بازبینی کنیم."
+            },
+            "c": {
+              "value": 2,
+              "satisfaction": 3,
+              "risk": -1,
+              "cost": 2
+            }
+          },
+          {
+            "text": {
+              "en": "Demonstrate the reservation system at the end of each short iteration of one to four weeks, and review the building at phase gates.",
+              "fa": "سامانهٔ رزرو را در پایان هر تکرار کوتاه یک تا چهار هفته‌ای نمایش دهیم و ساختمان را در دروازه‌های فاز بازبینی کنیم."
+            },
+            "c": {
+              "value": 9,
+              "satisfaction": 6,
+              "risk": -4,
+              "cost": 3
+            }
+          },
+          {
+            "text": {
+              "en": "Release the reservation system continuously from the first month, and review the building only when it is completed.",
+              "fa": "سامانهٔ رزرو را از ماه اول به‌طور پیوسته منتشر کنیم و ساختمان را فقط پس از تکمیل بازبینی کنیم."
+            },
+            "c": {
+              "value": 7,
+              "satisfaction": 2,
+              "risk": 6,
+              "cost": 2
+            }
+          },
+          {
+            "text": {
+              "en": "Hold one monthly meeting where building progress and the reservation system are reviewed together, so the municipality sees a single status report, even though the two parts progress at different speeds.",
+              "fa": "یک جلسهٔ ماهانه بگذاریم که پیشرفت ساختمان و سامانهٔ رزرو با هم بازبینی شود تا شهرداری یک گزارش وضعیت واحد ببیند، هرچند این دو بخش با سرعت‌های متفاوت پیش می‌روند."
+            },
+            "c": {
+              "value": 1,
+              "satisfaction": 2,
+              "risk": 3,
+              "cost": 2
+            }
+          }
+        ],
+        "correct": 1,
+        "why": {
+          "en": "Delivery cadence follows the approach: adaptive work typically runs in iterations of one to four weeks with a demonstration at the end, periodic deliveries follow a regular fixed schedule, and multiple deliveries arrive at different times such as gates.",
+          "fa": "ضرباهنگ تحویل از رویکرد پیروی می‌کند: کار تطبیقی معمولاً در تکرارهای یک تا چهار هفته‌ای با نمایش در پایان هر تکرار پیش می‌رود، تحویل‌های دوره‌ای برنامهٔ منظم و ثابت دارند و تحویل‌های چندگانه در زمان‌های متفاوت، مثل دروازه‌ها، می‌رسند."
+        },
+        "source": "Std §4.2.2 p. 63; §4.4 p. 69",
+        "event": null
+      },
+      {
+        "id": "SC-M5-1",
+        "module": "M5",
+        "q": {
+          "en": "Who should have authority to approve major decisions, routine decisions, and requests that exceed the project's agreed limits?",
+          "fa": "اختیار تصویب تصمیم‌های کلان، تصمیم‌های روزمره و درخواست‌های خارج از حدود توافق‌شده با چه کسانی باشد؟"
+        },
+        "options": [
+          {
+            "text": {
+              "en": "Let each official instruct the team within their own area and settle any conflicts at the monthly steering meeting, leaving the team to decide which instruction to follow first.",
+              "fa": "بگذاریم هر مقام در حوزهٔ خود به تیم دستور دهد و تعارض‌ها را در جلسهٔ ماهانهٔ راهبری حل کنیم، و تیم تصمیم بگیرد کدام دستور را اول اجرا کند."
+            },
+            "c": {
+              "value": 4,
+              "satisfaction": 5,
+              "risk": -2,
+              "cost": 2
+            }
+          },
+          {
+            "text": {
+              "en": "Let the project manager approve every decision, so there are no delays and no conflicting instructions from officials.",
+              "fa": "مدیر پروژه همهٔ تصمیم‌ها را تأیید کند تا تأخیری نباشد و دستورهای متناقض مقام‌ها از میان برود."
+            },
+            "c": {
+              "value": 6,
+              "satisfaction": 0,
+              "risk": 6,
+              "cost": 1
+            }
+          },
+          {
+            "text": {
+              "en": "Set decision rights by level: the sponsor's representative on baselines, the manager on routine delivery, the technical committee on technical issues, escalation beyond limits.",
+              "fa": "اختیار تصمیم را بر اساس سطح تعیین کنیم: نمایندهٔ حامی برای خط‌مبنا، مدیر پروژه برای اجرای روزمره، کمیتهٔ فنی برای مسائل فنی و ارجاع برای خارج از حدود."
+            },
+            "c": {
+              "value": 8,
+              "satisfaction": 6,
+              "risk": -6,
+              "cost": 2
+            }
+          },
+          {
+            "text": {
+              "en": "Require the sponsor's representative to approve every decision, so only one person ever gives instructions to the team.",
+              "fa": "از نمایندهٔ حامی بخواهیم هر تصمیم را تأیید کند تا فقط یک نفر به تیم دستور دهد."
+            },
+            "c": {
+              "value": 4,
+              "satisfaction": 5,
+              "risk": 3,
+              "cost": 3
+            }
+          }
+        ],
+        "correct": 2,
+        "why": {
+          "en": "Governance defines roles, responsibilities and decision models such as RACI matrices or boards; structured models place decisions with defined constituents, and escalation lets people with greater authority resolve persistent obstacles.",
+          "fa": "حاکمیت نقش‌ها، مسئولیت‌ها و الگوهای تصمیم‌گیری مثل ماتریس RACI یا هیئت‌ها را تعریف می‌کند؛ مدل‌های ساختاریافته تصمیم‌ها را نزد افراد تعریف‌شده می‌گذارند و ارجاع به سطح بالاتر به افراد دارای اختیار بیشتر امکان می‌دهد موانع پایدار را برطرف کنند."
+        },
+        "source": "Guide §2.1.2 pp. 11-12; §2.1.4 p. 13; Std §1.3.2 p. 8",
+        "event": {
+          "en": "The same two officials give conflicting instructions again the following week.",
+          "fa": "همان دو مقام هفتهٔ بعد دوباره دستورهای متناقض می‌دهند."
+        }
+      },
+      {
+        "id": "SC-M5-2",
+        "module": "M5",
+        "q": {
+          "en": "How should the project report progress and escalate unresolved decisions?",
+          "fa": "گزارش‌دهی، ارجاع مسائل حل‌نشده و مسیر تصمیم‌گیری چگونه تعریف شود؟"
+        },
+        "options": [
+          {
+            "text": {
+              "en": "Agree reports built on leading indicators with alarm thresholds and escalation criteria, so unresolved decisions reach whoever holds authority over the objective.",
+              "fa": "گزارش‌هایی بر پایهٔ شاخص‌های پیشرو با آستانهٔ هشدار و معیار ارجاع توافق کنیم تا تصمیم حل‌نشده نزد صاحب اختیار هدف برود."
+            },
+            "c": {
+              "value": 8,
+              "satisfaction": 7,
+              "risk": -4,
+              "cost": 3
+            }
+          },
+          {
+            "text": {
+              "en": "Send every progress report to every official, so everyone sees the same information and no one is surprised, whether or not each report concerns their area.",
+              "fa": "هر گزارش پیشرفت را برای همهٔ مقام‌ها بفرستیم تا همه اطلاعات یکسان ببینند و کسی غافلگیر نشود، چه به حوزهٔ آنان مربوط باشد چه نباشد."
+            },
+            "c": {
+              "value": 3,
+              "satisfaction": 7,
+              "risk": 1,
+              "cost": 3
+            }
+          },
+          {
+            "text": {
+              "en": "Report monthly on spending and completed tasks, and escalate only after a limit has already been exceeded.",
+              "fa": "هر ماه دربارهٔ هزینه‌ها و کارهای تکمیل‌شده گزارش دهیم و فقط پس از فراتررفتن از یک حد ارجاع دهیم."
+            },
+            "c": {
+              "value": 3,
+              "satisfaction": 2,
+              "risk": 1,
+              "cost": 2
+            }
+          },
+          {
+            "text": {
+              "en": "Let officials settle disagreements informally among themselves and report only the final outcome to the steering committee.",
+              "fa": "بگذاریم مقام‌ها اختلاف‌ها را غیررسمی میان خود حل کنند و فقط نتیجهٔ نهایی را به کمیتهٔ راهبری گزارش دهیم."
+            },
+            "c": {
+              "value": 2,
+              "satisfaction": 5,
+              "risk": -1,
+              "cost": 3
+            }
+          }
+        ],
+        "correct": 0,
+        "why": {
+          "en": "Effective governance needs target metrics, signaling mechanisms based mainly on leading indicators that warn before variances cross a threshold, and feedback; lagging indicators report after the fact, and escalation resolves obstacles beyond the team.",
+          "fa": "حاکمیت مؤثر به سنجه‌های هدف، سازوکارهای هشدار مبتنی بر شاخص‌های پیشرو که پیش از عبور از آستانه هشدار می‌دهند و بازخورد نیاز دارد؛ شاخص‌های پسرو پس از واقعه گزارش می‌دهند و ارجاع موانع فراتر از تیم را حل می‌کند."
+        },
+        "source": "Guide §2.1.3 p. 13; §2.1.4 p. 13; §2.1.5.1 p. 14",
+        "event": null
+      },
+      {
+        "id": "SC-M5-3",
+        "module": "M5",
+        "q": {
+          "en": "What evidence should the municipality review at major decision points before allowing work to continue?",
+          "fa": "شهرداری در نقاط تصمیم‌گیری اصلی، پیش از صدور مجوز ادامه کار، چه شواهدی را باید بررسی کند؟"
+        },
+        "options": [
+          {
+            "text": {
+              "en": "Review completion percentages and spending against the plan, because on-plan performance shows the work can safely continue.",
+              "fa": "درصد تکمیل و هزینه را در برابر برنامه بررسی کنیم، چون عملکرد مطابق برنامه نشان می‌دهد کار با اطمینان ادامه می‌یابد."
+            },
+            "c": {
+              "value": 1,
+              "satisfaction": 3,
+              "risk": 4,
+              "cost": 3
+            }
+          },
+          {
+            "text": {
+              "en": "Review whether exit criteria were met, outcomes against the business case, and updated risk and funding, to judge if releasing more funds still makes sense.",
+              "fa": "بررسی کنیم معیارهای خروج برآورده شده‌اند، پیامدها با توجیه اقتصادی چه نسبتی دارند و ریسک و تأمین مالی چه وضعی دارند، تا ادامهٔ تأمین منطقی بماند."
+            },
+            "c": {
+              "value": 9,
+              "satisfaction": 7,
+              "risk": -5,
+              "cost": 2
+            }
+          },
+          {
+            "text": {
+              "en": "Accept the contractor's assurance that work is on track, because the contractor knows the building better than any reviewer.",
+              "fa": "اطمینان پیمانکار را دربارهٔ پیشرفت کار بپذیریم، چون پیمانکار ساختمان را بهتر از هر بازبین می‌شناسد."
+            },
+            "c": {
+              "value": 5,
+              "satisfaction": 0,
+              "risk": 6,
+              "cost": 1
+            }
+          },
+          {
+            "text": {
+              "en": "Require complete documentation of every task before each gate, so nothing proceeds without a full written record, and give each official time to read it before the review.",
+              "fa": "پیش از هر دروازه مستندات کامل همهٔ کارها را بخواهیم تا هیچ‌چیز بدون ثبت کتبی کامل پیش نرود، و پیش از بازبینی به هر مقام فرصت مطالعهٔ آن را بدهیم."
+            },
+            "c": {
+              "value": 4,
+              "satisfaction": 5,
+              "risk": 3,
+              "cost": 3
+            }
+          }
+        ],
+        "correct": 1,
+        "why": {
+          "en": "Investment control uses defined decision points, with risk evaluation, to decide whether the next round of funding still makes good business sense; phase gate reviews compare performance with exit criteria and business documents before a decision.",
+          "fa": "کنترل سرمایه‌گذاری از نقاط تصمیم تعریف‌شده و ارزیابی ریسک استفاده می‌کند تا معلوم شود آیا دور بعدی تأمین مالی هنوز از نظر کسب‌وکار منطقی است؛ بازبینی دروازهٔ فاز پیش از تصمیم، عملکرد را با معیارهای خروج و اسناد کسب‌وکار می‌سنجد."
+        },
+        "source": "Guide §2.1.4 p. 13; Std §4.1 p. 58; Guide Table 2-5 p. 37",
+        "event": null
+      },
+      {
+        "id": "SC-M6-1",
+        "module": "M6",
+        "q": {
+          "en": "Which needs should become project requirements, and how will their acceptance be verified?",
+          "fa": "کدام نیازها باید به الزامات رسمی پروژه تبدیل شوند و پذیرش هر الزام چگونه بررسی شود؟"
+        },
+        "options": [
+          {
+            "text": {
+              "en": "Document needs that support the business case as requirements, each with acceptance criteria, so completion can be checked and formally accepted.",
+              "fa": "نیازهایی را که از توجیه اقتصادی پشتیبانی می‌کنند به‌صورت الزام و هرکدام با معیار پذیرش مستند کنیم تا تکمیل قابل بررسی و پذیرش رسمی باشد."
+            },
+            "c": {
+              "value": 8,
+              "satisfaction": 7,
+              "risk": -5,
+              "cost": 2
+            }
+          },
+          {
+            "text": {
+              "en": "Treat every collected need as a requirement and agree how to check each one when the building is handed over.",
+              "fa": "هر نیاز جمع‌آوری‌شده را الزام بدانیم و شیوهٔ بررسی هرکدام را هنگام تحویل ساختمان توافق کنیم."
+            },
+            "c": {
+              "value": 4,
+              "satisfaction": 7,
+              "risk": 2,
+              "cost": 3
+            }
+          },
+          {
+            "text": {
+              "en": "Convert the needs into requirements through the contractor's technical specification alone, and accept the work against that.",
+              "fa": "نیازها را تنها از راه مشخصات فنی پیمانکار به الزام تبدیل کنیم و کار را بر همان اساس بپذیریم."
+            },
+            "c": {
+              "value": 4,
+              "satisfaction": 4,
+              "risk": 0,
+              "cost": 4
+            }
+          },
+          {
+            "text": {
+              "en": "Include only the needs the sponsor's representative names, and define acceptance later during testing and record them in one shared list for the project.",
+              "fa": "فقط نیازهایی را بگنجانیم که نمایندهٔ حامی نام می‌برد و پذیرش را بعداً هنگام آزمون تعریف کنیم و آنها را در یک فهرست مشترک برای پروژه ثبت کنیم."
+            },
+            "c": {
+              "value": 2,
+              "satisfaction": 2,
+              "risk": 3,
+              "cost": 3
+            }
+          }
+        ],
+        "correct": 0,
+        "why": {
+          "en": "Elicit and Analyze Requirements defines and documents stakeholder needs to assure quality and value; scope includes quality requirements and how to show compliance, and Validate Scope formalizes acceptance of completed deliverables.",
+          "fa": "فرایند استخراج و تحلیل الزامات نیازهای ذی‌نفعان را برای تضمین کیفیت و ارزش تعریف و مستند می‌کند؛ دامنه شامل الزامات کیفیت و چگونگی نشان‌دادن تطابق است و اعتبارسنجی دامنه پذیرش خروجی‌های تکمیل‌شده را رسمی می‌کند."
+        },
+        "source": "Guide §2.2.2 pp. 39-40; §2.2.2.2 pp. 40-41; §2.2.1 pp. 38-39",
+        "event": null
+      },
+      {
+        "id": "SC-M6-2",
+        "module": "M6",
+        "q": {
+          "en": "How should the approved deliverables be decomposed into a Work Breakdown Structure (WBS), or an appropriate scope structure for the digital work?",
+          "fa": "اقلام تحویلی مصوب چگونه در قالب ساختار شکست کار (WBS) یا ساختار مناسب برای بخش نرم‌افزاری تجزیه شوند؟"
+        },
+        "options": [
+          {
+            "text": {
+              "en": "Decompose by department rather than by deliverable, so each department sees its own tasks and cost.",
+              "fa": "به‌جای خروجی‌ها بر اساس واحدها تجزیه کنیم تا هر واحد کارها و هزینهٔ خود را ببیند."
+            },
+            "c": {
+              "value": 3,
+              "satisfaction": 4,
+              "risk": -2,
+              "cost": 3
+            }
+          },
+          {
+            "text": {
+              "en": "Build one WBS for everything and show the reservation system as a single work package, so the whole project has one structure.",
+              "fa": "یک WBS برای همه‌چیز بسازیم و سامانهٔ رزرو را یک بستهٔ کاری واحد نشان دهیم تا کل پروژه یک ساختار داشته باشد."
+            },
+            "c": {
+              "value": 2,
+              "satisfaction": 1,
+              "risk": 4,
+              "cost": 3
+            }
+          },
+          {
+            "text": {
+              "en": "Decompose renovation deliverables into a WBS with a dictionary, and manage the reservation system as a prioritized product backlog of epics and stories.",
+              "fa": "خروجی‌های بازسازی را در WBS با فرهنگ‌نامه تجزیه کنیم و سامانهٔ رزرو را به‌صورت بک‌لاگ اولویت‌دار با حماسه‌ها و داستان‌های کاربر مدیریت کنیم."
+            },
+            "c": {
+              "value": 9,
+              "satisfaction": 6,
+              "risk": -6,
+              "cost": 1
+            }
+          },
+          {
+            "text": {
+              "en": "Use a product backlog for everything, including the construction trades, so all work is prioritized in one list.",
+              "fa": "برای همه‌چیز، از جمله کارهای ساختمانی، بک‌لاگ محصول بگذاریم تا همهٔ کارها در یک فهرست اولویت‌بندی شوند."
+            },
+            "c": {
+              "value": 3,
+              "satisfaction": 5,
+              "risk": 3,
+              "cost": 5
+            }
+          }
+        ],
+        "correct": 2,
+        "why": {
+          "en": "In predictive or hybrid work the WBS decomposes deliverables into manageable work packages, supported by a WBS dictionary; in agile work the structure corresponds to the product backlog, with items broken into epics, features and user stories.",
+          "fa": "در کار پیش‌بینانه یا ترکیبی، WBS خروجی‌ها را به بسته‌های کاری قابل‌مدیریت تجزیه می‌کند و فرهنگ‌نامهٔ WBS از آن پشتیبانی می‌کند؛ در کار چابک، ساختار معادل بک‌لاگ محصول است و اقلام به حماسه، ویژگی و داستان کاربر شکسته می‌شوند."
+        },
+        "source": "Guide §2.2.2.4 p. 42; §2.2.1 pp. 38-39",
+        "event": null
+      },
+      {
+        "id": "SC-M6-3",
+        "module": "M6",
+        "q": {
+          "en": "How should the proposed café be evaluated and processed without silently expanding the approved scope?",
+          "fa": "درخواست اضافه شدن کافه چگونه بررسی و درباره آن تصمیم‌گیری شود تا محدوده پروژه بدون مجوز گسترش پیدا نکند؟"
+        },
+        "options": [
+          {
+            "text": {
+              "en": "Reject it at once without analysis, because it was not in the original concept and the scope is already fixed.",
+              "fa": "بی‌درنگ و بدون تحلیل رد کنیم، چون در طرح اولیه نبوده و دامنه از پیش ثابت است."
+            },
+            "c": {
+              "value": 5,
+              "satisfaction": 6,
+              "risk": 2,
+              "cost": 4
+            }
+          },
+          {
+            "text": {
+              "en": "Record it as a change request, assess its effect on scope, schedule, cost, risk and value, and decide it through the agreed change process.",
+              "fa": "آن را درخواست تغییر ثبت کنیم، اثرش را بر دامنه، زمان، هزینه، ریسک و ارزش بسنجیم و از فرایند توافق‌شدهٔ تغییر تصمیم‌گیری کنیم."
+            },
+            "c": {
+              "value": 8,
+              "satisfaction": 7,
+              "risk": -5,
+              "cost": 3
+            }
+          },
+          {
+            "text": {
+              "en": "Add the café to the WBS now, because the council member's request carries political weight and delay would harm the project.",
+              "fa": "کافه را همین حالا به WBS اضافه کنیم، چون درخواست عضو شورا وزن سیاسی دارد و تأخیر به پروژه آسیب می‌زند."
+            },
+            "c": {
+              "value": 5,
+              "satisfaction": 3,
+              "risk": 3,
+              "cost": 2
+            }
+          },
+          {
+            "text": {
+              "en": "Include a small café area as a free extra, provided it does not change the budget or the opening date.",
+              "fa": "یک فضای کوچک کافه را مثل یک افزودنی رایگان بگنجانیم، به شرط اینکه بودجه یا تاریخ افتتاح تغییر نکند."
+            },
+            "c": {
+              "value": 3,
+              "satisfaction": 3,
+              "risk": 3,
+              "cost": 3
+            }
+          }
+        ],
+        "correct": 1,
+        "why": {
+          "en": "Changes to scope are controlled: a request is documented with its schedule and cost impact and decided through the change process; Monitor and Control Scope manages changes to the scope baseline, and unauthorized additions are scope creep.",
+          "fa": "تغییرات دامنه کنترل می‌شوند: درخواست همراه با اثر آن بر زمان و هزینه مستند و از فرایند تغییر تصمیم‌گیری می‌شود؛ پایش و کنترل دامنه تغییرات خط‌مبنای دامنه را مدیریت می‌کند و افزودن‌های بدون مجوز همان خزش دامنه است."
+        },
+        "source": "Guide §2.1.6.8 pp. 28-30; §2.2.2.5 p. 42; Std §1.2 p. 5",
+        "event": {
+          "en": "The council member raises the café again at the next public meeting.",
+          "fa": "عضو شورا کافه را در نشست عمومی بعدی دوباره مطرح می‌کند."
+        }
+      },
+      {
+        "id": "SC-M7-1",
+        "module": "M7",
+        "q": {
+          "en": "What activities and dependencies can be derived from the previously approved scope?",
+          "fa": "براساس محدوده مصوب، چه فعالیت‌هایی باید تعریف شوند و چه وابستگی‌هایی میان آن‌ها وجود دارد؟"
+        },
+        "options": [
+          {
+            "text": {
+              "en": "List activities by trade and run all trades in parallel, to shorten the schedule as much as possible, with weekly coordination meetings among the trade supervisors.",
+              "fa": "فعالیت‌ها را بر اساس حرفه فهرست کنیم و همهٔ حرفه‌ها را هم‌زمان اجرا کنیم تا برنامه تا حد ممکن کوتاه شود، با جلسات هماهنگی هفتگی میان سرپرستان حرفه‌ها."
+            },
+            "c": {
+              "value": 8,
+              "satisfaction": 3,
+              "risk": 4,
+              "cost": 2
+            }
+          },
+          {
+            "text": {
+              "en": "List only the major phases now, because detailed activities will be clearer once construction is under way.",
+              "fa": "فعلاً فقط فازهای اصلی را فهرست کنیم، چون جزئیات فعالیت‌ها با پیشرفت ساخت روشن‌تر می‌شود."
+            },
+            "c": {
+              "value": 2,
+              "satisfaction": 1,
+              "risk": 2,
+              "cost": 3
+            }
+          },
+          {
+            "text": {
+              "en": "Break work packages into activities and sequence them with logical relationships, such as structure before finishing, so each has a predecessor and successor.",
+              "fa": "بسته‌های کاری را به فعالیت بشکنیم و با روابط منطقی، مثل سازه پیش از تکمیل، ترتیب دهیم تا هر فعالیت پیش‌نیاز و پس‌نیاز داشته باشد."
+            },
+            "c": {
+              "value": 8,
+              "satisfaction": 6,
+              "risk": -4,
+              "cost": 1
+            }
+          },
+          {
+            "text": {
+              "en": "Sequence activities by which crew is available first, so no resource waits for work.",
+              "fa": "فعالیت‌ها را بر اساس اینکه کدام گروه زودتر آزاد است ترتیب دهیم تا هیچ منبعی منتظر کار نماند."
+            },
+            "c": {
+              "value": 5,
+              "satisfaction": 5,
+              "risk": 2,
+              "cost": 3
+            }
+          }
+        ],
+        "correct": 2,
+        "why": {
+          "en": "Developing a schedule starts by defining activities from work packages and determining the logical sequence of work; every work package and activity except the first and last should connect to at least one predecessor and one successor.",
+          "fa": "تهیهٔ برنامه با تعریف فعالیت‌ها از بسته‌های کاری و تعیین توالی منطقی کارها آغاز می‌شود؛ هر بستهٔ کاری و فعالیت جز اولین و آخرین باید دست‌کم به یک پیش‌نیاز و یک پس‌نیاز وصل باشد."
+        },
+        "source": "Guide §2.3.2.2 pp. 50-51",
+        "event": null
+      },
+      {
+        "id": "SC-M7-2",
+        "module": "M7",
+        "q": {
+          "en": "How should the project team estimate durations, identify milestones, and determine the critical path for predictable work?",
+          "fa": "مدت فعالیت‌ها، نقاط عطف و مسیر بحرانی بخش‌های قابل پیش‌بینی پروژه چگونه تعیین شوند؟"
+        },
+        "options": [
+          {
+            "text": {
+              "en": "Take estimates from people who know the work, record assumptions, mark milestones, and use the critical path method to find the shortest duration and float.",
+              "fa": "برآورد را از آشنایان کار بگیریم، فرض‌ها را ثبت کنیم، نقاط عطف را مشخص کنیم و با روش مسیر بحرانی کوتاه‌ترین مدت و شناوری را بیابیم."
+            },
+            "c": {
+              "value": 9,
+              "satisfaction": 6,
+              "risk": -6,
+              "cost": 1
+            }
+          },
+          {
+            "text": {
+              "en": "Start from the sponsor's 12 months and spread the activities to fit, so the schedule matches the target from the outset.",
+              "fa": "از ۱۲ ماه حامی شروع کنیم و فعالیت‌ها را برای جا شدن در آن پخش کنیم تا برنامه از آغاز با هدف هم‌خوان باشد."
+            },
+            "c": {
+              "value": 7,
+              "satisfaction": 0,
+              "risk": 4,
+              "cost": 2
+            }
+          },
+          {
+            "text": {
+              "en": "Take durations from the last renovation and add the same margin to every activity, so all estimates are consistent.",
+              "fa": "مدت‌ها را از آخرین بازسازی بگیریم و به همهٔ فعالیت‌ها همان حاشیه را بیفزاییم تا همهٔ برآوردها یکسان باشند."
+            },
+            "c": {
+              "value": 5,
+              "satisfaction": 6,
+              "risk": 3,
+              "cost": 5
+            }
+          },
+          {
+            "text": {
+              "en": "Give every activity its longest plausible duration, so the schedule is protected against all delays, and trim the padding only if the sponsor insists on an earlier date.",
+              "fa": "به هر فعالیت بلندترین مدت محتمل را بدهیم تا برنامه در برابر همهٔ تأخیرها محافظت شود، و فقط اگر حامی تاریخ زودتری بخواهد حاشیه را کم کنیم."
+            },
+            "c": {
+              "value": 3,
+              "satisfaction": 3,
+              "risk": 0,
+              "cost": 2
+            }
+          }
+        ],
+        "correct": 0,
+        "why": {
+          "en": "Duration estimates come from the person or group most familiar with the work, with data and assumptions documented and biases such as the planning fallacy in mind; the critical path method estimates the minimum project duration and the scheduling flexibility (float) along the network.",
+          "fa": "برآورد مدت از فرد یا گروهی گرفته می‌شود که با کار آشناتر است، با ثبت داده‌ها و فرض‌ها و توجه به سوگیری‌هایی مثل مغالطهٔ برنامه‌ریزی؛ روش مسیر بحرانی کوتاه‌ترین مدت پروژه و میزان انعطاف زمان‌بندی (شناوری) را در شبکه برآورد می‌کند."
+        },
+        "source": "Guide §2.3.2.2 pp. 52-53; Section 5, critical path method p. 160",
+        "event": null
+      },
+      {
+        "id": "SC-M7-3",
+        "module": "M7",
+        "q": {
+          "en": "Can the project meet the 12-month target based on a defensible schedule, and how should the team monitor deviations?",
+          "fa": "آیا براساس یک برنامه قابل دفاع، افتتاح در ۱۲ ماه امکان‌پذیر است و انحرافات زمانی چگونه پایش شوند؟"
+        },
+        "options": [
+          {
+            "text": {
+              "en": "Test the defensible schedule against 12 months with what-if options, and once baselined monitor with forecasts, variance analysis and formal change control.",
+              "fa": "برنامهٔ قابل‌دفاع را با ۱۲ ماه و گزینه‌های چه‌می‌شود بسنجیم و پس از خط‌مبنا با پیش‌بینی، تحلیل انحراف و کنترل رسمی تغییر پایش کنیم."
+            },
+            "c": {
+              "value": 9,
+              "satisfaction": 7,
+              "risk": -4,
+              "cost": 2
+            }
+          },
+          {
+            "text": {
+              "en": "State that the date cannot be confirmed until the contractor has agreed the duration of every single activity.",
+              "fa": "اعلام کنیم تا وقتی پیمانکار مدت تک‌تک فعالیت‌ها را نپذیرفته، تاریخ را نمی‌توان تأیید کرد."
+            },
+            "c": {
+              "value": 4,
+              "satisfaction": 4,
+              "risk": -2,
+              "cost": 4
+            }
+          },
+          {
+            "text": {
+              "en": "Shorten the critical path by adding crews in every trade, so the 12-month date is guaranteed.",
+              "fa": "مسیر بحرانی را با افزودن گروه در همهٔ حرفه‌ها کوتاه کنیم تا تاریخ ۱۲ ماهه تضمین شود."
+            },
+            "c": {
+              "value": 4,
+              "satisfaction": 6,
+              "risk": 3,
+              "cost": 4
+            }
+          },
+          {
+            "text": {
+              "en": "Confirm the 12 months now and adjust the plan later if any slip appears, so the sponsor hears a firm commitment, and ask the contractor to absorb any slip within its own plan.",
+              "fa": "همین حالا ۱۲ ماه را تأیید کنیم و اگر تأخیری پیدا شد بعداً برنامه را اصلاح کنیم تا حامی تعهدی قاطع بشنود، و از پیمانکار بخواهیم هر تأخیری را درون برنامهٔ خود جذب کند."
+            },
+            "c": {
+              "value": 6,
+              "satisfaction": 1,
+              "risk": 6,
+              "cost": 1
+            }
+          }
+        ],
+        "correct": 0,
+        "why": {
+          "en": "The Adjust step reviews the draft schedule and applies techniques to find alternatives before it is baselined; Monitor and Control Schedule keeps it realistic using forecasts and analysis, and baseline changes in predictive work go through integrated change control.",
+          "fa": "گام تعدیل، برنامهٔ پیش‌نویس را بازبینی می‌کند و پیش از خط‌مبناشدن با فنون مختلف گزینه‌های جایگزین می‌یابد؛ پایش و کنترل زمان‌بندی با پیش‌بینی و تحلیل آن را واقع‌بینانه نگه می‌دارد و تغییر خط‌مبنا در کار پیش‌بینانه از کنترل یکپارچهٔ تغییرات می‌گذرد."
+        },
+        "source": "Guide §2.3.2.2 p. 53; §2.3.2.3 pp. 53-54; §2.3.1 pp. 47-48",
+        "event": {
+          "en": "A severe winter delays the structural repairs by three weeks.",
+          "fa": "زمستانی سخت تعمیرات سازه‌ای را سه هفته عقب می‌اندازد."
+        }
+      },
+      {
+        "id": "SC-M8-1",
+        "module": "M8",
+        "q": {
+          "en": "How should the estimates be organized into a cost baseline connected to the scope and schedule?",
+          "fa": "برآورد هزینه‌ها چگونه براساس محدوده و زمان‌بندی به خط مبنای هزینه تبدیل شود؟"
+        },
+        "options": [
+          {
+            "text": {
+              "en": "Aggregate the work-package estimates into a time-phased cost baseline of $1.05 million tied to scope and schedule, changed only through formal control.",
+              "fa": "برآوردهای بسته‌های کاری را در خط‌مبنای هزینهٔ زمان‌بندی‌شدهٔ ۵۲٫۵ میلیارد تومانی وصل به محدوده و برنامه جمع کنیم و فقط با کنترل رسمی تغییر دهیم."
+            },
+            "c": {
+              "value": 9,
+              "satisfaction": 6,
+              "risk": -4,
+              "cost": 2
+            }
+          },
+          {
+            "text": {
+              "en": "Add the unallocated $150,000 to the renovation line, since renovation is the largest cost and carries the most uncertainty.",
+              "fa": "۷٫۵ میلیارد تومان تخصیص‌نیافته را به ردیف بازسازی بیفزاییم، چون بازسازی بزرگ‌ترین هزینه است و بیشترین عدم‌قطعیت را دارد."
+            },
+            "c": {
+              "value": 3,
+              "satisfaction": 4,
+              "risk": -2,
+              "cost": 3
+            }
+          },
+          {
+            "text": {
+              "en": "Keep the $1.05 million as one lump sum without spreading it over time, so the baseline stays simple to track.",
+              "fa": "مبلغ ۵۲٫۵ میلیارد تومان را یکجا و بدون پخش در زمان نگه داریم تا پیگیری خط‌مبنا ساده بماند."
+            },
+            "c": {
+              "value": 1,
+              "satisfaction": 3,
+              "risk": 4,
+              "cost": 2
+            }
+          },
+          {
+            "text": {
+              "en": "Use the $1.2 million funding ceiling as the cost baseline, so that all the money the municipality has approved is allocated, and report any unspent balance at the end of the project.",
+              "fa": "سقف تأمین مالی ۶۰ میلیارد تومان را خط‌مبنای هزینه بگیریم تا همهٔ پولی که شهرداری تصویب کرده تخصیص یابد، و هر مبلغ مصرف‌نشده را در پایان پروژه گزارش دهیم."
+            },
+            "c": {
+              "value": 4,
+              "satisfaction": 5,
+              "risk": 1,
+              "cost": 3
+            }
+          }
+        ],
+        "correct": 0,
+        "why": {
+          "en": "Develop Budget aggregates estimated costs of activities or work packages to establish an authorized cost baseline; the cost baseline is the approved time-phased budget, excluding management reserve, changed only through formal change control.",
+          "fa": "تدوین بودجه هزینه‌های برآوردی فعالیت‌ها یا بسته‌های کاری را برای ایجاد خط‌مبنای هزینهٔ مجاز جمع می‌کند؛ خط‌مبنای هزینه بودجهٔ زمان‌بندی‌شدهٔ مصوب و بدون ذخیرهٔ مدیریتی است که فقط با کنترل رسمی تغییر می‌کند."
+        },
+        "source": "Guide §2.4.2.3 p. 64; §2.4.1 pp. 60-61",
+        "event": null
+      },
+      {
+        "id": "SC-M8-2",
+        "module": "M8",
+        "q": {
+          "en": "What is the difference between estimated costs, contingency reserves, management reserves, and the total funding ceiling?",
+          "fa": "تفاوت برآورد هزینه، ذخیره احتیاطی، ذخیره مدیریتی و سقف تأمین مالی چیست؟"
+        },
+        "options": [
+          {
+            "text": {
+              "en": "Treat the unallocated $150,000 as contingency inside the baseline, to cover any unknown problem the building may reveal.",
+              "fa": "۷٫۵ میلیارد تومان تخصیص‌نیافته را ذخیرهٔ احتیاطی درون خط‌مبنا بدانیم تا هر مشکل ناشناختهٔ ساختمان را پوشش دهد."
+            },
+            "c": {
+              "value": 8,
+              "satisfaction": 0,
+              "risk": 6,
+              "cost": 1
+            }
+          },
+          {
+            "text": {
+              "en": "Estimates cover planned work at $1.05 million; contingency covers identified risks; management reserve covers unforeseen work outside the baseline; $1.2 million is the ceiling.",
+              "fa": "برآورد هزینه کار برنامه‌ریزی‌شده (۵۲٫۵ میلیارد) را می‌پوشاند؛ ذخیرهٔ احتیاطی ریسک‌های شناسایی‌شده را؛ ذخیرهٔ مدیریتی کار پیش‌بینی‌نشده را بیرون از خط‌مبنا؛ و ۶۰ میلیارد سقف است."
+            },
+            "c": {
+              "value": 9,
+              "satisfaction": 6,
+              "risk": -6,
+              "cost": 2
+            }
+          },
+          {
+            "text": {
+              "en": "Add a $150,000 management reserve to the cost baseline, so every overrun can be approved directly by the project manager.",
+              "fa": "ذخیرهٔ مدیریتی ۷٫۵ میلیارد تومانی را به خط‌مبنای هزینه بیفزاییم تا مدیر پروژه بتواند هر فراتررفتن را مستقیماً تأیید کند."
+            },
+            "c": {
+              "value": 4,
+              "satisfaction": 7,
+              "risk": 1,
+              "cost": 4
+            }
+          },
+          {
+            "text": {
+              "en": "Treat the $1.2 million ceiling as the cost estimate, because money that is not allocated will be needed sooner or later, and return unused money to the municipality only at project closure.",
+              "fa": "سقف ۶۰ میلیارد تومان را همان برآورد هزینه بگیریم، چون پول تخصیص‌نیافته دیر یا زود لازم می‌شود، و پول مصرف‌نشده را فقط هنگام بستن پروژه به شهرداری برگردانیم."
+            },
+            "c": {
+              "value": 2,
+              "satisfaction": 3,
+              "risk": 2,
+              "cost": 1
+            }
+          }
+        ],
+        "correct": 1,
+        "why": {
+          "en": "Contingency reserve is time or money for known risks with active responses, usually inside the baseline; management reserve is for unknown-unknowns, outside the cost baseline and typically released at senior management's discretion; the ceiling is the funding limit.",
+          "fa": "ذخیرهٔ احتیاطی زمان یا پول برای ریسک‌های شناخته‌شدهٔ دارای پاسخ فعال و معمولاً درون خط‌مبناست؛ ذخیرهٔ مدیریتی برای ناشناخته‌های ناشناخته، بیرون از خط‌مبنای هزینه و معمولاً به صلاحدید مدیریت ارشد آزاد می‌شود؛ سقف همان حد تأمین مالی است."
+        },
+        "source": "Guide §2.4.1 pp. 59-60",
+        "event": {
+          "en": "The structural survey is booked and may reveal repairs that nobody has priced.",
+          "fa": "بررسی سازه‌ای زمان‌بندی شده و ممکن است تعمیراتی را نشان دهد که هنوز کسی قیمت‌گذاری نکرده است."
+        }
+      },
+      {
+        "id": "SC-M8-3",
+        "module": "M8",
+        "q": {
+          "en": "How should Arman prepare a time-phased funding requirement and establish a method for monitoring financial performance?",
+          "fa": "آرمان چگونه نیاز مالی پروژه را در طول زمان پیش‌بینی کند و چه روشی برای پایش عملکرد مالی پیشنهاد دهد؟"
+        },
+        "options": [
+          {
+            "text": {
+              "en": "Request equal quarterly amounts regardless of the schedule, so funding is simple to plan and to administer.",
+              "fa": "مبالغ فصلی برابر را بی‌توجه به برنامه درخواست کنیم تا برنامه‌ریزی و اداره‌کردن تأمین مالی ساده باشد."
+            },
+            "c": {
+              "value": 3,
+              "satisfaction": 2,
+              "risk": 1,
+              "cost": 2
+            }
+          },
+          {
+            "text": {
+              "en": "Compare actual spending with the $1.2 million ceiling each month, since staying under the ceiling is what the sponsor cares about.",
+              "fa": "هزینهٔ واقعی را هر ماه با سقف ۶۰ میلیارد تومان مقایسه کنیم، چون ماندن زیر سقف همان چیزی است که حامی می‌خواهد."
+            },
+            "c": {
+              "value": 3,
+              "satisfaction": 5,
+              "risk": -1,
+              "cost": 4
+            }
+          },
+          {
+            "text": {
+              "en": "Request the full $1.2 million up front, so the project never has to wait for money to be released.",
+              "fa": "کل ۶۰ میلیارد تومان را از ابتدا درخواست کنیم تا پروژه هرگز منتظر آزادسازی پول نماند."
+            },
+            "c": {
+              "value": 5,
+              "satisfaction": 7,
+              "risk": 3,
+              "cost": 3
+            }
+          },
+          {
+            "text": {
+              "en": "Derive funding needs by period from the cost baseline and schedule, then monitor with variance, earned value, trend and reserve analysis.",
+              "fa": "نیاز تأمین مالی هر دوره را از خط‌مبنای هزینه و برنامه استخراج کنیم و با تحلیل انحراف، ارزش کسب‌شده، روند و ذخیره پایش کنیم."
+            },
+            "c": {
+              "value": 8,
+              "satisfaction": 6,
+              "risk": -6,
+              "cost": 1
+            }
+          }
+        ],
+        "correct": 3,
+        "why": {
+          "en": "Develop Budget produces project funding requirements; Monitor and Control Finances tracks expenditures, compares actual with planned costs through variance analysis, and uses earned value, trend and reserve analysis to forecast and correct.",
+          "fa": "تدوین بودجه نیازهای تأمین مالی پروژه را تولید می‌کند؛ پایش و کنترل امور مالی هزینه‌ها را دنبال می‌کند، هزینهٔ واقعی را با برنامه‌ریزی‌شده از راه تحلیل انحراف می‌سنجد و با ارزش کسب‌شده، روند و تحلیل ذخیره پیش‌بینی و اصلاح می‌کند."
+        },
+        "source": "Guide §2.4.2.3-2.4.2.4 pp. 64-65; §2.4.1 p. 59",
+        "event": null
+      },
+      {
+        "id": "SC-M9-1",
+        "module": "M9",
+        "q": {
+          "en": "How should Arman identify, analyze, and engage stakeholders, especially those with conflicting expectations?",
+          "fa": "آرمان چگونه ذی‌نفعان پروژه را شناسایی و تحلیل کند و برای جلب مشارکت افرادی با انتظارات متفاوت برنامه‌ریزی نماید؟"
+        },
+        "options": [
+          {
+            "text": {
+              "en": "Give residents a vote on construction methods, so their concerns about noise are settled before work begins.",
+              "fa": "به ساکنان در مورد شیوه‌های ساخت رأی بدهیم تا نگرانی‌شان از سر و صدا پیش از آغاز کار حل شود."
+            },
+            "c": {
+              "value": 5,
+              "satisfaction": 5,
+              "risk": 3,
+              "cost": 3
+            }
+          },
+          {
+            "text": {
+              "en": "Send residents one notice before work starts, and engage the other stakeholders through the sponsor's representative.",
+              "fa": "پیش از شروع کار یک اطلاعیه برای ساکنان بفرستیم و با دیگر ذی‌نفعان از راه نمایندهٔ حامی در ارتباط باشیم."
+            },
+            "c": {
+              "value": 1,
+              "satisfaction": 1,
+              "risk": 3,
+              "cost": 1
+            }
+          },
+          {
+            "text": {
+              "en": "Prioritize only the high-influence stakeholders, such as the sponsor and the contractor, and deal with residents' concerns when complaints arrive.",
+              "fa": "فقط ذی‌نفعان پرنفوذ مثل حامی و پیمانکار را در اولویت بگذاریم و نگرانی ساکنان را وقتی شکایت رسید رسیدگی کنیم."
+            },
+            "c": {
+              "value": 6,
+              "satisfaction": 1,
+              "risk": 6,
+              "cost": 2
+            }
+          },
+          {
+            "text": {
+              "en": "Identify stakeholders regularly, analyze their interests, influence and interdependencies, then plan engagement and communication for each group, including noise concerns.",
+              "fa": "ذی‌نفعان را منظم شناسایی و منافع، نفوذ و وابستگی‌هایشان را تحلیل کنیم و برای هر گروه مشارکت و ارتباط برنامه‌ریزی کنیم، از جمله نگرانی از سر و صدا."
+            },
+            "c": {
+              "value": 8,
+              "satisfaction": 7,
+              "risk": -6,
+              "cost": 1
+            }
+          }
+        ],
+        "correct": 3,
+        "why": {
+          "en": "Identify Stakeholders is performed regularly with analysis of interests, involvement, interdependencies, influence and impact; engagement strategies and communication plans are then developed from that analysis to increase support and minimize resistance.",
+          "fa": "شناسایی ذی‌نفعان به‌طور منظم و با تحلیل منافع، میزان درگیری، وابستگی‌ها، نفوذ و اثر انجام می‌شود؛ راهبردهای مشارکت و برنامه‌های ارتباطی از روی این تحلیل تدوین می‌شوند تا حمایت زیاد و مقاومت کم شود."
+        },
+        "source": "Guide §2.5.2 pp. 70-73; §2.5.1 pp. 68-69",
+        "event": null
+      },
+      {
+        "id": "SC-M9-2",
+        "module": "M9",
+        "q": {
+          "en": "What people, skills, materials, and equipment are required to deliver the approved work according to the schedule?",
+          "fa": "برای انجام کارهای مصوب طبق زمان‌بندی، چه نیروی انسانی، تخصص، مصالح و تجهیزاتی مورد نیاز است؟"
+        },
+        "options": [
+          {
+            "text": {
+              "en": "List resources by cost rather than by what each activity needs, so the biggest spending lines are managed first.",
+              "fa": "منابع را بر اساس هزینه و نه نیاز هر فعالیت فهرست کنیم تا پرهزینه‌ترین ردیف‌ها نخست مدیریت شوند."
+            },
+            "c": {
+              "value": 5,
+              "satisfaction": 7,
+              "risk": 1,
+              "cost": 3
+            }
+          },
+          {
+            "text": {
+              "en": "Estimate from the scope and schedule the type, quantity and characteristics of people, skills, materials and equipment, and plan for scarce ones.",
+              "fa": "از روی محدوده و برنامه نوع، تعداد و ویژگی نیرو، تخصص، مصالح و تجهیزات را برآورد و برای در دسترس‌بودن منابع کمیاب برنامه‌ریزی کنیم."
+            },
+            "c": {
+              "value": 8,
+              "satisfaction": 6,
+              "risk": -4,
+              "cost": 1
+            }
+          },
+          {
+            "text": {
+              "en": "Assume the contractor supplies everything and plan only the municipality's own staff, so the resource plan stays short, and ask the contractor to confirm its own resource needs later.",
+              "fa": "فرض کنیم پیمانکار همه‌چیز را تأمین می‌کند و فقط برای کارکنان خود شهرداری برنامه‌ریزی کنیم تا طرح منابع کوتاه بماند، و از پیمانکار بخواهیم نیازهای منابع خودش را بعداً تأیید کند."
+            },
+            "c": {
+              "value": 1,
+              "satisfaction": 2,
+              "risk": 3,
+              "cost": 2
+            }
+          },
+          {
+            "text": {
+              "en": "Estimate resources once construction starts, when the exact needs of each activity are clearer.",
+              "fa": "منابع را پس از شروع ساخت برآورد کنیم، وقتی نیاز دقیق هر فعالیت روشن‌تر است."
+            },
+            "c": {
+              "value": 4,
+              "satisfaction": 3,
+              "risk": 0,
+              "cost": 2
+            }
+          }
+        ],
+        "correct": 1,
+        "why": {
+          "en": "Estimate Resources identifies the type, quantity and characteristics of resources required, is closely tied to the schedule, and helps anticipate shortages; Plan Resource Management considers availability of, or competition for, scarce resources.",
+          "fa": "برآورد منابع نوع، تعداد و ویژگی‌های منابع موردنیاز را شناسایی می‌کند، با زمان‌بندی پیوند نزدیک دارد و به پیش‌بینی کمبودها کمک می‌کند؛ برنامه‌ریزی مدیریت منابع در دسترس‌بودن یا رقابت بر سر منابع کمیاب را در نظر می‌گیرد."
+        },
+        "source": "Guide §2.6.2.1-2.6.2.2 pp. 81-82",
+        "event": null
+      },
+      {
+        "id": "SC-M9-3",
+        "module": "M9",
+        "q": {
+          "en": "How should the team address shared-resource conflicts, communicate with residents, and establish clear responsibilities?",
+          "fa": "تعارض بر سر منابع مشترک، ارتباط با ساکنان محله و تقسیم مسئولیت‌ها چگونه مدیریت شود؟"
+        },
+        "options": [
+          {
+            "text": {
+              "en": "Let Niloofar and Kaveh agree on responsibilities between themselves, and handle residents through the contractor, without recording who is accountable for each decision.",
+              "fa": "بگذاریم نیلوفر و کاوه مسئولیت‌ها را میان خودشان توافق کنند و ساکنان را از طریق پیمانکار مدیریت کنیم، بدون ثبت اینکه مسئول هر تصمیم کیست."
+            },
+            "c": {
+              "value": 1,
+              "satisfaction": 2,
+              "risk": 3,
+              "cost": 1
+            }
+          },
+          {
+            "text": {
+              "en": "Have the sponsor reassign the specialist to this project and tell the other project afterward, then inform residents once the noisy work begins.",
+              "fa": "از حامی بخواهیم متخصص را به این پروژه منتقل کند و پروژهٔ دیگر را بعداً مطلع سازیم و ساکنان را وقتی کار پر سر و صدا آغاز شد آگاه کنیم."
+            },
+            "c": {
+              "value": 8,
+              "satisfaction": 1,
+              "risk": 6,
+              "cost": 2
+            }
+          },
+          {
+            "text": {
+              "en": "Negotiate the shared specialist's availability, level the schedule if needed, give residents a noise timetable and contact channel, and assign roles with a RACI matrix.",
+              "fa": "دسترسی متخصص مشترک را مذاکره و در صورت نیاز برنامه را تراز کنیم، برای ساکنان جدول سر و صدا و کانال تماس بگذاریم و نقش‌ها را با RACI تعیین کنیم."
+            },
+            "c": {
+              "value": 8,
+              "satisfaction": 6,
+              "risk": -4,
+              "cost": 2
+            }
+          },
+          {
+            "text": {
+              "en": "Hire a second specialist immediately and delay resident communication until the first complaints show what matters to them.",
+              "fa": "فوراً متخصص دومی استخدام کنیم و ارتباط با ساکنان را تا رسیدن نخستین شکایت‌ها که نشان می‌دهد چه چیزی برایشان مهم است به تأخیر بیندازیم."
+            },
+            "c": {
+              "value": 3,
+              "satisfaction": 6,
+              "risk": 1,
+              "cost": 4
+            }
+          }
+        ],
+        "correct": 2,
+        "why": {
+          "en": "Acquiring resources uses negotiation; resource leveling adjusts the schedule when shared or critical resources are available only at certain times; a RACI matrix assigns roles clearly across internal and external resources; and communication is planned for each stakeholder group.",
+          "fa": "تأمین منابع از مذاکره بهره می‌برد؛ تراز منابع وقتی منابع مشترک یا حیاتی فقط در زمان‌های مشخص در دسترس‌اند برنامه را تعدیل می‌کند؛ ماتریس RACI نقش‌ها را میان منابع داخلی و بیرونی روشن تعیین می‌کند؛ و ارتباط برای هر گروه ذی‌نفع برنامه‌ریزی می‌شود."
+        },
+        "source": "Guide §2.6.2.3 p. 83; Section 5 pp. 193-194; §2.5.2.3 p. 72",
+        "event": {
+          "en": "Complaints about demolition noise begin during the first week of work.",
+          "fa": "شکایت از سر و صدای تخریب در هفتهٔ اول کار آغاز می‌شود."
+        }
+      },
+      {
+        "id": "SC-M10-1",
+        "module": "M10",
+        "q": {
+          "en": "What are the project's most significant threats and opportunities, and how should they be assessed, prioritized, and assigned response owners?",
+          "fa": "مهم‌ترین تهدیدها و فرصت‌های پروژه کدام‌اند و چگونه باید ارزیابی، اولویت‌بندی و برای پاسخ‌گویی به آن‌ها مسئول تعیین شود؟"
+        },
+        "options": [
+          {
+            "text": {
+              "en": "Rank risks by cost impact alone and make the project manager the owner of every response.",
+              "fa": "ریسک‌ها را فقط بر اساس اثر هزینه‌ای رتبه‌بندی کنیم و مدیر پروژه را مالک همهٔ پاسخ‌ها بگذاریم."
+            },
+            "c": {
+              "value": 7,
+              "satisfaction": 2,
+              "risk": 4,
+              "cost": 2
+            }
+          },
+          {
+            "text": {
+              "en": "Identify risks and opportunities, assess probability and impact, rank them, choose responses such as avoid, mitigate or exploit, and name an owner for each.",
+              "fa": "ریسک‌ها و فرصت‌ها را شناسایی کنیم، احتمال و اثر را بسنجیم، رتبه‌بندی کنیم، پاسخی مثل اجتناب، کاهش یا بهره‌برداری برگزینیم و برای هرکدام مالک تعیین کنیم."
+            },
+            "c": {
+              "value": 9,
+              "satisfaction": 6,
+              "risk": -4,
+              "cost": 2
+            }
+          },
+          {
+            "text": {
+              "en": "Treat all uncertainty as a threat and put every response into one contingency amount, so risk handling stays simple, and review the total only when the contingency runs low.",
+              "fa": "همهٔ عدم‌قطعیت‌ها را تهدید بدانیم و همهٔ پاسخ‌ها را در یک مبلغ احتیاطی بگنجانیم تا مدیریت ریسک ساده بماند، و مجموع را فقط وقتی ذخیره کم شد بازبینی کنیم."
+            },
+            "c": {
+              "value": 3,
+              "satisfaction": 5,
+              "risk": 2,
+              "cost": 5
+            }
+          },
+          {
+            "text": {
+              "en": "Track only the three threats already mentioned and add new ones at the end of the project, when their effects are known.",
+              "fa": "فقط سه تهدیدی را که تاکنون گفته شده پیگیری کنیم و موارد تازه را در پایان پروژه که اثرشان معلوم است بیفزاییم."
+            },
+            "c": {
+              "value": 2,
+              "satisfaction": 3,
+              "risk": 2,
+              "cost": 3
+            }
+          }
+        ],
+        "correct": 1,
+        "why": {
+          "en": "A risk is an uncertain event that may affect objectives positively (opportunities) or negatively (threats); risks are identified iteratively, analyzed for probability and impact, and answered with responses such as avoid, mitigate, transfer, accept (threats) or exploit and enhance (opportunities).",
+          "fa": "ریسک رویدادی نامطمئن است که می‌تواند بر اهداف اثر مثبت (فرصت) یا منفی (تهدید) بگذارد؛ ریسک‌ها به‌صورت تکراری شناسایی، از نظر احتمال و اثر تحلیل و با پاسخ‌هایی مثل اجتناب، کاهش، انتقال، پذیرش (تهدیدها) یا بهره‌برداری و ارتقا (فرصت‌ها) پاسخ داده می‌شوند."
+        },
+        "source": "Guide §2.7.1 pp. 92-94; §2.7.2.2-2.7.2.4 pp. 96-97; Section 5 p. 204",
+        "event": {
+          "en": "The equipment supplier announces a delivery delay of five weeks.",
+          "fa": "تأمین‌کنندهٔ تجهیزات تأخیر پنج‌هفته‌ای در تحویل را اعلام می‌کند."
+        }
+      },
+      {
+        "id": "SC-M10-2",
+        "module": "M10",
+        "q": {
+          "en": "How might identified risks affect the existing scope, schedule, financial plans, stakeholders, and resources?",
+          "fa": "ریسک‌های شناسایی‌شده چه تأثیری می‌توانند بر محدوده، زمان‌بندی، برنامه مالی، ذی‌نفعان و منابع داشته باشند؟"
+        },
+        "options": [
+          {
+            "text": {
+              "en": "Update only the risk register, since the other plans were approved and should not be reopened.",
+              "fa": "فقط ثبت ریسک را به‌روز کنیم، چون برنامه‌های دیگر تصویب شده‌اند و نباید دوباره باز شوند."
+            },
+            "c": {
+              "value": 1,
+              "satisfaction": 1,
+              "risk": 4,
+              "cost": 1
+            }
+          },
+          {
+            "text": {
+              "en": "Keep the approved baselines unchanged and cover any impact from the $150,000 when a risk actually occurs.",
+              "fa": "خط‌مبناهای مصوب را دست‌نخورده نگه داریم و هر اثری را وقتی ریسکی واقعاً رخ داد از ۷٫۵ میلیارد تومان باقی‌مانده پوشش دهیم."
+            },
+            "c": {
+              "value": 6,
+              "satisfaction": 0,
+              "risk": 4,
+              "cost": 1
+            }
+          },
+          {
+            "text": {
+              "en": "Hold back the other plans until every risk has been resolved, so nothing is approved on shaky information, while the team waits for the municipality to confirm the funding ceiling.",
+              "fa": "برنامه‌های دیگر را نگه داریم تا همهٔ ریسک‌ها حل شوند تا چیزی بر پایهٔ اطلاعات سست تصویب نشود، و تیم منتظر تأیید سقف مالی از سوی شهرداری بماند."
+            },
+            "c": {
+              "value": 4,
+              "satisfaction": 3,
+              "risk": -2,
+              "cost": 2
+            }
+          },
+          {
+            "text": {
+              "en": "Trace each risk to the scope, schedule, cost, stakeholders and resources it touches, then add responses and reserves through change control.",
+              "fa": "هر ریسک را تا دامنه، زمان، هزینه، ذی‌نفعان و منابع تحت‌تأثیر دنبال کنیم و پاسخ‌ها و ذخیره‌ها را از راه کنترل تغییر به برنامه‌ها بیفزاییم."
+            },
+            "c": {
+              "value": 9,
+              "satisfaction": 7,
+              "risk": -4,
+              "cost": 3
+            }
+          }
+        ],
+        "correct": 3,
+        "why": {
+          "en": "Plan Risk Responses identifies ways to treat risks and allocates resources or reserves and inserts activities into project documents and the plan; the Risk domain interacts with the other domains, so impacts must be traced across them.",
+          "fa": "برنامه‌ریزی پاسخ به ریسک راه‌های برخورد با ریسک را مشخص می‌کند، منابع یا ذخیره‌ها را تخصیص می‌دهد و فعالیت‌هایی را به اسناد پروژه و برنامه می‌افزاید؛ حوزهٔ ریسک با دیگر حوزه‌ها در تعامل است و اثرها باید در همه‌شان دنبال شوند."
+        },
+        "source": "Guide §2.7.2.4 p. 97; §2.7.4 p. 101; Std §3.3 pp. 37-40",
+        "event": null
+      },
+      {
+        "id": "SC-M10-3",
+        "module": "M10",
+        "q": {
+          "en": "Which management processes should be simplified or adapted for the construction and software components, and how should those adaptations be reviewed during delivery?",
+          "fa": "کدام فرایندهای مدیریت پروژه باید متناسب با بخش عمرانی و نرم‌افزاری ساده‌سازی یا اصلاح شوند و اثربخشی این تغییرات چگونه در طول اجرا بررسی شود؟"
+        },
+        "options": [
+          {
+            "text": {
+              "en": "Tailor in order: approach, organization, then each component, adding, removing or blending processes, such as lighter reporting for software, and review at gates.",
+              "fa": "به ترتیب رویکرد، سازمان و سپس هر بخش را متناسب کنیم، فرایندها را بیفزاییم، حذف یا ترکیب کنیم، مثل گزارش‌دهی سبک‌تر برای نرم‌افزار، و در دروازه‌ها بازبینی کنیم."
+            },
+            "c": {
+              "value": 8,
+              "satisfaction": 6,
+              "risk": -6,
+              "cost": 3
+            }
+          },
+          {
+            "text": {
+              "en": "Let the software team drop its reporting entirely, since the team is small and the reports add little value for it.",
+              "fa": "به تیم نرم‌افزار اجازه دهیم گزارش‌دهی را کاملاً کنار بگذارد، چون تیم کوچک است و گزارش‌ها برایش ارزش کمی دارند."
+            },
+            "c": {
+              "value": 6,
+              "satisfaction": 0,
+              "risk": 5,
+              "cost": 1
+            }
+          },
+          {
+            "text": {
+              "en": "Apply the municipality's full reporting procedures to both components, so the whole project is reported in one consistent way, and review the procedures only at project closure.",
+              "fa": "کل تشریفات گزارش‌دهی شهرداری را برای هر دو بخش اعمال کنیم تا کل پروژه یکسان گزارش شود، و تشریفات را فقط هنگام بستن پروژه بازبینی کنیم."
+            },
+            "c": {
+              "value": 4,
+              "satisfaction": 6,
+              "risk": 3,
+              "cost": 4
+            }
+          },
+          {
+            "text": {
+              "en": "Decide the tailoring once at authorization and freeze it, so everyone works to a stable set of processes from the start.",
+              "fa": "متناسب‌سازی را یک‌بار هنگام تصویب تعیین و ثابت کنیم تا همه از ابتدا با مجموعهٔ پایدار فرایندها کار کنند."
+            },
+            "c": {
+              "value": 3,
+              "satisfaction": 3,
+              "risk": 1,
+              "cost": 3
+            }
+          }
+        ],
+        "correct": 0,
+        "why": {
+          "en": "Tailoring follows steps: select the initial approach, tailor for the organization, tailor for the project, then implement ongoing improvement; process tailoring adds, modifies, removes, blends or aligns elements, and review points, phase gates and retrospectives are the chances to inspect and adapt.",
+          "fa": "متناسب‌سازی مراحلی دارد: انتخاب رویکرد اولیه، متناسب‌سازی برای سازمان، متناسب‌سازی برای پروژه و سپس بهبود مستمر؛ متناسب‌سازی فرایند عناصر را می‌افزاید، اصلاح می‌کند، حذف می‌کند، ترکیب می‌کند یا هم‌راستا می‌کند و نقاط بازبینی، دروازه‌های فاز و بازنگری‌های دوره‌ای فرصت وارسی و تطبیق‌اند."
+        },
+        "source": "Guide §3.3.2 p. 105; §3.4 pp. 105-106; §3.4.4 p. 109",
+        "event": null
+      }
+    ]
+  }
 }

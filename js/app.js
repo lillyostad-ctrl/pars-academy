@@ -283,6 +283,74 @@ function chapterView(bk, c) {
 }
 
 /* ---------- steps ---------- */
+/* ---------- project case (one running project, decision scenarios) ---------- */
+let CS = null;
+const sgn = v => (v > 0 ? '+' : '') + nf(v);
+const caseAns = b => ((S.caseAns ||= {})[b] ||= {});
+function caseMeters(bk) {
+  const ans = caseAns(bk.id), m = {};
+  bk.case.meters.forEach(x => m[x.id] = x.start);
+  bk.case.scenarios.forEach(sc => {
+    const i = ans[sc.id]; if (i == null) return;
+    const k = sc.options[i].c;
+    m.value += k.value; m.satisfaction += k.satisfaction; m.risk += k.risk; m.cost -= k.cost;
+  });
+  bk.case.meters.forEach(x => m[x.id] = Math.max(x.min, Math.min(x.max, m[x.id])));
+  return m;
+}
+function metersHtml(bk) {
+  const m = caseMeters(bk);
+  return `<div class="meters">${bk.case.meters.map(x => {
+    const v = m[x.id], pct = (v - x.min) / (x.max - x.min) * 100;
+    const bad = x.lowerIsBetter ? (x.threshold != null && v > x.threshold) : x.kind === 'spend' ? v < 25 : false;
+    const th = x.threshold != null ? `<b class="th" style="inset-inline-start:${(x.threshold - x.min) / (x.max - x.min) * 100}%"></b>` : '';
+    return `<div class="meter ${bad ? 'warn' : ''} ${x.lowerIsBetter ? 'neg' : ''}" title="${esc(x.source)}"><div class="ml"><span>${esc(L(x.label))}</span><b>${x.kind === 'spend' ? nf(v) + '%' : nf(v)}</b></div><div class="mbar"><i style="width:${pct}%"></i>${th}</div></div>`;
+  }).join('')}</div>`;
+}
+function caseView(bk, c) {
+  const K = bk.case, scs = c.caseScenarios.map(id => K.scenarios.find(x => x.id === id)).filter(Boolean);
+  const ans = caseAns(bk.id), key = bk.id + c.id;
+  const firstOpen = scs.findIndex(x => ans[x.id] == null);
+  if (!CS || CS.key !== key) CS = { key, i: firstOpen < 0 ? scs.length : firstOpen };
+  const mods = [...new Set(scs.map(x => x.module))].map(id => K.modules.find(m => m.id === id));
+  const maxN = Math.max(...mods.map(m => m.n));
+  const people = K.characters.filter(p => p.from <= maxN);
+  const brief = `<details class="cbrief" ${!Object.keys(ans).length ? 'open' : ''}><summary><span class="ctag">${t('theCase')}</span> <b>${esc(L(K.project.name))}</b> · ${esc(L(K.project.org))}</summary>
+    <p>${esc(L(K.project.desc))}</p><p class="cons">${esc(L(K.project.constraints))}</p>
+    ${people.length ? `<div class="people">${people.map(p => `<span class="person"><b>${esc(L(p.name))}</b><small>${esc(L(p.role))}</small></span>`).join('')}</div>` : ''}
+    <p class="mute small">${esc(L(K.meters_note))}</p></details>`;
+  const dots = `<div class="cdots">${scs.map((x, i) => `<button class="cdot ${ans[x.id] != null ? (ans[x.id] === x.correct ? 'ok' : 'no') : ''} ${i === CS.i ? 'cur' : ''}" data-a="cgo" data-i="${i}" aria-label="${t('question')} ${nf(i + 1)}">${nf(i + 1)}</button>`).join('')}<button class="cdot sum ${CS.i >= scs.length ? 'cur' : ''}" data-a="cgo" data-i="${scs.length}" aria-label="${t('caseSummary')}">✓</button></div>`;
+  if (CS.i >= scs.length) {
+    const done = scs.filter(x => ans[x.id] != null), right = done.filter(x => ans[x.id] === x.correct).length;
+    return `${brief}${metersHtml(bk)}${dots}<div class="csum"><h3>${done.length === scs.length ? t('caseDone') : t('caseSummary')}</h3>
+      <p class="q">${t('correctCount')}: ${nf(right)} / ${nf(scs.length)}</p>
+      ${mods.map(m => `<div class="deliv"><span class="ctag">${t('deliverable')} · ${esc(L(m.title))}</span><p>${esc(L(m.deliverable))}</p></div>`).join('')}
+      <div class="actions">${done.length === scs.length ? nextBtn(bk, c, 'project') : `<button class="btn" data-a="cgo" data-i="${firstOpen}">${t('continue')}</button>`}<button class="btn ghost" data-a="cretry">${t('retry')}</button></div></div>`;
+  }
+  const sc = scs[CS.i], mod = K.modules.find(m => m.id === sc.module), picked = ans[sc.id];
+  const answered = picked != null;
+  const LET = S.lang === 'fa' ? ['الف', 'ب', 'ج', 'د', 'ه', 'و'] : ['A', 'B', 'C', 'D', 'E', 'F'];
+  const opts = sc.options.map((o, i) => {
+    const cls = !answered ? '' : i === sc.correct ? 'right' : i === picked ? 'wrong' : 'dim';
+    const k = o.c;
+    const deltas = answered && (i === picked || i === sc.correct) ? `<span class="deltas"><span class="d ${k.value >= 0 ? 'p' : 'n'}">${esc(L(K.meters[0].label))} ${sgn(k.value)}</span><span class="d ${k.satisfaction >= 0 ? 'p' : 'n'}">${esc(L(K.meters[1].label))} ${sgn(k.satisfaction)}</span><span class="d ${k.risk <= 0 ? 'p' : 'n'}">${esc(L(K.meters[2].label))} ${sgn(k.risk)}</span></span>` : '';
+    return `<button class="opt copt ${cls}" data-a="cpick" data-i="${i}" ${answered ? 'disabled' : ''}><span class="ol">${LET[i]}</span><span class="ot"><span>${esc(L(o.text))}</span>${deltas}</span><span class="cost">${t('cost')} ${nf(k.cost)}</span></button>`;
+  }).join('');
+  const fb = answered ? `<div class="note ${picked === sc.correct ? 'good' : ''}"><b>${picked === sc.correct ? t('correct') : t('incorrect')}</b> ${esc(L(sc.why))}<div class="src">${t('source')}: <bdi>${esc(sc.source)}</bdi></div></div>
+    ${sc.event ? `<div class="event"><b>${t('event')}:</b> ${esc(L(sc.event))}</div>` : ''}` : '';
+  return `${brief}${metersHtml(bk)}${dots}
+    <div class="cmod"><span class="ctag">${esc(L(mod.title))}</span> <small><bdi>${esc(mod.pmbok)}</bdi></small><p>${esc(L(mod.situation))}</p></div>
+    <div class="count">${t('question')} ${nf(CS.i + 1)} ${t('of')} ${nf(scs.length)}</div>
+    <p class="q">${esc(L(sc.q))}</p>${opts}${fb}
+    ${answered ? `<div class="actions"><button class="btn" data-a="cnext">${CS.i === scs.length - 1 ? t('finish') : t('nextQ')}</button></div>` : `<p class="mute small">${t('costHint')}</p>`}`;
+}
+function caseCheckDone(bk, c) {
+  const ans = caseAns(bk.id), scs = c.caseScenarios;
+  if (scs.every(id => ans[id] != null) && !P.done(bk.id, c.id, 'project')) {
+    const right = scs.filter(id => ans[id] === bk.case.scenarios.find(x => x.id === id).correct).length;
+    P.set(bk.id, c.id, 'project', { done: true, correct: right, total: scs.length });
+  }
+}
 function stepShell(bk, c, step, inner) {
   return `<div class="card page"><a class="crumb" href="#/learn/${bk.id}/${c.id}">${I.arrow.replace('<svg', '<svg class="backic"')}${t('back')} · ${t('chapter')} ${nf(bk.chapters.indexOf(c) + 1)}: <bdi>${esc(L(c.title))}</bdi></a>
   <h2>${t('s_' + step)}</h2>${inner}</div>`;
@@ -296,6 +364,7 @@ function nextBtn(bk, c, step) {
 function stepView(bk, c, step) {
   const done = P.done(bk.id, c.id, step);
   if (!hasC(c, step)) return stepShell(bk, c, step, `<div class="note">${t('comingSoon')}</div>`);
+  if (step === 'project' && bk.case && c.caseScenarios?.length) return stepShell(bk, c, step, caseView(bk, c));
   if (step === 'project') {
     const old = P.get(bk.id, c.id).project?.text || '';
     return stepShell(bk, c, step, `<p class="q" dir="auto">${esc(L(c.project))}</p>
@@ -388,6 +457,10 @@ document.addEventListener('click', e => {
     case 'close': closeModal(); break;
     case 'terms': modal(`<h3>${t('terms')}</h3><dl>${c.terms.map(x => `<dt>${esc(L(x.t))}</dt><dd>${esc(L(x.d))}</dd>`).join('')}</dl>`); break;
     case 'notes': { const k = bk.id + '/' + c.id; modal(`<h3>${t('notes')}</h3><textarea id="notes" data-note="${k}">${esc(S.notes[k] || '')}</textarea><p class="mute">${t('notesSaved')}</p>`); break; }
+    case 'cpick': { const sc = bk.case.scenarios.find(x => x.id === c.caseScenarios[CS.i]); if (caseAns(bk.id)[sc.id] == null) { caseAns(bk.id)[sc.id] = +el.dataset.i; caseCheckDone(bk, c); save(); } render(); break; }
+    case 'cnext': CS.i++; render(); break;
+    case 'cgo': CS.i = Math.max(0, +el.dataset.i); render(); break;
+    case 'cretry': { const a = caseAns(bk.id); c.caseScenarios.forEach(id => delete a[id]); CS.i = 0; save(); render(); break; }
     case 'saveProject': {
       const v = document.getElementById('proj').value.trim();
       if (v.length < 20) { document.getElementById('msg').innerHTML = `<div class="note">${t('minChars')}</div>`; break; }
@@ -426,7 +499,7 @@ document.addEventListener('change', async e => {
   } catch { toast = t('importBad'); render(); }
   render();
 });
-window.addEventListener('hashchange', () => { game = game && null; if (Q && !Q.exam) Q = null; if (route()[2] !== 'exam') { if (Q?.exam) Q = null; } document.querySelector('.scrim')?.remove(); render(); window.scrollTo(0, 0); });
+window.addEventListener('hashchange', () => { game = game && null; CS = null; if (Q && !Q.exam) Q = null; if (route()[2] !== 'exam') { if (Q?.exam) Q = null; } document.querySelector('.scrim')?.remove(); render(); window.scrollTo(0, 0); });
 
 (async () => { await loadBooks(); render(); })();
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
