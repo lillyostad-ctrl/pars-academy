@@ -213,3 +213,23 @@ html::-webkit-scrollbar{width:12px}
 .meta,.bottom,.steps{min-width:0}.meta>*,.bottom>*{min-width:0}
 .res{min-width:0}
 html,body{overflow-x:hidden;max-width:100%}
+
+/* chapter header: place in book + prerequisites live inside the hero */
+.hmeta{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:16px 40px;margin-top:20px;padding-top:16px;border-top:1px solid rgba(255,255,255,.22)}
+.hmeta>div{min-width:0;max-width:100%}
+.hmeta h4{margin:0 0 8px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.72)}
+html[lang=fa] .hmeta h4{letter-spacing:0;font-size:13px}
+.hero .part small{color:rgba(255,255,255,.8)}
+.hero .pip{background:rgba(255,255,255,.28)}
+.hero .pip.done{background:#5fe08a}
+.hero .pip.cur{background:#fff;box-shadow:0 0 0 3px rgba(255,255,255,.3)}
+.hero .chip{background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.28)}
+.hero .chip:hover{background:rgba(255,255,255,.26)}
+.hero .chip.done{background:rgba(95,224,138,.22);border-color:rgba(95,224,138,.55);color:#fff}
+.hero .hnone{font-size:14px;color:rgba(255,255,255,.85)}
+.hero .spine{scrollbar-color:rgba(255,255,255,.6) transparent}
+.hero .spine::-webkit-scrollbar-track{background:transparent}
+.hero .spine::-webkit-scrollbar-thumb{background:rgba(255,255,255,.55);border:0}
+.bottom{grid-template-columns:minmax(0,1fr)}
+.step.next{border-width:2px}
+html[dir=rtl] .hero [dir=auto]{text-align:right}html[dir=ltr] .hero [dir=auto]{text-align:left}

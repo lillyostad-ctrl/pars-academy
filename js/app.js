@@ -31,9 +31,9 @@ const P = {
   chDone: (b, c) => { const r = P.req(b, c); return r.length > 0 && r.every(k => P.done(b, c, k)); },
   bookDone: bk => bk.chapters.filter(c => P.chDone(bk.id, c.id)).length,
   bookPct: bk => bk.chapters.length ? Math.round(P.bookDone(bk) / bk.chapters.length * 100) : 0,
-  chOpen: (bk, c) => c.dependsOn.every(d => P.chDone(bk.id, d)),
+  chOpen: () => true,
   nextStep: (b, c) => P.req(b, c).find(k => !P.done(b, c, k)) || null,
-  examOpen: bk => P.bookDone(bk) === bk.chapters.length,
+  examOpen: () => true,
 };
 
 const I = {
@@ -160,17 +160,14 @@ function learnView(bid, cid, step) {
   if (!S.library.includes(bid)) { S.library.push(bid); save(); }
   if (cid === 'exam') return learnLayout(bk, null, examView(bk));
   if (!cid) {
-    const c = bk.chapters.find(c => P.chOpen(bk, c) && !P.chDone(bid, c.id)) || bk.chapters[0];
+    const c = (S.last?.b === bid && chap(bk, S.last.c)) || bk.chapters.find(c => !P.chDone(bid, c.id)) || bk.chapters[0];
     location.replace(`#/learn/${bid}/${c.id}`); return null;
   }
   const c = chap(bk, cid);
   if (!c) { go(`#/learn/${bid}`); return null; }
-  if (!P.chOpen(bk, c)) { toast = t('locked2'); location.replace(`#/learn/${bid}`); return null; }
   S.last = { b: bid, c: cid }; save();
   let main;
   if (step && STEPS.includes(step)) {
-    const k = STEPS.indexOf(step);
-    if (STEPS.slice(0, k).some(s => hasC(c, s) && !P.done(bid, cid, s))) { location.replace(`#/learn/${bid}/${cid}`); return null; }
     main = stepView(bk, c, step);
   } else main = chapterView(bk, c);
   return learnLayout(bk, c, main);
@@ -178,12 +175,12 @@ function learnView(bid, cid, step) {
 
 function learnLayout(bk, cur, main) {
   const list = bk.chapters.map(c => {
-    const done = P.chDone(bk.id, c.id), lock = !P.chOpen(bk, c);
+    const done = P.chDone(bk.id, c.id), lock = false;
     return `<li><a href="#/learn/${bk.id}/${c.id}" class="${cur?.id === c.id ? 'on' : ''} ${lock ? 'lock' : ''}" data-a="closeDrawer">
       <span style="color:var(--blue)">${I.play}</span><span>${t('chapter')} ${nf(bk.chapters.indexOf(c) + 1)}: <bdi>${esc(L(c.title))}</bdi></span>
       <span class="st">${done ? `<span class="ok">${I.check}</span>` : lock ? I.lock : ''}</span></a></li>`;
   }).join('');
-  const open = P.examOpen(bk);
+  const open = true;
   return `<div class="learn">
     <aside class="card side" id="side">
       <div class="bookhead">${cover(bk)}<div style="flex:1"><h2 dir="auto">${esc(L(bk.title))}</h2>
@@ -210,14 +207,12 @@ function chapterView(bk, c) {
   const deps = c.dependsOn.map(d => chap(bk, d)).filter(Boolean);
   const first = P.nextStep(bk.id, c.id);
   const cards = STEPS.map((k, i) => {
-    const done = P.done(bk.id, c.id, k), avail = STEPS.slice(0, i).every(s => !hasC(c, s) || P.done(bk.id, c.id, s));
+    const done = P.done(bk.id, c.id, k);
     const isNext = k === first;
     const btn = !hasC(c, k) ? `<span class="btn lockb">${t('comingSoon')}</span>` : done ? `<a class="btn ghost" href="${base}${k}">${t('review')}</a>`
-      : avail ? `<a class="btn" href="${base}${k}">${I.play} ${t('start')}</a>`
-      : `<span class="btn lockb">${I.lock} ${t('locked')}</span>`;
+      : `<a class="btn" href="${base}${k}">${I.play} ${t('start')}</a>`;
     return `<div class="card step ${isNext ? 'next' : ''} ${done ? 'done' : ''}">${I[k]}<h3>${i + 1}. ${t('s_' + k)}</h3><p>${t('d_' + k)}</p>${btn}</div>${i < 3 ? `<div class="arrow">${I.arrow}</div>` : ''}`;
   }).join('');
-  const stepper = STEPS.map(k => `<div class="sp ${hasC(c, k) ? '' : 'na'} ${P.done(bk.id, c.id, k) ? 'done' : k === first ? 'cur' : ''}"><i>${P.done(bk.id, c.id, k) ? I.check : ''}</i>${t('t_' + k)}</div>`).join('');
   return `
   <div class="hero">
     <div class="hbtns"><button class="btn white menu" data-a="drawer">${I.menu} ${t('chaptersBtn')}</button>
@@ -226,14 +221,13 @@ function chapterView(bk, c) {
     <div class="eyebrow">${t('chapter')} ${nf(idx)}</div>
     <h1 dir="auto">${esc(L(c.title))}</h1><p dir="auto">${esc(L(c.summary))}</p>
     <div class="hprog"><div class="bar"><i style="width:${pct}%"></i></div><span>${nf(pct)}% ${t('complete')}</span></div>
-  </div>
-  <div class="meta">
-    <div class="card"><h4>${t('spine')}</h4><div class="spine">${spineHtml(bk, c)}</div></div>
-    <div class="card"><h4>${t('deps')}</h4>${deps.length ? `<div class="chips">${deps.map(d => `<a class="chip ${P.chDone(bk.id, d.id) ? 'done' : ''}" href="#/learn/${bk.id}/${d.id}">${t('chapter')} ${nf(bk.chapters.indexOf(d) + 1)}: <bdi>${esc(L(d.title))}</bdi></a>`).join('')}</div>` : `<span class="mute">${t('noDeps')}</span>`}</div>
+    <div class="hmeta">
+      <div><h4>${t('spine')}</h4><div class="spine">${spineHtml(bk, c)}</div></div>
+      <div><h4>${t('deps')}</h4>${deps.length ? `<div class="chips">${deps.map(d => `<a class="chip ${P.chDone(bk.id, d.id) ? 'done' : ''}" href="#/learn/${bk.id}/${d.id}">${t('chapter')} ${nf(bk.chapters.indexOf(d) + 1)}: <bdi>${esc(L(d.title))}</bdi></a>`).join('')}</div>` : `<span class="hnone">${t('noDeps')}</span>`}</div>
+    </div>
   </div>
   <div class="steps">${cards}</div>
   <div class="bottom">
-    <div class="card"><h3>${t('progress')}</h3><div class="stepper">${stepper}</div></div>
     <div class="card"><h3>${I.folder.replace('<svg', '<svg style="vertical-align:-4px;margin-inline-end:8px"')}${t('resources')}</h3>
       <div class="res"><span class="off">${I.doc} ${t('pdf')}</span><button data-a="terms">${I.doc} ${t('terms')}</button><button data-a="notes">${I.note} ${t('notes')}</button></div></div>
   </div>`;
@@ -310,7 +304,6 @@ function quizFinishHook(bk, c) {
 
 function examView(bk) {
   const wrap = e => `<div class="card page"><h2>${t('finalExam')}</h2>${e}</div>`;
-  if (!P.examOpen(bk)) return wrap(`<p class="mute">${I.lock} ${t('examLocked')}</p>`);
   const pool = bk.finalExam?.length ? bk.finalExam : shuffle(bk.chapters.flatMap(c => c.quiz)).slice(0, 15);
   if (!pool.length) return wrap(`<p class="note">${t('comingSoon')}</p>`);
   if (!Q || Q.key !== 'exam' + bk.id) { Q = null; }
