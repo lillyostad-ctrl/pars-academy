@@ -8,6 +8,24 @@ const def = { lang: 'fa', library: [], progress: {}, custom: [], notes: {}, bm: 
 let S;
 try { S = { ...def, ...JSON.parse(localStorage.getItem(KEY) || '{}') }; } catch { S = { ...def }; }
 const ui = k => (S.ui ||= {})[k] !== false;
+const isMobile = () => matchMedia('(max-width:1000px)').matches;
+const menuKey = () => isMobile() ? 'menuM' : 'menu';
+const menuOpen = () => isMobile() ? (S.ui || {}).menuM === true : ui('menu');
+const RTL_CH = /[֐-ࣿיִ-﷿ﹰ-﻿]/, LTR_CH = /[A-Za-zÀ-ɏ]/;
+function textDir(str) { for (const ch of str) { if (RTL_CH.test(ch)) return 'rtl'; if (LTR_CH.test(ch)) return 'ltr'; } return null; }
+function inputDir(e) { e.setAttribute('dir', textDir(e.value) || textDir(e.placeholder || '') || document.documentElement.dir); }
+function fixDir(root) {
+  if (!root) return;
+  root.querySelectorAll('input:not([type=file]),textarea').forEach(inputDir);
+  root.querySelectorAll('*').forEach(el => {
+    if (el.closest('svg') || /^(INPUT|TEXTAREA|SCRIPT|STYLE)$/.test(el.tagName)) return;
+    let own = '';
+    for (const n of el.childNodes) if (n.nodeType === 3) own += n.nodeValue;
+    const only = !own.trim() && el.children.length === 1 && el.children[0].tagName === 'BDI';
+    const d = only ? textDir(el.textContent) : own.trim() && textDir(own);
+    if (d) el.setAttribute('dir', d);
+  });
+}
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} };
 
 let BOOKS = [];
@@ -108,6 +126,7 @@ function render() {
   app.innerHTML = html;
   if (keep) document.querySelector('.side') && (document.querySelector('.side').scrollTop = keep);
   if (toast) { const el = document.createElement('div'); el.className = 'note good'; el.textContent = toast; document.querySelector('main')?.prepend(el); toast = ''; }
+  fixDir(app);
 }
 
 /* ---------- home / catalog ---------- */
@@ -177,22 +196,21 @@ function learnView(bid, cid, step) {
 
 function learnLayout(bk, cur, main) {
   const list = bk.chapters.map(c => {
-    const done = P.chDone(bk.id, c.id), lock = false;
-    return `<li><a href="#/learn/${bk.id}/${c.id}" class="${cur?.id === c.id ? 'on' : ''} ${lock ? 'lock' : ''}" data-a="closeDrawer">
-      <span style="color:var(--blue)">${I.play}</span><span>${t('chapter')} ${nf(bk.chapters.indexOf(c) + 1)}: <bdi>${esc(L(c.title))}</bdi></span>
-      <span class="st">${done ? `<span class="ok">${I.check}</span>` : lock ? I.lock : ''}</span></a></li>`;
+    const done = P.chDone(bk.id, c.id), n = bk.chapters.indexOf(c) + 1;
+    return `<li><a href="#/learn/${bk.id}/${c.id}" class="${cur?.id === c.id ? 'on' : ''} ${done ? 'done' : ''}" title="${t('chapter')} ${nf(n)}: ${esc(L(c.title))}">
+      <span class="num">${nf(n)}</span><span class="ttl"><bdi>${esc(L(c.title))}</bdi></span>
+      <span class="st">${done ? `<span class="ok">${I.check}</span>` : ''}</span></a></li>`;
   }).join('');
   const open = true;
-  return `<div class="learn">
-    <aside class="card side" id="side">
+  const mo = menuOpen();
+  return `<div class="learn ${mo ? '' : 'railed'}">
+    <aside class="card side ${mo ? '' : 'rail'}" id="side">
+      <button class="railbtn" data-a="toggleMenu" aria-expanded="${mo}" title="${t('courseContent')}">${I.menu}<span class="rl">${t('courseContent')}</span><span class="rarrow">${I.arrow}</span></button>
       <div class="bookhead">${cover(bk)}<div style="flex:1"><h2 dir="auto">${esc(L(bk.title))}</h2>
         <div class="rowsb"><span>${nf(P.bookDone(bk))} ${t('of')} ${nf(bk.chapters.length)} ${t('chapters')}</span><span>${nf(P.bookPct(bk))}%</span></div>
         <div class="bar"><i style="width:${P.bookPct(bk)}%"></i></div></div></div>
-      <button class="sidetitle" data-a="toggleMenu" aria-expanded="${ui('menu')}">${I.list}<span>${t('courseContent')}</span>${I.chev}</button>
-      <div class="sbody ${ui('menu') ? '' : 'shut'}"><div>
-      <ul class="chl">${list}</ul>
-      <div class="card exam"><ul class="chl" style="padding:4px"><li><a href="#/learn/${bk.id}/exam" class="${open ? '' : 'lock'} ${cur ? '' : 'on'}" data-a="closeDrawer">${I.quiz.replace('class="big"', 'style="width:22px;height:22px"')}<span>${t('finalExam')}</span><span class="st">${open ? (S.progress[bk.id]?._exam?.done ? `<span class="ok">${I.check}</span>` : '') : I.lock}</span></a></li></ul></div>
-      </div></div>
+      <ul class="chl">${list}
+      <li class="exam"><a href="#/learn/${bk.id}/exam" class="${cur ? '' : 'on'}" title="${t('finalExam')}"><span class="num">${I.quiz.replace('class="big"', 'style="width:18px;height:18px"')}</span><span class="ttl">${t('finalExam')}</span><span class="st">${open ? (S.progress[bk.id]?._exam?.done ? `<span class="ok">${I.check}</span>` : '') : ''}</span></a></li></ul>
     </aside>
     <section>${main}</section></div>`;
 }
@@ -219,15 +237,18 @@ function chapterView(bk, c) {
   }).join('');
   return `
   <div class="hero ${ui('hero') ? '' : 'shut'}">
-    <div class="hbtns"><button class="btn white menu" data-a="drawer">${I.menu} ${t('chaptersBtn')}</button>
-      ${next ? `<a class="btn white" href="${base}${next}">${t('continue')} <span class="flip">${I.play}</span></a>` : ''}
-      <button class="btn sq ${bm ? 'on' : ''}" data-a="bm" aria-label="${t('bookmark')}">${I.mark}</button></div>
-    <button class="htitle" data-a="toggleHero" aria-expanded="${ui('hero')}">
-      <span class="eyebrow">${t('chapter')} ${nf(idx)}</span>
-      <span class="hrow"><h1 dir="auto">${esc(L(c.title))}</h1><span class="htog">${I.chev}</span></span>
-    </button>
+    <div class="htop">
+      <button class="htitle" data-a="toggleHero" aria-expanded="${ui('hero')}">
+        <span class="htog">${I.chev}</span>
+        <span class="ht"><span class="eyebrow">${t('chapter')} ${nf(idx)}</span><h1>${esc(L(c.title))}</h1></span>
+      </button>
+      <div class="hbtns">
+        ${next ? `<a class="btn white" href="${base}${next}" title="${t('continue')}"><span class="lbl">${t('continue')}</span> <span class="flip">${I.play}</span></a>` : ''}
+        <button class="btn sq ${bm ? 'on' : ''}" data-a="bm" aria-label="${t('bookmark')}">${I.mark}</button>
+      </div>
+    </div>
     <div class="hbody"><div>
-    <p dir="auto">${esc(L(c.summary))}</p>
+    <p>${esc(L(c.summary))}</p>
     <div class="hprog"><div class="bar"><i style="width:${pct}%"></i></div><span>${nf(pct)}% ${t('complete')}</span></div>
     <div class="hmeta">
       <div><h4>${t('spine')}</h4><div class="spine">${spineHtml(bk, c)}</div></div>
@@ -324,7 +345,7 @@ function examView(bk) {
 }
 
 /* ---------- modal ---------- */
-function modal(html) { const m = document.getElementById('modal'); m.innerHTML = `<div class="dlg" role="dialog" aria-modal="true">${html}<div class="actions"><button class="btn ghost" data-a="close">${t('close')}</button></div></div>`; m.hidden = false; }
+function modal(html) { const m = document.getElementById('modal'); m.innerHTML = `<div class="dlg" role="dialog" aria-modal="true">${html}<div class="actions"><button class="btn ghost" data-a="close">${t('close')}</button></div></div>`; m.hidden = false; fixDir(m); }
 const closeModal = () => { document.getElementById('modal').hidden = true; };
 
 /* ---------- events ---------- */
@@ -336,10 +357,9 @@ document.addEventListener('click', e => {
   const a = el.dataset.a, { bk, c } = cur();
   switch (a) {
     case 'toggleHero': case 'toggleMenu': {
-      const k = a === 'toggleHero' ? 'hero' : 'menu', open = !ui(k);
-      S.ui[k] = open; save();
-      (a === 'toggleHero' ? el.closest('.hero') : el.nextElementSibling).classList.toggle('shut', !open);
-      el.setAttribute('aria-expanded', open); break;
+      if (a === 'toggleHero') { const open = !ui('hero'); S.ui.hero = open; el.closest('.hero').classList.toggle('shut', !open); el.setAttribute('aria-expanded', open); }
+      else { const open = !menuOpen(); (S.ui ||= {})[menuKey()] = open; document.getElementById('side').classList.toggle('rail', !open); document.querySelector('.learn').classList.toggle('railed', !open); el.setAttribute('aria-expanded', open); }
+      save(); break;
     }
     case 'lang': S.lang = S.lang === 'fa' ? 'en' : 'fa'; save(); render(); break;
     case 'add': if (!S.library.includes(el.dataset.id)) S.library.push(el.dataset.id); save(); go('#/learn/' + el.dataset.id); break;
@@ -371,7 +391,7 @@ document.addEventListener('click', e => {
     case 'examStart': Q.started = true; render(); break;
   }
 });
-document.addEventListener('input', e => { if (e.target.dataset.note) { S.notes[e.target.dataset.note] = e.target.value; save(); } });
+document.addEventListener('input', e => { if (e.target.matches?.('input:not([type=file]),textarea')) inputDir(e.target); if (e.target.dataset.note) { S.notes[e.target.dataset.note] = e.target.value; save(); } });
 document.addEventListener('keydown', e => { if (e.key === 'Escape') { closeModal(); document.querySelector('.scrim')?.click(); } });
 document.addEventListener('submit', e => {
   if (e.target.dataset.a === 'search') { e.preventDefault(); const q = new FormData(e.target).get('q').trim(); if (q) go('#/search/' + encodeURIComponent(q)); }

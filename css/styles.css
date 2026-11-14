@@ -232,7 +232,7 @@ html[lang=fa] .hmeta h4{letter-spacing:0;font-size:13px}
 .hero .spine::-webkit-scrollbar-thumb{background:rgba(255,255,255,.55);border:0}
 .bottom{grid-template-columns:minmax(0,1fr)}
 .step.next{border-width:2px}
-html[dir=rtl] .hero [dir=auto]{text-align:right}html[dir=ltr] .hero [dir=auto]{text-align:left}
+
 
 /* collapsible chapter header + chapters menu */
 .hbody,.sbody{display:grid;grid-template-rows:1fr;transition:grid-template-rows .3s ease}
@@ -255,3 +255,97 @@ button.sidetitle .chev{margin-inline-start:auto;color:var(--mute)}
 button.sidetitle .chev{transform:rotate(180deg)}button.sidetitle[aria-expanded=false] .chev{transform:none}
 @media (max-width:800px){.hrow{padding-inline-end:0}.htog{width:34px;height:34px}}
 @media (prefers-reduced-motion:reduce){.hbody,.sbody,.chev{transition:none}}
+
+/* ===== v6: rail menu, compact hero, per-text direction ===== */
+
+.learn{transition:grid-template-columns .3s ease}
+.learn.railed{grid-template-columns:76px minmax(0,1fr)}
+.railbtn{display:flex;align-items:center;gap:10px;width:100%;padding:14px 20px;font-weight:700;color:var(--navy);border-bottom:1px solid var(--line)}
+.railbtn:hover{background:#f3f6fb}
+.railbtn .rarrow{margin-inline-start:auto;color:var(--mute);display:inline-flex}
+.railbtn .rarrow svg{transform:scaleX(-1);transition:transform .3s}
+html[dir=rtl] .railbtn .rarrow svg{transform:none}
+.side.rail .railbtn .rarrow svg{transform:none}
+html[dir=rtl] .side.rail .railbtn .rarrow svg{transform:scaleX(-1)}
+.sidetitle{display:none}
+.chl{padding:8px 10px 14px}
+.chl a{gap:10px;padding:8px 10px}
+.num{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;border:2px solid #c9d3e3;color:#33445f;font-weight:700;font-size:13px;background:#fff;transition:background .2s}
+.chl a.done .num{background:var(--green);border-color:var(--green);color:#fff}
+.chl a.on .num{background:var(--blue);border-color:var(--blue);color:#fff}
+.chl a:hover .num{border-color:var(--blue)}
+.chl .ttl{min-width:0;flex:1}
+.chl li.exam{margin-top:8px;padding-top:8px;border-top:1px dashed #c9d3e3}
+.chl li.exam a{font-weight:700}
+.exam{border:0}
+/* collapsed rail: only the numbered icons */
+.side.rail .bookhead,.side.rail .ttl,.side.rail .st,.side.rail .rl,.side.rail .railbtn>svg:first-child{display:none}
+.side.rail .railbtn{justify-content:center;padding:14px 0}
+.side.rail .railbtn .rarrow{margin:0}
+.side.rail .chl{padding:8px 0}
+.side.rail .chl a{justify-content:center;padding:6px 0}
+.side.rail .chl a.on{background:none}
+.side.rail .chl li.exam{margin:8px 14px 0}
+
+/* hero: one row (toggle + title | buttons), body collapses */
+.htop{position:relative;z-index:1;display:flex;align-items:flex-start;gap:16px}
+.htitle{flex:1;min-width:0;display:flex;align-items:flex-start;gap:14px}
+.ht{min-width:0;display:block}
+.hero h1{margin:2px 0 12px}
+.hbtns{position:static;flex:none;display:flex;gap:10px;margin:0}
+.htog{margin-top:4px}
+.hero.shut{padding:8px 16px}
+.hero.shut .htop{align-items:center}
+.hero.shut .htitle{align-items:center}
+.hero.shut .ht{display:flex;align-items:baseline;gap:10px;min-width:0}
+.hero.shut .eyebrow{flex:none;font-size:14px}
+.hero.shut h1{font-size:22px;margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.hero.shut .htog{margin:0;width:32px;height:32px}
+.hero.shut .btn{padding:6px 14px;font-size:14px}
+.hero.shut .btn.sq{width:34px;height:34px;padding:0}
+.hero.shut::after{display:none}
+.menu,.scrim{display:none!important}
+/* nothing in the header scrolls: wrap instead */
+.hero .spine{overflow:visible;flex-wrap:wrap;padding-bottom:0}
+.hero .pips{flex-wrap:wrap}
+.hero .part small{white-space:normal}
+
+@media (max-width:1000px){
+  .learn,.learn.railed{grid-template-columns:minmax(0,1fr);gap:14px}
+  .side,html[dir=rtl] .side{position:static;inset:auto;width:auto;max-height:none;transform:none;border-radius:var(--r);overflow:hidden}
+  .side .chl{max-height:none}
+  .side.rail{display:flex;align-items:center;flex-wrap:wrap}
+  .side.rail .railbtn{width:auto;border:0;padding:10px 12px}
+  .side.rail .chl{display:flex;flex-wrap:wrap;gap:4px;padding:8px 4px;flex:1}
+  .side.rail .chl a{padding:2px}
+  .side.rail .chl li.exam{margin:0;padding:0;border:0}
+  .railbtn .rarrow svg,html[dir=rtl] .railbtn .rarrow svg{transform:rotate(-90deg)}
+  .side.rail .railbtn .rarrow svg,html[dir=rtl] .side.rail .railbtn .rarrow svg{transform:rotate(90deg)}
+}
+@media (max-width:800px){
+  .hero{padding:16px}
+  .hero h1{font-size:24px;margin-bottom:8px}
+  .hero p{font-size:14px;line-height:1.7}
+  .hero .eyebrow{font-size:13px}
+  .htop{gap:10px}
+  .htitle{gap:10px}
+  .htog{width:30px;height:30px}
+  .hbtns{gap:6px}
+  .hbtns .btn{padding:8px 12px;font-size:13px}
+  .hbtns .btn .lbl{display:none}
+  .hbtns .btn.sq{width:36px;height:36px}
+  .hprog{font-size:12px}
+  .hmeta{gap:12px;margin-top:14px;padding-top:12px}
+  .pip{width:20px;height:8px}
+  .hero .chip{font-size:12px;padding:4px 10px}
+  .hero.shut{padding:6px 10px}
+  .hero.shut h1{font-size:17px}
+  .hero.shut .eyebrow{font-size:12px}
+  .hero.shut .btn{padding:6px 10px}
+  .hero.shut .btn.sq{width:32px;height:32px}
+  .hero.shut .htog{width:28px;height:28px}
+}
+/* text blocks sit on their own language's side */
+html[dir=rtl] p[dir=ltr],html[dir=rtl] h1[dir=ltr],html[dir=rtl] h2[dir=ltr],html[dir=rtl] h3[dir=ltr]{margin-left:0;margin-right:auto}
+html[dir=ltr] p[dir=rtl],html[dir=ltr] h1[dir=rtl],html[dir=ltr] h2[dir=rtl],html[dir=ltr] h3[dir=rtl]{margin-right:0;margin-left:auto}
+.ht{flex:1}
