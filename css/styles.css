@@ -102,8 +102,8 @@ main{max-width:1320px;margin:0 auto;padding:22px 24px 90px}
 .step .btn{width:100%}
 .step .lockb{background:#eceff4;color:#4c5a70;cursor:not-allowed}
 .arrow{text-align:center;color:#33445f}
-.flip{display:inline-flex}.bk{transform:scaleX(-1)}
-html[dir=rtl] .arrow svg,html[dir=rtl] .flip{transform:scaleX(-1)}html[dir=rtl] .bk{transform:none}
+.flip{display:inline-flex}.backic{transform:scaleX(-1)}
+html[dir=rtl] .arrow svg,html[dir=rtl] .flip{transform:scaleX(-1)}html[dir=rtl] .backic{transform:none}
 .bottom{display:grid;grid-template-columns:1fr 1.15fr;gap:18px;margin-top:18px}
 .bottom .card{padding:18px 22px}
 .bottom h3{margin:0 0 14px;font-size:18px}
@@ -349,3 +349,38 @@ html[dir=rtl] .side.rail .railbtn .rarrow svg{transform:scaleX(-1)}
 html[dir=rtl] p[dir=ltr],html[dir=rtl] h1[dir=ltr],html[dir=rtl] h2[dir=ltr],html[dir=rtl] h3[dir=ltr]{margin-left:0;margin-right:auto}
 html[dir=ltr] p[dir=rtl],html[dir=ltr] h1[dir=rtl],html[dir=ltr] h2[dir=rtl],html[dir=ltr] h3[dir=rtl]{margin-right:0;margin-left:auto}
 .ht{flex:1}
+
+/* ===== v7: home recent list, full-height menu, centred rail ===== */
+.recent{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px;margin-bottom:6px}
+.recent .card{padding:14px 18px}
+.recent h3{margin:0 0 8px;font-size:16px;color:var(--navy)}
+.rlist{list-style:none;margin:0;padding:0}
+.rlist a{display:flex;align-items:center;gap:12px;padding:8px 6px;border-radius:10px}
+.rlist a:hover{background:#f3f6fb}
+.rlist .rt{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px;font-size:14px;font-weight:600}
+.rlist .rt>span:first-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rlist small{color:var(--mute);font-weight:400;font-size:12px}
+.rlist .bar{height:6px}
+.rlist .pc{font-weight:700;color:var(--blue);font-size:14px;flex:none}
+.rlist .num{width:28px;height:28px;font-size:12px}
+.rlist .num.ok2{background:var(--green);border-color:var(--green);color:#fff}
+.rlist .num.ok2 svg{width:14px;stroke-width:3}
+
+@media (min-width:1001px){
+  .side{display:flex;flex-direction:column;height:calc(100vh - 110px);max-height:none;overflow:hidden}
+  .side .railbtn,.side .bookhead{flex:none}
+  .side .chl{flex:1;min-height:0;overflow-y:auto;margin:0}
+  .side.rail .chl{scrollbar-width:none}
+  .side.rail .chl::-webkit-scrollbar{display:none}
+}
+/* collapsed rail: everything centred on the rail's axis */
+.side.rail .chl{padding:10px 0;display:flex;flex-direction:column;align-items:center;gap:2px}
+.side.rail .chl li{width:100%;display:flex;justify-content:center}
+.side.rail .chl a{width:auto;padding:5px;margin:0;justify-content:center;gap:0}
+.side.rail .chl li.exam{width:44px;margin:8px auto 0;padding-top:8px;justify-content:center}
+.side.rail .railbtn{justify-content:center;gap:0;padding:14px 0}
+@media (max-width:1000px){
+  .side.rail .chl{flex-direction:row;flex-wrap:wrap;justify-content:center;align-items:center}
+  .side.rail .chl li{width:auto}
+  .side.rail .chl li.exam{width:auto;margin:0;padding:0}
+}

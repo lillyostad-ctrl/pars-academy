@@ -26,6 +26,12 @@ function fixDir(root) {
     if (d) el.setAttribute('dir', d);
   });
 }
+function logAct(b, c, k, done) {
+  const r = (S.recent ||= []).filter(x => !(x.b === b && x.c === c && x.k === k));
+  const prev = (S.recent || []).find(x => x.b === b && x.c === c && x.k === k);
+  r.unshift({ b, c, k, ts: Date.now(), done: done || !!prev?.done });
+  S.recent = r.slice(0, 12);
+}
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} };
 
 let BOOKS = [];
@@ -43,7 +49,7 @@ const chap = (b, id) => b?.chapters.find(c => c.id === id);
 const hasC = (c, k) => !c ? false : k === 'match' ? c.terms.length > 0 : k === 'quiz' ? c.quiz.length > 0 : true;
 const P = {
   get: (b, c) => S.progress[b]?.[c] || {},
-  set(b, c, key, val) { ((S.progress[b] ||= {})[c] ||= {})[key] = val; save(); },
+  set(b, c, key, val) { ((S.progress[b] ||= {})[c] ||= {})[key] = { ...val, ts: Date.now() }; logAct(b, c, key, true); save(); },
   done: (b, c, k) => !!S.progress[b]?.[c]?.[k]?.done,
   req: (b, c) => { const ch = chap(book(b), c); return STEPS.filter(k => hasC(ch, k)); },
   chPct(b, c) { const r = P.req(b, c); return r.length ? Math.round(r.filter(k => P.done(b, c, k)).length / r.length * 100) : 0; },
@@ -96,10 +102,10 @@ const route = () => { const p = (location.hash.replace(/^#\/?/, '') || 'home').s
 const go = h => { location.hash = h; };
 
 function shell(active, body) {
-  const nav = [['home', t('home'), I.home], ['learn', t('learning'), I.learn], ['catalog', t('catalog'), I.cat]];
+  const nav = [['home', t('home'), I.home], ['learn', t('learning'), I.learn]];
   return `
   <header class="top">
-    <a class="logo" href="#/home">${I.logo}<span><b>${S.lang === 'fa' ? 'آکادمی <i>پارس</i>' : 'Pars <i>Academy</i>'}</b><small>${t('tagline')}</small></span></a>
+    <a class="logo" href="#/home">${I.logo}<span><b>${S.lang === 'fa' ? 'آکادمی <i>پارس</i>' : 'Pars <i>Academy</i>'}</b></span></a>
     <nav class="nav">${nav.map(([k, l]) => `<a href="#/${k}" class="${active === k ? 'on' : ''}">${l}</a>`).join('')}</nav>
     <form class="search" data-a="search" role="search">${I.search}<input name="q" placeholder="${esc(t('search'))}" aria-label="${esc(t('search'))}"></form>
     <span class="spacer"></span>
@@ -117,8 +123,8 @@ function render() {
   const r = route();
   let html;
   if (r[0] === 'learn') html = shell('learn', learnView(r[1], r[2], r[3]));
-  else if (r[0] === 'catalog') html = shell('catalog', catalogView());
-  else if (r[0] === 'search') html = shell('catalog', searchView(r[1] || ''));
+  else if (r[0] === 'catalog') { location.replace('#/home'); return; }
+  else if (r[0] === 'search') html = shell('home', searchView(r[1] || ''));
   else html = shell('home', homeView());
   if (html == null) return;
   const app = document.getElementById('app');
@@ -144,14 +150,27 @@ function homeView() {
   const avail = BOOKS.filter(b => !S.library.includes(b.id));
   const last = S.last && book(S.last.b) && chap(book(S.last.b), S.last.c) ? S.last : null;
   return `
-  <section class="card welcome"><h1>${t('welcome')} 👋</h1><p class="mute">${t('welcomeSub')}</p>
-    ${last ? `<a class="btn" href="#/learn/${last.b}/${last.c}">${t('continue')} <span class="flip">${I.play}</span></a>` : ''}</section>
+  ${recentHtml()}
   <h2 class="sec">${t('myCourses')}</h2>
   ${mine.length ? `<div class="grid">${mine.map(bookCard).join('')}</div>` : `<div class="card empty">${t('emptyLib')}</div>`}
   <h2 class="sec">${t('addCourse')}</h2>
   <div class="grid">${avail.map(bookCard).join('')}</div>
   ${avail.length ? '' : `<p class="mute">${t('allAdded')}</p>`}
   <p>${importBtn()}</p>`;
+}
+function recentHtml() {
+  const seen = new Set(), acts = (S.recent || []).filter(x => S.library.includes(x.b) && book(x.b) && chap(book(x.b), x.c) && !seen.has(x.b + '/' + x.c) && seen.add(x.b + '/' + x.c)).slice(0, 4);
+  const half = BOOKS.filter(b => S.library.includes(b.id)).map(b => [b, P.bookPct(b), b.chapters.some(c => STEPS.some(k => P.done(b.id, c.id, k)))]).filter(([, p, started]) => p < 100 && (p > 0 || started));
+  if (!acts.length && !half.length) return '';
+  const ago = ts => { const m = Math.round((Date.now() - ts) / 60000); return m < 1 ? t('justNow') : m < 60 ? nf(m) + ' ' + t('minAgo') : m < 1440 ? nf(Math.round(m / 60)) + ' ' + t('hrAgo') : nf(Math.round(m / 1440)) + ' ' + t('dayAgo'); };
+  const actRow = x => { const bk = book(x.b), c = chap(bk, x.c), n = bk.chapters.indexOf(c) + 1, step = STEPS.includes(x.k) ? x.k : null;
+    return `<li><a href="#/learn/${x.b}/${x.c}${step ? '/' + step : ''}"><span class="num ${x.done ? 'ok2' : ''}">${x.done ? I.check : nf(n)}</span>
+      <span class="rt"><span>${t('chapter')} ${nf(n)}: <bdi>${esc(L(c.title))}</bdi></span><small>${step ? t('t_' + step) + ' · ' : ''}${x.done ? t('done') : t('visited')} · ${ago(x.ts)}</small></span></a></li>`; };
+  const halfRow = ([b, p]) => `<li><a href="#/learn/${b.id}"><span class="rt"><span><bdi>${esc(L(b.title))}</bdi></span><span class="bar"><i style="width:${p}%"></i></span></span><span class="pc">${nf(p)}%</span></a></li>`;
+  return `<section class="recent">
+    ${acts.length ? `<div class="card"><h3>${t('recentAct')}</h3><ul class="rlist">${acts.map(actRow).join('')}</ul></div>` : ''}
+    ${half.length ? `<div class="card"><h3>${t('inProgress')}</h3><ul class="rlist">${half.map(halfRow).join('')}</ul></div>` : ''}
+  </section>`;
 }
 function catalogView() {
   return `<h2 class="sec" style="margin-top:0">${t('catalog')}</h2><div class="grid">${BOOKS.map(bookCard).join('')}</div><p>${importBtn()}</p>`;
@@ -160,14 +179,14 @@ function searchView(q) {
   const n = q.toLowerCase();
   const hits = [];
   BOOKS.forEach(b => {
-    if (L(b.title).toLowerCase().includes(n)) hits.push({ b, title: L(b.title), sub: t('catalog') });
+    if (L(b.title).toLowerCase().includes(n)) hits.push({ b, title: L(b.title), sub: t('courses') });
     b.chapters.forEach(c => {
       const hay = [L(c.title), L(c.summary), ...c.terms.map(x => L(x.t) + ' ' + L(x.d))].join(' ').toLowerCase();
       if (hay.includes(n)) hits.push({ b, c, title: L(c.title), sub: L(b.title) });
     });
   });
   return `<h2 class="sec" style="margin-top:0">${t('results')} “${esc(q)}”</h2><div class="card">${hits.length ? hits.map(h =>
-    `<a class="hit-row" href="#/${S.library.includes(h.b.id) ? 'learn/' + h.b.id + (h.c ? '/' + h.c.id : '') : 'catalog'}"><b>${esc(h.title)}</b><br><span class="mute">${esc(h.sub)}</span></a>`).join('') : `<div class="empty">${t('noResults')}</div>`}</div>`;
+    `<a class="hit-row" href="#/${S.library.includes(h.b.id) ? 'learn/' + h.b.id + (h.c ? '/' + h.c.id : '') : 'home'}"><b>${esc(h.title)}</b><br><span class="mute">${esc(h.sub)}</span></a>`).join('') : `<div class="empty">${t('noResults')}</div>`}</div>`;
 }
 
 /* ---------- learn ---------- */
@@ -186,7 +205,7 @@ function learnView(bid, cid, step) {
   }
   const c = chap(bk, cid);
   if (!c) { go(`#/learn/${bid}`); return null; }
-  S.last = { b: bid, c: cid }; save();
+  S.last = { b: bid, c: cid }; logAct(bid, cid, step && STEPS.includes(step) ? step : 'chapter', false); save();
   let main;
   if (step && STEPS.includes(step)) {
     main = stepView(bk, c, step);
@@ -265,7 +284,7 @@ function chapterView(bk, c) {
 
 /* ---------- steps ---------- */
 function stepShell(bk, c, step, inner) {
-  return `<div class="card page"><a class="crumb" href="#/learn/${bk.id}/${c.id}">${I.arrow.replace('<svg', '<svg class="bk"')}${t('back')} · ${t('chapter')} ${nf(bk.chapters.indexOf(c) + 1)}: <bdi>${esc(L(c.title))}</bdi></a>
+  return `<div class="card page"><a class="crumb" href="#/learn/${bk.id}/${c.id}">${I.arrow.replace('<svg', '<svg class="backic"')}${t('back')} · ${t('chapter')} ${nf(bk.chapters.indexOf(c) + 1)}: <bdi>${esc(L(c.title))}</bdi></a>
   <h2>${t('s_' + step)}</h2>${inner}</div>`;
 }
 function nextBtn(bk, c, step) {
