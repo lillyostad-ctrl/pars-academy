@@ -233,3 +233,25 @@ html[lang=fa] .hmeta h4{letter-spacing:0;font-size:13px}
 .bottom{grid-template-columns:minmax(0,1fr)}
 .step.next{border-width:2px}
 html[dir=rtl] .hero [dir=auto]{text-align:right}html[dir=ltr] .hero [dir=auto]{text-align:left}
+
+/* collapsible chapter header + chapters menu */
+.hbody,.sbody{display:grid;grid-template-rows:1fr;transition:grid-template-rows .3s ease}
+.hbody>div,.sbody>div{overflow:hidden;min-height:0}
+.hero.shut .hbody,.sbody.shut{grid-template-rows:0fr}
+.chev{transition:transform .3s ease}
+.htitle{display:block;width:100%;text-align:start;color:inherit;padding:0;position:relative;z-index:1}
+.htitle .eyebrow{display:block}
+.hrow{display:flex;align-items:center;gap:14px;padding-inline-end:200px}
+.hrow h1{margin-bottom:10px}
+.htog{flex:none;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3)}
+.htitle:hover .htog{background:rgba(255,255,255,.28)}
+.htog .chev{transform:rotate(180deg)}.hero.shut .htog .chev{transform:none}
+.hero.shut .hrow h1{margin-bottom:0}
+.hero.shut{padding-bottom:22px}
+.hbody p{margin-top:0}
+button.sidetitle{width:100%;text-align:start;cursor:pointer;border-radius:12px}
+button.sidetitle:hover{background:#f3f6fb}
+button.sidetitle .chev{margin-inline-start:auto;color:var(--mute)}
+button.sidetitle .chev{transform:rotate(180deg)}button.sidetitle[aria-expanded=false] .chev{transform:none}
+@media (max-width:800px){.hrow{padding-inline-end:0}.htog{width:34px;height:34px}}
+@media (prefers-reduced-motion:reduce){.hbody,.sbody,.chev{transition:none}}

@@ -7,6 +7,7 @@ const PASS = 0.7;
 const def = { lang: 'fa', library: [], progress: {}, custom: [], notes: {}, bm: {}, last: null };
 let S;
 try { S = { ...def, ...JSON.parse(localStorage.getItem(KEY) || '{}') }; } catch { S = { ...def }; }
+const ui = k => (S.ui ||= {})[k] !== false;
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} };
 
 let BOOKS = [];
@@ -49,6 +50,7 @@ const I = {
   check: '<svg viewBox="0 0 24 24"><path d="M5 12.500l4.500 4.500L19 7"/></svg>',
   arrow: '<svg viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></svg>',
   mark: '<svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg>',
+  chev: '<svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>',
   menu: '<svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>',
   list: '<svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>',
   doc: '<svg viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 13h6M9 17h6"/></svg>',
@@ -186,9 +188,11 @@ function learnLayout(bk, cur, main) {
       <div class="bookhead">${cover(bk)}<div style="flex:1"><h2 dir="auto">${esc(L(bk.title))}</h2>
         <div class="rowsb"><span>${nf(P.bookDone(bk))} ${t('of')} ${nf(bk.chapters.length)} ${t('chapters')}</span><span>${nf(P.bookPct(bk))}%</span></div>
         <div class="bar"><i style="width:${P.bookPct(bk)}%"></i></div></div></div>
-      <div class="sidetitle">${I.list}<span>${t('courseContent')}</span></div>
+      <button class="sidetitle" data-a="toggleMenu" aria-expanded="${ui('menu')}">${I.list}<span>${t('courseContent')}</span>${I.chev}</button>
+      <div class="sbody ${ui('menu') ? '' : 'shut'}"><div>
       <ul class="chl">${list}</ul>
       <div class="card exam"><ul class="chl" style="padding:4px"><li><a href="#/learn/${bk.id}/exam" class="${open ? '' : 'lock'} ${cur ? '' : 'on'}" data-a="closeDrawer">${I.quiz.replace('class="big"', 'style="width:22px;height:22px"')}<span>${t('finalExam')}</span><span class="st">${open ? (S.progress[bk.id]?._exam?.done ? `<span class="ok">${I.check}</span>` : '') : I.lock}</span></a></li></ul></div>
+      </div></div>
     </aside>
     <section>${main}</section></div>`;
 }
@@ -214,17 +218,22 @@ function chapterView(bk, c) {
     return `<div class="card step ${isNext ? 'next' : ''} ${done ? 'done' : ''}">${I[k]}<h3>${i + 1}. ${t('s_' + k)}</h3><p>${t('d_' + k)}</p>${btn}</div>${i < 3 ? `<div class="arrow">${I.arrow}</div>` : ''}`;
   }).join('');
   return `
-  <div class="hero">
+  <div class="hero ${ui('hero') ? '' : 'shut'}">
     <div class="hbtns"><button class="btn white menu" data-a="drawer">${I.menu} ${t('chaptersBtn')}</button>
       ${next ? `<a class="btn white" href="${base}${next}">${t('continue')} <span class="flip">${I.play}</span></a>` : ''}
       <button class="btn sq ${bm ? 'on' : ''}" data-a="bm" aria-label="${t('bookmark')}">${I.mark}</button></div>
-    <div class="eyebrow">${t('chapter')} ${nf(idx)}</div>
-    <h1 dir="auto">${esc(L(c.title))}</h1><p dir="auto">${esc(L(c.summary))}</p>
+    <button class="htitle" data-a="toggleHero" aria-expanded="${ui('hero')}">
+      <span class="eyebrow">${t('chapter')} ${nf(idx)}</span>
+      <span class="hrow"><h1 dir="auto">${esc(L(c.title))}</h1><span class="htog">${I.chev}</span></span>
+    </button>
+    <div class="hbody"><div>
+    <p dir="auto">${esc(L(c.summary))}</p>
     <div class="hprog"><div class="bar"><i style="width:${pct}%"></i></div><span>${nf(pct)}% ${t('complete')}</span></div>
     <div class="hmeta">
       <div><h4>${t('spine')}</h4><div class="spine">${spineHtml(bk, c)}</div></div>
       <div><h4>${t('deps')}</h4>${deps.length ? `<div class="chips">${deps.map(d => `<a class="chip ${P.chDone(bk.id, d.id) ? 'done' : ''}" href="#/learn/${bk.id}/${d.id}">${t('chapter')} ${nf(bk.chapters.indexOf(d) + 1)}: <bdi>${esc(L(d.title))}</bdi></a>`).join('')}</div>` : `<span class="hnone">${t('noDeps')}</span>`}</div>
     </div>
+    </div></div>
   </div>
   <div class="steps">${cards}</div>
   <div class="bottom">
@@ -326,6 +335,12 @@ document.addEventListener('click', e => {
   const el = e.target.closest('[data-a]'); if (!el || el.tagName === 'FORM' || el.tagName === 'INPUT') return;
   const a = el.dataset.a, { bk, c } = cur();
   switch (a) {
+    case 'toggleHero': case 'toggleMenu': {
+      const k = a === 'toggleHero' ? 'hero' : 'menu', open = !ui(k);
+      S.ui[k] = open; save();
+      (a === 'toggleHero' ? el.closest('.hero') : el.nextElementSibling).classList.toggle('shut', !open);
+      el.setAttribute('aria-expanded', open); break;
+    }
     case 'lang': S.lang = S.lang === 'fa' ? 'en' : 'fa'; save(); render(); break;
     case 'add': if (!S.library.includes(el.dataset.id)) S.library.push(el.dataset.id); save(); go('#/learn/' + el.dataset.id); break;
     case 'drawer': document.getElementById('side').classList.add('open'); { const s = document.createElement('div'); s.className = 'scrim'; s.dataset.a = 'closeDrawer'; document.body.append(s); } break;
