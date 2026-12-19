@@ -35,600 +35,245 @@
       "read": [
         {
           "h": {
-            "en": "3.1 The Project Management Mindset",
-            "fa": "۳.۱ ذهنیت مدیریت پروژه"
+            "en": "Value Path: From Stakeholder Need to Value",
+            "fa": "مسیر ایجاد ارزش: از نیاز ذی‌نفعان تا ارزش"
           },
           "blocks": [
             {
               "type": "p",
               "text": {
-                "en": "Project management is much more than processes and tools; it is a mindset — a set of beliefs, ways of thinking, and habits that guide behavior and decision-making. In PMBOK® 8 this mindset has three dimensions: Proactive, Ownership, and Value-Driven.",
-                "fa": "مدیریت پروژه بسیار فراتر از فرایندها و ابزارهاست؛ یک ذهنیت است — مجموعه‌ای از باورها، شیوه‌های فکر کردن و عادت‌هایی که رفتار و تصمیم‌گیری را هدایت می‌کند. در PMBOK® 8 این ذهنیت سه بُعد دارد: پیش‌نگری (Proactive)، مالکیت و پاسخ‌گویی (Ownership)، و ارزش‌محوری (Value-Driven)."
-              }
-            },
-            {
-              "type": "p",
-              "text": {
-                "en": "These three dimensions interact with the six principles. Being proactive links to systems thinking and preventive quality; ownership emphasizes accountable leadership and empowered teams; value-driven focuses on benefits and sustainability.",
-                "fa": "این سه بُعد با شش اصل تعامل دارند. پیش‌نگری به تفکر سیستمی و کیفیت پیشگیرانه پیوند دارد؛ مالکیت بر رهبری پاسخ‌گو و تیم توانمند تأکید می‌کند؛ و ارزش‌محوری بر منافع و پایداری متمرکز است."
+                "en": "PMBOK 8 puts the value chain at the center of project management. Projects exist to turn stakeholder needs into outputs, outcomes, benefits and ultimately value.",
+                "fa": "PMBOK 8 زنجیره ارزش را در مرکز مدیریت پروژه قرار می‌دهد. پروژه‌ها برای تبدیل نیاز ذی‌نفعان به خروجی، نتیجه، منفعت و در نهایت ارزش وجود دارند."
               }
             },
             {
               "type": "img",
               "src": "images/photo_5800759049203683747_y.jpg",
               "alt": {
-                "en": "Figure 1 – Relationship between the three mindset dimensions and the six principles (conceptual grouping, not project phases)",
-                "fa": "شکل ۱ – ارتباط سه بُعد ذهنیت مدیریت پروژه با شش اصل؛ این ابعاد دسته‌بندی مفهومی‌اند و مراحل زمانی پروژه نیستند."
+                "en": "Figure – From stakeholder needs → planning → execution → product delivery → outcomes → value (PMBOK 8 Chapter 1)",
+                "fa": "شکل – از نیاز ذی‌نفعان تا برنامه‌ریزی، اجرا، تحویل محصول، پیامدها و ارزش (فصل اول PMBOK 8)"
               },
               "caption": {
-                "en": "Figure 1 – Relationship between the three mindset dimensions and the six principles (conceptual grouping, not project phases)",
-                "fa": "شکل ۱ – ارتباط سه بُعد ذهنیت مدیریت پروژه با شش اصل؛ این ابعاد دسته‌بندی مفهومی‌اند و مراحل زمانی پروژه نیستند."
+                "en": "Figure – From stakeholder needs → planning → execution → product delivery → outcomes → value (PMBOK 8 Chapter 1)",
+                "fa": "شکل – از نیاز ذی‌نفعان تا برنامه‌ریزی، اجرا، تحویل محصول، پیامدها و ارزش (فصل اول PMBOK 8)"
               }
             },
             {
-              "type": "callout",
-              "variant": "tip",
+              "type": "p",
               "text": {
-                "en": "Remember: Principles guide judgment; they are not step-by-step procedures. Use them to decide how to act when the process alone is not enough.",
-                "fa": "به یاد داشته باشید: اصول راهنمای قضاوت هستند، نه دستورالعمل گام‌به‌گام. وقتی فقط فرایند کافی نیست، از اصول برای تصمیم‌گیری استفاده کنید."
+                "en": "Understanding and managing this chain is the core of project management in the Eighth Edition.",
+                "fa": "فهم و مدیریت این زنجیره، هسته اصلی مدیریت پروژه در ویرایش هشتم است."
               }
             }
           ]
         },
         {
           "h": {
-            "en": "Principle 1 – Adopt a Holistic View",
-            "fa": "اصل ۱ – نگاه کل‌نگر (Adopt a Holistic View)"
+            "en": "Core Concepts of Project Management",
+            "fa": "مفاهیم پایه مدیریت پروژه"
           },
           "blocks": [
             {
               "type": "p",
               "text": {
-                "en": "See the project as a system of interdependent parts, relationships, constraints and feedback loops — not a collection of isolated pieces. A change in one area (scope, schedule, cost, risk, stakeholders…) usually affects others.",
-                "fa": "پروژه را سیستمی از اجزا، روابط، وابستگی‌ها، محدودیت‌ها و بازخوردها ببینید؛ نه مجموعه‌ای از قطعات مستقل. تغییر در یک حوزه (محدوده، زمان، هزینه، ریسک، ذی‌نفعان…) معمولاً حوزه‌های دیگر را تحت تأثیر قرار می‌دهد."
+                "en": "A project is a temporary endeavor undertaken to create a unique product, service or result and to create value.",
+                "fa": "پروژه تلاشی موقت برای ایجاد یک محصول، خدمت یا نتیجه منحصربه‌فرد با هدف تحقق ارزش است."
+              }
+            },
+            {
+              "type": "img",
+              "src": "images/photo_5800759049203683748_y.jpg",
+              "alt": {
+                "en": "Figure – Core concepts: Project, Value creation, Difference between Project and Operations, Stakeholders, Role of the Project Manager",
+                "fa": "شکل – مفاهیم پایه: پروژه چیست، ایجاد ارزش، تفاوت پروژه و عملیات، ذی‌نفعان و نقش مدیر پروژه"
+              },
+              "caption": {
+                "en": "Figure – Core concepts: Project, Value creation, Difference between Project and Operations, Stakeholders, Role of the Project Manager",
+                "fa": "شکل – مفاهیم پایه: پروژه چیست، ایجاد ارزش، تفاوت پروژه و عملیات، ذی‌نفعان و نقش مدیر پروژه"
               }
             },
             {
               "type": "ul",
               "items": [
                 {
-                  "en": "Strategic alignment of decisions",
-                  "fa": "هم‌راستایی راهبردی تصمیم‌ها"
+                  "en": "Project = temporary + unique context + create value",
+                  "fa": "پروژه = موقت + زمینه منحصربه‌فرد + ایجاد ارزش"
                 },
                 {
-                  "en": "Integrated view of all performance domains",
-                  "fa": "نگاه یکپارچه به همه حوزه‌های عملکرد"
+                  "en": "Operations = ongoing and repetitive",
+                  "fa": "عملیات = مستمر و تکرارشونده"
                 },
                 {
-                  "en": "Management of dependencies and interfaces",
-                  "fa": "مدیریت وابستگی‌ها و رابط‌ها"
-                },
-                {
-                  "en": "Full life-cycle thinking (design → operations → close)",
-                  "fa": "تفکر چرخه عمر کامل (طراحی تا بهره‌برداری و خاتمه)"
+                  "en": "Output → Outcome → Benefit → Value",
+                  "fa": "خروجی ← نتیجه ← منفعت ← ارزش"
                 }
               ]
-            },
-            {
-              "type": "img",
-              "src": "images/photo_5800759049203683748_y.jpg",
-              "alt": {
-                "en": "Supporting illustration – Holistic / systems view of project elements",
-                "fa": "تصویر پشتیبان – نگاه کل‌نگر و سیستمی به عناصر پروژه"
-              },
-              "caption": {
-                "en": "Supporting illustration – Holistic / systems view of project elements",
-                "fa": "تصویر پشتیبان – نگاه کل‌نگر و سیستمی به عناصر پروژه"
-              }
-            },
-            {
-              "type": "callout",
-              "variant": "tip",
-              "text": {
-                "en": "Classic trap: calculating only equipment cost when adding scope, while ignoring supplier capacity, installation windows, operational impact and risk.",
-                "fa": "خطای کلاسیک: فقط هزینه تجهیزات را هنگام افزودن محدوده حساب کردن و نادیده گرفتن ظرفیت تأمین‌کننده، پنجره‌های نصب، اثر عملیاتی و ریسک."
-              }
             }
           ]
         },
         {
           "h": {
-            "en": "Principle 2 – Focus on Value",
-            "fa": "اصل ۲ – تمرکز بر ارزش (Focus on Value)"
+            "en": "Roles and Responsibilities of the Project Manager",
+            "fa": "نقش‌ها و مسئولیت‌های مدیر پروژه"
           },
           "blocks": [
             {
               "type": "p",
               "text": {
-                "en": "Value is not the same as delivering outputs on time and budget. Outputs → Outcomes → Benefits → Value. Benefits may be realized after project close, and value includes more than financial ROI (including avoided disbenefits).",
-                "fa": "ارزش همان تحویل خروجی به‌موقع و در بودجه نیست. خروجی ← نتیجه ← منفعت ← ارزش. منافع ممکن است پس از خاتمه پروژه محقق شوند و ارزش فراتر از ROI مالی است (از جمله اجتناب از زیان‌های جانبی)."
+                "en": "The project manager integrates efforts, leads the team, manages stakeholders and drives value delivery within the authorized framework.",
+                "fa": "مدیر پروژه تلاش‌ها را یکپارچه می‌کند، تیم را هدایت می‌کند، ذی‌نفعان را مدیریت می‌کند و تحویل ارزش را در چارچوب اختیارات پیش می‌برد."
               }
             },
             {
               "type": "img",
               "src": "images/photo_5800759049203683749_y.jpg",
               "alt": {
-                "en": "Figure 2 – Logical chain: Output → Outcome → Benefit → Value",
-                "fa": "شکل ۲ – زنجیره منطقی تبدیل خروجی پروژه به ارزش؛ تحقق ارزش به استفاده مؤثر از خروجی و دستیابی به منافع وابسته است."
+                "en": "Figure – Roles and key responsibilities of the Project Manager (PMBOK 8)",
+                "fa": "شکل – نقش‌ها و مسئولیت‌های کلیدی مدیر پروژه بر اساس PMBOK 8"
               },
               "caption": {
-                "en": "Figure 2 – Logical chain: Output → Outcome → Benefit → Value",
-                "fa": "شکل ۲ – زنجیره منطقی تبدیل خروجی پروژه به ارزش؛ تحقق ارزش به استفاده مؤثر از خروجی و دستیابی به منافع وابسته است."
+                "en": "Figure – Roles and key responsibilities of the Project Manager (PMBOK 8)",
+                "fa": "شکل – نقش‌ها و مسئولیت‌های کلیدی مدیر پروژه بر اساس PMBOK 8"
               }
             },
             {
-              "type": "p",
+              "type": "callout",
+              "variant": "tip",
               "text": {
-                "en": "Sunk costs alone are never a rational reason to continue a project that no longer delivers value.",
-                "fa": "هزینه‌های انجام‌شده گذشته به‌تنهایی دلیل منطقی برای ادامه پروژه‌ای که دیگر ارزش ایجاد نمی‌کند نیستند."
+                "en": "Success is not only on-time / on-budget delivery. It is delivering the expected outcomes and value for the organization and stakeholders.",
+                "fa": "موفقیت فقط تحویل به‌موقع و در بودجه نیست؛ تحقق نتایج و ارزش مورد انتظار برای سازمان و ذی‌نفعان است."
               }
             }
           ]
         },
         {
           "h": {
-            "en": "Principle 3 – Embed Quality",
-            "fa": "اصل ۳ – نهادینه‌سازی کیفیت"
+            "en": "Output → Outcome → Benefit → Value",
+            "fa": "خروجی ← نتیجه ← منفعت ← ارزش"
           },
           "blocks": [
             {
               "type": "p",
               "text": {
-                "en": "Build quality into processes and deliverables from the start. Inspection at the end is expensive and late. Distinguish Verify (conformance to specs) from Validate (fitness for use / stakeholder acceptance).",
-                "fa": "کیفیت را از ابتدا در فرایندها و تحویل‌دادنی‌ها بسازید. بازرسی نهایی پرهزینه و دیرهنگام است. بین Verify (انطباق با مشخصات) و Validate (تناسب با نیاز و پذیرش ذی‌نفعان) تمایز قائل شوید."
+                "en": "These four concepts are related but not the same. Delivering an output does not automatically create value.",
+                "fa": "این چهار مفهوم مرتبط‌اند اما یکسان نیستند. تحویل خروجی به‌طور خودکار ارزش ایجاد نمی‌کند."
               }
             },
             {
               "type": "img",
-              "src": "images/photo_5800759049203683750_y.jpg",
+              "src": "images/photo_5800759049203683754_x.jpg",
               "alt": {
-                "en": "Quality embedded in process vs. late inspection",
-                "fa": "کیفیت نهادینه‌شده در فرایند در مقابل بازرسی دیرهنگام"
+                "en": "Figure – Project Outputs → Outcomes → Benefits",
+                "fa": "شکل – خروجی‌های پروژه ← نتایج ← منافع"
               },
               "caption": {
-                "en": "Quality embedded in process vs. late inspection",
-                "fa": "کیفیت نهادینه‌شده در فرایند در مقابل بازرسی دیرهنگام"
+                "en": "Figure – Project Outputs → Outcomes → Benefits",
+                "fa": "شکل – خروجی‌های پروژه ← نتایج ← منافع"
               }
+            },
+            {
+              "type": "ul",
+              "items": [
+                {
+                  "en": "Output = what the project produces (e.g. new equipment installed)",
+                  "fa": "خروجی = آنچه پروژه تولید می‌کند"
+                },
+                {
+                  "en": "Outcome = the change that occurs when the output is used",
+                  "fa": "نتیجه = تغییری که با استفاده از خروجی رخ می‌دهد"
+                },
+                {
+                  "en": "Benefit = measurable improvement resulting from the outcome",
+                  "fa": "منفعت = بهبود قابل اندازه‌گیری حاصل از نتیجه"
+                },
+                {
+                  "en": "Value = the overall worth of the benefits relative to the investment",
+                  "fa": "ارزش = اهمیت کل منافع نسبت به سرمایه‌گذاری"
+                }
+              ]
             }
           ]
         },
         {
           "h": {
-            "en": "Principle 5 – Integrate Sustainability (Triple Bottom Line)",
-            "fa": "اصل ۵ – یکپارچه‌سازی پایداری (مدل سه‌گانه)"
+            "en": "Project Management Mindset (3 Dimensions + 6 Principles)",
+            "fa": "ذهنیت مدیریت پروژه (سه بُعد + شش اصل)"
           },
           "blocks": [
             {
               "type": "p",
               "text": {
-                "en": "Sustainability covers People/Society, Planet/Environment, and Prosperity/Economy (Triple Bottom Line). Consider impacts across the full life cycle of the product or service.",
-                "fa": "پایداری سه بُعد دارد: انسان و جامعه، محیط زیست، و اقتصاد (Triple Bottom Line). آثار را در کل چرخه عمر محصول یا خدمت در نظر بگیرید."
+                "en": "PMBOK 8 describes the project management mindset through three dimensions: Proactive, Ownership and Value-Driven. These interact with the six principles.",
+                "fa": "PMBOK 8 ذهنیت مدیریت پروژه را با سه بُعد توضیح می‌دهد: پیش‌نگری، مالکیت/پاسخ‌گویی و ارزش‌محوری. این ابعاد با شش اصل تعامل دارند."
               }
             },
             {
               "type": "img",
               "src": "images/photo_5800759049203683755_y.jpg",
               "alt": {
-                "en": "Figure 3 – Triple Bottom Line: People, Planet, Prosperity",
-                "fa": "شکل ۳ – مدل سه‌گانه پایداری (Triple Bottom Line): انسان و جامعه، محیط زیست و اقتصاد."
+                "en": "Figure – PMP Mindset: Value-driven, Servant Leadership, Adapt & Flexible, Customer Focus, Risk Awareness, Results Oriented",
+                "fa": "شکل – ذهنیت PMP: ارزش‌محور، رهبری خدمتگزار، انعطاف‌پذیر، مشتری‌محور، آگاهی از ریسک، نتیجه‌گرا"
               },
               "caption": {
-                "en": "Figure 3 – Triple Bottom Line: People, Planet, Prosperity",
-                "fa": "شکل ۳ – مدل سه‌گانه پایداری (Triple Bottom Line): انسان و جامعه، محیط زیست و اقتصاد."
-              }
-            }
-          ]
-        },
-        {
-          "h": {
-            "en": "Principle 4 & 6 – Accountable Leadership and Empowered Culture",
-            "fa": "اصل ۴ و ۶ – رهبری پاسخ‌گو و فرهنگ توانمندساز"
-          },
-          "blocks": [
-            {
-              "type": "p",
-              "text": {
-                "en": "Leadership is about accountability and enabling others, not just a title. An empowered culture has clear decision rights, psychological safety, and shared information so teams can act without constant escalation.",
-                "fa": "رهبری یعنی پاسخ‌گویی و توانمندسازی دیگران، نه فقط عنوان سازمانی. فرهنگ توانمندساز حدود اختیار شفاف، امنیت روانی و اطلاعات مشترک دارد تا تیم بتواند بدون ارجاع مداوم عمل کند."
+                "en": "Figure – PMP Mindset: Value-driven, Servant Leadership, Adapt & Flexible, Customer Focus, Risk Awareness, Results Oriented",
+                "fa": "شکل – ذهنیت PMP: ارزش‌محور، رهبری خدمتگزار، انعطاف‌پذیر، مشتری‌محور، آگاهی از ریسک، نتیجه‌گرا"
               }
             },
             {
               "type": "img",
               "src": "images/photo_5800759049203683756_y.jpg",
               "alt": {
-                "en": "Accountable leadership and empowered team culture",
-                "fa": "رهبری پاسخ‌گو و فرهنگ تیم توانمند"
+                "en": "Figure – Triple Bottom Line (People / Planet / Profit) – Integrate Sustainability",
+                "fa": "شکل – مدل سه‌گانه پایداری: انسان و جامعه، محیط زیست و اقتصاد"
               },
               "caption": {
-                "en": "Accountable leadership and empowered team culture",
-                "fa": "رهبری پاسخ‌گو و فرهنگ تیم توانمند"
+                "en": "Figure – Triple Bottom Line (People / Planet / Profit) – Integrate Sustainability",
+                "fa": "شکل – مدل سه‌گانه پایداری: انسان و جامعه، محیط زیست و اقتصاد"
               }
+            }
+          ]
+        },
+        {
+          "h": {
+            "en": "The Six Principles",
+            "fa": "شش اصل مدیریت پروژه"
+          },
+          "blocks": [
+            {
+              "type": "ul",
+              "items": [
+                {
+                  "en": "1. Adopt a Holistic View",
+                  "fa": "۱. نگاه کل‌نگر"
+                },
+                {
+                  "en": "2. Focus on Value",
+                  "fa": "۲. تمرکز بر ارزش"
+                },
+                {
+                  "en": "3. Embed Quality into Processes and Deliverables",
+                  "fa": "۳. نهادینه‌سازی کیفیت در فرایندها و تحویل‌دادنی‌ها"
+                },
+                {
+                  "en": "4. Be an Accountable Leader",
+                  "fa": "۴. رهبری پاسخ‌گو"
+                },
+                {
+                  "en": "5. Integrate Sustainability Within All Project Areas",
+                  "fa": "۵. یکپارچه‌سازی پایداری در همه حوزه‌ها"
+                },
+                {
+                  "en": "6. Build an Empowered Culture",
+                  "fa": "۶. ایجاد فرهنگ توانمندساز"
+                }
+              ]
             },
             {
               "type": "callout",
-              "variant": "warn",
+              "variant": "tip",
               "text": {
-                "en": "Warning signs of weak empowerment: problems are hidden, decisions stall because of unclear authority, siloed work, and blame culture.",
-                "fa": "نشانه‌های ضعف توانمندسازی: پنهان‌کردن مشکلات، توقف تصمیم به‌دلیل ابهام اختیار، کار جزیره‌ای و فرهنگ سرزنش."
-              }
-            }
-          ]
-        },
-        {
-          "h": {
-            "en": "3.4.2 Principle in Action"
-          },
-          "blocks": [
-            {
-              "type": "p",
-              "text": {
-                "en": "To provide an example of the Focus on Value principle in action, consider a company that is undertaking a project to roll out a new internal technology system. A conventional approach might focus on choosing a product with the most features for the price and then customizing it to meet all of the requested stakeholder requirements. In contrast, a value-focused approach aligns the project with business outcomes like maximizing usage and adoption. A deeper look might reveal a fast-paced organizational culture that values simplicity of experience over complexity of features. By reducing features and customizations, the more simplified solution might better match the culture, and thus increase overall usage and satisfaction.",
-                "fa": "To provide an example of the Focus on Value principle in action, consider a company that is undertaking a project to roll out a new internal technology system. A conventional approach might focus on choosing a product with the most features for the price and then customizing it to meet all of the requested stakeholder requirements. In contrast, a value-focused approach aligns the project with business outcomes like maximizing usage and adoption. A deeper look might reveal a fast-paced organizational culture that values simplicity of experience over complexity of features. By reducing features and customizations, the more simplified solution might better match the culture, and thus increase overall usage and satisfaction."
-              }
-            }
-          ]
-        },
-        {
-          "h": {
-            "en": "3.4.3 Connected Performance Domains"
-          },
-          "blocks": [
-            {
-              "type": "p",
-              "text": {
-                "en": "The Focus on Value principle interacts with and elevates the practice of all project management performance domains. By applying this principle, each domain can be managed more effectively, ensuring that the project maximizes value for the stakeholders. The relevant connections between this principle and specific project management performance domains include the following:",
-                "fa": "The Focus on Value principle interacts with and elevates the practice of all project management performance domains. By applying this principle, each domain can be managed more effectively, ensuring that the project maximizes value for the stakeholders. The relevant connections between this principle and specific project management performance domains include the following:"
-              }
-            },
-            {
-              "type": "p",
-              "text": {
-                "en": "• Governance. A value-focused approach establishes frameworks and processes that help ensure decisions are made in alignment with the project's value objectives. Governance is \"right-sized\" to focus on value delivery, not bureaucracy.",
-                "fa": "• Governance. A value-focused approach establishes frameworks and processes that help ensure decisions are made in alignment with the project's value objectives. Governance is \"right-sized\" to focus on value delivery, not bureaucracy."
-              }
-            },
-            {
-              "type": "p",
-              "text": {
-                "en": "• Scope. A value-focused approach can help to define and control the project scope to ensure that all work contributes to the intended value. This approach involves continuous scope management to prevent scope creep and gold plating and to ensure that the project remains focused on delivering its key outcomes.",
-                "fa": "• Scope. A value-focused approach can help to define and control the project scope to ensure that all work contributes to the intended value. This approach involves continuous scope management to prevent scope creep and gold plating and to ensure that the project remains focused on delivering its key outcomes."
-              }
-            },
-            {
-              "type": "p",
-              "text": {
-                "en": "• Schedule. A focus on value helps to ensure that time is managed effectively to help the project to deliver the expected value by--or earlier than--the target date. This effort includes planning and controlling the project schedule to avoid delays that could diminish the project's value.",
-                "fa": "• Schedule. A focus on value helps to ensure that time is managed effectively to help the project to deliver the expected value by--or earlier than--the target date. This effort includes planning and controlling the project schedule to avoid delays that could diminish the project's value."
-              }
-            },
-            {
-              "type": "p",
-              "text": {
-                "en": "• Finance. The Focus on Value principle helps ensure that financial resources are allocated efficiently to maximize the project's value. This effort involves continuous assessment of financial performance against the business case to ensure that the project remains viable and delivers the expected financial benefits.",
-                "fa": "• Finance. The Focus on Value principle helps ensure that financial resources are allocated efficiently to maximize the project's value. This effort involves continuous assessment of financial performance against the business case to ensure that the project remains viable and delivers the expected financial benefits."
-              }
-            },
-            {
-              "type": "p",
-              "text": {
-                "en": "• Stakeholders. A value mindset can help when engaging with stakeholders to understand their needs and expectations, ensuring that the project delivers value from their perspective. Effective stakeholder engagement helps align the project's outputs with the desired outcomes and enhances stakeholder satisfaction.",
-                "fa": "• Stakeholders. A value mindset can help when engaging with stakeholders to understand their needs and expectations, ensuring that the project delivers value from their perspective. Effective stakeholder engagement helps align the project's outputs with the desired outcomes and enhances stakeholder satisfaction."
-              }
-            },
-            {
-              "type": "p",
-              "text": {
-                "en": "• Resources. Keeping a project's value proposition at the center of attention can help inform decisions around physical assets and project team talent. For example, financial constraints may not allow the hiring of specialized team members needed to achieve project goals. In that case, focusing on value can spark alternative solutions such as cross-training existing team members.",
-                "fa": "• Resources. Keeping a project's value proposition at the center of attention can help inform decisions around physical assets and project team talent. For example, financial constraints may not allow the hiring of specialized team members needed to achieve project goals. In that case, focusing on value can spark alternative solutions such as cross-training existing team members."
-              }
-            },
-            {
-              "type": "p",
-              "text": {
-                "en": "• Risk. Focusing on value helps ensure that the approach taken to address uncertainty in the project, whether responding to known or emergent threats or responding to opportunities, is pragmatic in the sense of effectiveness, efficiency, and transparency.",
-                "fa": "• Risk. Focusing on value helps ensure that the approach taken to address uncertainty in the project, whether responding to known or emergent threats or responding to opportunities, is pragmatic in the sense of effectiveness, efficiency, and transparency."
-              }
-            }
-          ]
-        },
-        {
-          "h": {
-            "en": "3.5 Embed Quality Into Processes and Deliverables"
-          },
-          "blocks": [
-            {
-              "type": "p",
-              "text": {
-                "en": "Quality is the degree to which a set of inherent characteristics of a project deliverable or process helps to meet or exceed the project's target objectives. Embedding quality includes the ability to satisfy customers and stakeholders' stated or implied needs as a matter of course, at or above target levels of efficiency (see Figure 3-4). The quality of the deliverable and the processes used to achieve it are measured by conformance to acceptance criteria, the definition of done (DoD), fitness for use, and overall efficiency. While quality thresholds typically address scope specifications, they can also apply to schedule and cost, especially for projects where the value proposition may be highly sensitive to those factors. Adopting a continuous improvement mindset optimizes processes, boosts efficiency, and enhances maturity growth for the whole organization, leading to better project outcomes and overall organizational success for present and future endeavors."
-              }
-            },
-            {
-              "type": "img",
-              "src": "images/photo_5800759049203683755_y.jpg",
-              "alt": {
-                "en": "Supporting illustration",
-                "fa": "تصویر آموزشی مرتبط"
-              },
-              "caption": {
-                "en": "Supporting figure from the chapter materials",
-                "fa": "شکل پشتیبان از مطالب فصل"
-              }
-            },
-            {
-              "type": "p",
-              "text": {
-                "en": "Foundational to embedding target quality thresholds is continuous improvement and waste elimination. These practices enable project teams to refine their processes, optimize resource utilization, and deliver outcomes that meet or exceed target objectives. Continuous improvement allows teams to proactively identify and address areas for enhancement in both deliverables and workflows, while waste elimination streamlines processes, conserving resources and improving performance. Quality spans several dimensions that apply to both deliverables and processes, including but not limited to the following:"
-              }
-            },
-            {
-              "type": "p",
-              "text": {
-                "en": "• Performance. Do the deliverables or processes function as intended by the project team and other stakeholders?"
-              }
-            },
-            {
-              "type": "p",
-              "text": {
-                "en": "• Conformity. Are the deliverables and processes aligned with specifications and fit for use?"
-              }
-            },
-            {
-              "type": "p",
-              "text": {
-                "en": "• Reliability. Do the deliverables and processes maintain the consistency necessary to meet or exceed desired outcomes?"
-              }
-            },
-            {
-              "type": "p",
-              "text": {
-                "en": "Embed Quality Into Processes and Deliverables"
-              }
-            },
-            {
-              "type": "p",
-              "text": {
-                "en": "Embed quality into processes and deliverables to maintain a consistent focus on achieving target quality thresholds. This emphasis on quality helps to ensure outcomes that meet project objectives and align with the needs, requirements, and acceptance criteria set by relevant stakeholders.~"
-              }
-            },
-            {
-              "type": "p",
-              "text": {
-                "en": "Project quality entails satisfying relevant stakeholders' expectations and fulflling project and product requirements."
-              }
-            },
-            {
-              "type": "p",
-              "text": {
-                "en": "Quality focuses on meeting acceptance criteria for deliverables."
-              }
-            },
-            {
-              "type": "p",
-              "text": {
-                "en": "Project quality entails ensuring project processes are appropriate and as effective as possible."
-              }
-            },
-            {
-              "type": "p",
-              "text": {
-                "en": "• Resilience. Can the deliverables and supporting processes cope with unforeseen failures and recover quickly?"
-              }
-            },
-            {
-              "type": "p",
-              "text": {
-                "en": "• Satisfaction. Do the deliverables and processes elicit valuable feedback from customers and/or end users, including usability and user experience?"
-              }
-            },
-            {
-              "type": "p",
-              "text": {
-                "en": "• Uniformity. Do the deliverables and processes demonstrate parity across similar outputs or workflows?"
-              }
-            },
-            {
-              "type": "p",
-              "text": {
-                "en": "• Efficiency. Are the deliverables and processes optimized to produce the greatest output with the least input?"
-              }
-            },
-            {
-              "type": "p",
-              "text": {
-                "en": "• Sustainability. Do the deliverables and processes contribute positively to economic, social, and environmental outcomes?"
-              }
-            },
-            {
-              "type": "p",
-              "text": {
-                "en": "• Compliance. Do the deliverables and processes comply with regulatory requirements and relevant industry standards, as well as organizational standards?"
-              }
-            },
-            {
-              "type": "p",
-              "text": {
-                "en": "Project teams measure quality using metrics and acceptance criteria based on project specifications. A specification is an attribute that is necessary to be present in a project deliverable to help meet or exceed a target objective. Quality is linked to the product acceptance criteria, as described in the project charter, statement of work (SOW), or other key documents. In some projects, as the project evolves through experimentation, these criteria should be regularly updated and refined. Ensuring these criteria are validated during the acceptance process is essential to meeting project objectives and delivering a successful product."
-              }
-            },
-            {
-              "type": "p",
-              "text": {
-                "en": "Quality is also relevant to the project approaches and activities used to produce the project's deliverables. Project teams can pursue the target quality thresholds of both the project and the product by providing training, conducting inspections, and performing testing. Additionally, project activities and processes are evaluated through reviews and audits. Both approaches aim to identify and prevent errors and defects, thereby maintaining an accelerated flow of completed work while pursuing target quality thresholds."
-              }
-            }
-          ]
-        },
-        {
-          "h": {
-            "en": "3.5.1 Project Impact"
-          },
-          "blocks": [
-            {
-              "type": "p",
-              "text": {
-                "en": "The objective of quality activities is to help ensure that what is delivered meets the objectives of the customer and other relevant stakeholders. The intention is to minimize the waste of resources and maximize the probability of attaining the desired outcome. This effort results in the following:",
-                "fa": "The objective of quality activities is to help ensure that what is delivered meets the objectives of the customer and other relevant stakeholders. The intention is to minimize the waste of resources and maximize the probability of attaining the desired outcome. This effort results in the following:"
-              }
-            },
-            {
-              "type": "p",
-              "text": {
-                "en": "• Moving the deliverables to the point of delivery without unnecessary delays, and",
-                "fa": "• Moving the deliverables to the point of delivery without unnecessary delays, and"
-              }
-            },
-            {
-              "type": "p",
-              "text": {
-                "en": "• Minimizing the need for rework and/or reducing material waste through the early detection and prevention of defects.",
-                "fa": "• Minimizing the need for rework and/or reducing material waste through the early detection and prevention of defects."
-              }
-            },
-            {
-              "type": "p",
-              "text": {
-                "en": "The objective of quality activities is the same whether dealing with an up-front, well-defined set of requirements or a set of requirements that is progressively elaborated and incrementally delivered.",
-                "fa": "The objective of quality activities is the same whether dealing with an up-front, well-defined set of requirements or a set of requirements that is progressively elaborated and incrementally delivered."
-              }
-            },
-            {
-              "type": "p",
-              "text": {
-                "en": "Quality management processes and practices help produce deliverables and outcomes that meet project objectives and align to the expectations, requirements, and acceptance criteria expressed by the organization and relevant stakeholders. Close attention to quality in project processes and deliverables creates positive outcomes, including the following:",
-                "fa": "Quality management processes and practices help produce deliverables and outcomes that meet project objectives and align to the expectations, requirements, and acceptance criteria expressed by the organization and relevant stakeholders. Close attention to quality in project processes and deliverables creates positive outcomes, including the following:"
-              }
-            },
-            {
-              "type": "p",
-              "text": {
-                "en": "• Project deliverables that are fit for purpose and that meet acceptance criteria, stakeholder expectations, and organizational objectives;",
-                "fa": "• Project deliverables that are fit for purpose and that meet acceptance criteria, stakeholder expectations, and organizational objectives;"
-              }
-            },
-            {
-              "type": "p",
-              "text": {
-                "en": "• Timely delivery, enhanced cost control, and attainment of the level of product quality associated with meeting or exceeding target objectives;",
-                "fa": "• Timely delivery, enhanced cost control, and attainment of the level of product quality associated with meeting or exceeding target objectives;"
-              }
-            },
-            {
-              "type": "p",
-              "text": {
-                "en": "• Reduced rework, scrap, customer complaints, and other types of waste;",
-                "fa": "• Reduced rework, scrap, customer complaints, and other types of waste;"
-              }
-            },
-            {
-              "type": "p",
-              "text": {
-                "en": "• Effective supply chain integration, increased productivity, and robust service delivery;",
-                "fa": "• Effective supply chain integration, increased productivity, and robust service delivery;"
-              }
-            },
-            {
-              "type": "p",
-              "text": {
-                "en": "• Higher project team morale and satisfaction;",
-                "fa": "• Higher project team morale and satisfaction;"
-              }
-            },
-            {
-              "type": "p",
-              "text": {
-                "en": "• Reduced negative impact on the environment, including avoiding the unnecessary consumption of natural resources and emissions due to rework activities, as well as the overhead of managing activities that may require travel; and",
-                "fa": "• Reduced negative impact on the environment, including avoiding the unnecessary consumption of natural resources and emissions due to rework activities, as well as the overhead of managing activities that may require travel; and"
-              }
-            },
-            {
-              "type": "p",
-              "text": {
-                "en": "• Better decision-making and continuous process improvement.",
-                "fa": "• Better decision-making and continuous process improvement."
-              }
-            }
-          ]
-        },
-        {
-          "h": {
-            "en": "3.5.2 Principle in Action"
-          },
-          "blocks": [
-            {
-              "type": "p",
-              "text": {
-                "en": "To provide an example of the Embed Quality Into Processes and Deliverables principle in action, consider a company that is expanding its wholesale shipping services to support an unfamiliar regional market. A conventional approach would focus on meeting the governmental shipping specifications for each target market and ensuring compliance with regulatory requirements.",
-                "fa": "To provide an example of the Embed Quality Into Processes and Deliverables principle in action, consider a company that is expanding its wholesale shipping services to support an unfamiliar regional market. A conventional approach would focus on meeting the governmental shipping specifications for each target market and ensuring compliance with regulatory requirements."
-              }
-            },
-            {
-              "type": "p",
-              "text": {
-                "en": "In contrast, a quality-driven approach would investigate the expectations of the broader stakeholder system, including target distributors and retailers. This deeper analysis might reveal that high-value customers have stricter standards than regulatory bodies, which could influence packaging, delivery times, or product handling. By addressing these higher standards, the company not only meets legal requirements but also exceeds customer expectations, leading to stronger market entry, enhanced customer satisfaction, and potentially greater market share.",
-                "fa": "In contrast, a quality-driven approach would investigate the expectations of the broader stakeholder system, including target distributors and retailers. This deeper analysis might reveal that high-value customers have stricter standards than regulatory bodies, which could influence packaging, delivery times, or product handling. By addressing these higher standards, the company not only meets legal requirements but also exceeds customer expectations, leading to stronger market entry, enhanced customer satisfaction, and potentially greater market share."
-              }
-            }
-          ]
-        },
-        {
-          "h": {
-            "en": "3.5.3 Connected Performance Domains"
-          },
-          "blocks": [
-            {
-              "type": "p",
-              "text": {
-                "en": "The Embed Quality Into Processes and Deliverables principle is critical in all project management performance domains because it is essential to ensuring that project outcomes meet stakeholder needs and expectations. This principle should be embedded in the project's design across people, processes, and structure. Different industries, companies, and contexts have different approaches to quality, but commitment to achieving the right level of quality is entrenched in the successful outcomes of all projects, across domain areas. A lack of commitment to the right level of quality in any domain can lead to erosion of the end result and poor project outcomes. This quality-focused principle affects the performance domains in the following ways:",
-                "fa": "The Embed Quality Into Processes and Deliverables principle is critical in all project management performance domains because it is essential to ensuring that project outcomes meet stakeholder needs and expectations. This principle should be embedded in the project's design across people, processes, and structure. Different industries, companies, and contexts have different approaches to quality, but commitment to achieving the right level of quality is entrenched in the successful outcomes of all projects, across domain areas. A lack of commitment to the right level of quality in any domain can lead to erosion of the end result and poor project outcomes. This quality-focused principle affects the performance domains in the following ways:"
-              }
-            },
-            {
-              "type": "p",
-              "text": {
-                "en": "• Governance. Embedding quality into governance processes improves transparency and accountability. Governance structures help ensure that quality standards are met and can enable decisions that prioritize quality in all project activities.",
-                "fa": "• Governance. Embedding quality into governance processes improves transparency and accountability. Governance structures help ensure that quality standards are met and can enable decisions that prioritize quality in all project activities."
-              }
-            },
-            {
-              "type": "p",
-              "text": {
-                "en": "• Scope. The connection between quality and the Scope performance domain is particularly strong, as scope management inherently involves quality management activities. Ensuring that project deliverables meet the requirements, necessary standards, and specifications is an important aspect of scope management. By embedding the right level of quality into the scope, the project team can ensure that all deliverables are not only completed within the defined boundaries, but also meet quality standards, which prevents rework and ensures stakeholder satisfaction.",
-                "fa": "• Scope. The connection between quality and the Scope performance domain is particularly strong, as scope management inherently involves quality management activities. Ensuring that project deliverables meet the requirements, necessary standards, and specifications is an important aspect of scope management. By embedding the right level of quality into the scope, the project team can ensure that all deliverables are not only completed within the defined boundaries, but also meet quality standards, which prevents rework and ensures stakeholder satisfaction."
-              }
-            },
-            {
-              "type": "p",
-              "text": {
-                "en": "• Schedule. An emphasis on quality has implications for the project's schedule. Examples include ensuring scheduling practices and artifacts are reviewed for completeness and correctness; integrating product quality reviews as scheduled milestones; and practicing a \"shift-left\" approach, where quality practices are prioritized as early in the project life cycle as possible.",
-                "fa": "• Schedule. An emphasis on quality has implications for the project's schedule. Examples include ensuring scheduling practices and artifacts are reviewed for completeness and correctness; integrating product quality reviews as scheduled milestones; and practicing a \"shift-left\" approach, where quality practices are prioritized as early in the project life cycle as possible."
-              }
-            },
-            {
-              "type": "p",
-              "text": {
-                "en": "• Finance. Embedding quality into finance helps control costs by preventing rework and reducing waste. Aligning financial management with quality objectives supports cost control while pursuing the project's objectives.",
-                "fa": "• Finance. Embedding quality into finance helps control costs by preventing rework and reducing waste. Aligning financial management with quality objectives supports cost control while pursuing the project's objectives."
-              }
-            },
-            {
-              "type": "p",
-              "text": {
-                "en": "• Stakeholders. Quality in this performance domain helps ensure that stakeholder expectations are met. Through continuous communication, stakeholder feedback is integrated into the project aspects, leading to increased satisfaction, collaboration, and credibility.",
-                "fa": "• Stakeholders. Quality in this performance domain helps ensure that stakeholder expectations are met. Through continuous communication, stakeholder feedback is integrated into the project aspects, leading to increased satisfaction, collaboration, and credibility."
-              }
-            },
-            {
-              "type": "p",
-              "text": {
-                "en": "• Resources. In this performance domain, embedding quality can ensure that the right resources are allocated to maintain target quality thresholds. This effort includes using skilled personnel and appropriate tools, helping to ensure that the project is adequately supported to deliver the intended results.",
-                "fa": "• Resources. In this performance domain, embedding quality can ensure that the right resources are allocated to maintain target quality thresholds. This effort includes using skilled personnel and appropriate tools, helping to ensure that the project is adequately supported to deliver the intended results."
-              }
-            },
-            {
-              "type": "p",
-              "text": {
-                "en": "• Risk. The Risk performance domain encompasses the proactive management of qualityrelated risks. By embedding quality into every aspect of the project, potential quality issues can be anticipated and mitigated, reducing the risk of defects and noncompliance.",
-                "fa": "• Risk. The Risk performance domain encompasses the proactive management of qualityrelated risks. By embedding quality into every aspect of the project, potential quality issues can be anticipated and mitigated, reducing the risk of defects and noncompliance."
+                "en": "Principles guide professional judgment. They are not step-by-step procedures. Use them when process alone is not enough.",
+                "fa": "اصول راهنمای قضاوت حرفه‌ای هستند، نه دستورالعمل گام‌به‌گام. وقتی فقط فرایند کافی نیست از آن‌ها استفاده کنید."
               }
             }
           ]
@@ -675,54 +320,20 @@
             {
               "type": "p",
               "text": {
-                "en": "A project life cycle is the series of phases that a project passes through from start to completion. Phases are collections of logically related activities that culminate in the completion of one or more deliverables.",
-                "fa": "چرخه عمر پروژه مجموعه‌ای از فازهاست که پروژه از آغاز تا تکمیل طی می‌کند. هر فاز مجموعه‌ای از فعالیت‌های منطقاً مرتبط است که به تکمیل یک یا چند تحویل‌دادنی ختم می‌شود."
-              }
-            },
-            {
-              "type": "p",
-              "text": {
-                "en": "Distinguish: Project life cycle vs. Product life cycle. Also distinguish Phase, Activity, and Milestone.",
-                "fa": "تمایز قائل شوید بین: چرخه عمر پروژه و چرخه عمر محصول. همچنین بین فاز، فعالیت و نقطه عطف (Milestone)."
-              }
-            },
-            {
-              "type": "img",
-              "src": "images/photo_5800759049203683757_y.jpg",
-              "alt": {
-                "en": "Figure – Example sequence of project phases (number and order are tailored)",
-                "fa": "شکل ۱ – نمونه‌ای از توالی فازهای پروژه. ترتیب و تعداد فازها باید متناسب با ماهیت و پیچیدگی هر پروژه تعیین شود."
-              },
-              "caption": {
-                "en": "Figure – Example sequence of project phases (number and order are tailored)",
-                "fa": "شکل ۱ – نمونه‌ای از توالی فازهای پروژه. ترتیب و تعداد فازها باید متناسب با ماهیت و پیچیدگی هر پروژه تعیین شود."
-              }
-            }
-          ]
-        },
-        {
-          "h": {
-            "en": "Phase Gates",
-            "fa": "دروازه فازی (Phase Gate)"
-          },
-          "blocks": [
-            {
-              "type": "p",
-              "text": {
-                "en": "A phase gate is a review at the end of a phase where a decision is made to continue, modify, or stop the project (or the next phase). It is a key governance and risk-control mechanism.",
-                "fa": "دروازه فازی بررسی در پایان فاز است که در آن تصمیم گرفته می‌شود پروژه (یا فاز بعدی) ادامه یابد، اصلاح شود یا متوقف گردد. این یکی از سازوکارهای مهم حاکمیت و کنترل ریسک است."
+                "en": "A project life cycle is the series of phases a project passes through from start to completion. It provides the framework for organizing and managing the work.",
+                "fa": "چرخه عمر پروژه مجموعه‌ای از فازهاست که پروژه از آغاز تا تکمیل طی می‌کند و چارچوب سازمان‌دهی و مدیریت کار را فراهم می‌سازد."
               }
             },
             {
               "type": "img",
               "src": "images/photo_5800759049203683758_y.jpg",
               "alt": {
-                "en": "Phase gate decision points in the life cycle",
-                "fa": "نقاط تصمیم‌گیری دروازه فازی در چرخه عمر"
+                "en": "Figure – Project lifecycle stages with key activities and deliverables",
+                "fa": "شکل – مراحل چرخه عمر پروژه همراه با فعالیت‌ها و تحویل‌دادنی‌های کلیدی"
               },
               "caption": {
-                "en": "Phase gate decision points in the life cycle",
-                "fa": "نقاط تصمیم‌گیری دروازه فازی در چرخه عمر"
+                "en": "Figure – Project lifecycle stages with key activities and deliverables",
+                "fa": "شکل – مراحل چرخه عمر پروژه همراه با فعالیت‌ها و تحویل‌دادنی‌های کلیدی"
               }
             }
           ]
@@ -730,105 +341,97 @@
         {
           "h": {
             "en": "Development Approaches",
-            "fa": "رویکردهای توسعه پروژه"
+            "fa": "رویکردهای توسعه"
           },
           "blocks": [
             {
               "type": "p",
               "text": {
-                "en": "PMBOK 8 recognizes several development approaches. The choice depends on requirements stability, risk, regulations, stakeholder involvement and team capability.",
-                "fa": "PMBOK 8 چند رویکرد توسعه را به رسمیت می‌شناسد. انتخاب به پایداری نیازمندی‌ها، ریسک، مقررات، مشارکت ذی‌نفعان و توان تیم بستگی دارد."
+                "en": "PMBOK 8 recognizes Predictive, Adaptive, Iterative, Incremental and Hybrid approaches. The choice depends on requirements stability, risk, regulations and team capability.",
+                "fa": "PMBOK 8 رویکردهای پیش‌بینانه، تطبیقی، تکرارشونده، افزایشی و ترکیبی را به رسمیت می‌شناسد. انتخاب به پایداری نیازمندی‌ها، ریسک، مقررات و توان تیم بستگی دارد."
               }
             },
             {
-              "type": "ul",
-              "items": [
-                {
-                  "en": "Predictive (plan-driven / waterfall-like)",
-                  "fa": "پیش‌بینانه (برنامه‌محور)"
-                },
-                {
-                  "en": "Adaptive (Agile / change-driven)",
-                  "fa": "تطبیقی (چابک / تغییرمحور)"
-                },
-                {
-                  "en": "Iterative",
-                  "fa": "تکرارشونده (Iterative)"
-                },
-                {
-                  "en": "Incremental",
-                  "fa": "افزایشی (Incremental)"
-                },
-                {
-                  "en": "Hybrid",
-                  "fa": "ترکیبی (Hybrid)"
-                }
-              ]
+              "type": "img",
+              "src": "images/photo_5800759049203683757_y.jpg",
+              "alt": {
+                "en": "Figure 2-7 – Development Approaches continuum: Predictive → Hybrid → Adaptive",
+                "fa": "شکل – پیوستار رویکردهای توسعه: پیش‌بینانه ← ترکیبی ← تطبیقی"
+              },
+              "caption": {
+                "en": "Figure 2-7 – Development Approaches continuum: Predictive → Hybrid → Adaptive",
+                "fa": "شکل – پیوستار رویکردهای توسعه: پیش‌بینانه ← ترکیبی ← تطبیقی"
+              }
+            },
+            {
+              "type": "img",
+              "src": "images/photo_5800759049203683767_y.jpg",
+              "alt": {
+                "en": "Figure – Project Methodology Selection flowchart",
+                "fa": "شکل – فلوچارت انتخاب روش‌شناسی پروژه"
+              },
+              "caption": {
+                "en": "Figure – Project Methodology Selection flowchart",
+                "fa": "شکل – فلوچارت انتخاب روش‌شناسی پروژه"
+              }
+            }
+          ]
+        },
+        {
+          "h": {
+            "en": "The 5 Project Management Focus Areas",
+            "fa": "پنج حوزه تمرکز مدیریت پروژه"
+          },
+          "blocks": [
+            {
+              "type": "p",
+              "text": {
+                "en": "Initiating, Planning, Executing, Monitoring & Controlling, and Closing. Monitoring & Controlling runs throughout the project, not only at the end of execution.",
+                "fa": "آغازین، برنامه‌ریزی، اجرا، نظارت و کنترل، و خاتمه. نظارت و کنترل در سراسر پروژه جریان دارد و محدود به پایان اجرا نیست."
+              }
             },
             {
               "type": "img",
               "src": "images/photo_5800759049203683759_y.jpg",
               "alt": {
-                "en": "Figure – Conceptual guide for selecting a development approach",
-                "fa": "شکل ۲ – راهنمای مفهومی انتخاب رویکرد توسعه. رویکرد نهایی با توجه به نیازمندی‌ها، ریسک، مقررات، ذی‌نفعان و توان تیم انتخاب می‌شود."
+                "en": "Figure – The 5 Project Management Process Groups / Focus Areas",
+                "fa": "شکل – پنج گروه فرایندی / حوزه تمرکز مدیریت پروژه"
               },
               "caption": {
-                "en": "Figure – Conceptual guide for selecting a development approach",
-                "fa": "شکل ۲ – راهنمای مفهومی انتخاب رویکرد توسعه. رویکرد نهایی با توجه به نیازمندی‌ها، ریسک، مقررات، ذی‌نفعان و توان تیم انتخاب می‌شود."
+                "en": "Figure – The 5 Project Management Process Groups / Focus Areas",
+                "fa": "شکل – پنج گروه فرایندی / حوزه تمرکز مدیریت پروژه"
               }
             }
           ]
         },
         {
           "h": {
-            "en": "Delivery Cadence Patterns",
-            "fa": "الگوهای ریتم تحویل"
+            "en": "Delivery Cadence & Control Cycle",
+            "fa": "ریتم تحویل و چرخه کنترل"
           },
           "blocks": [
             {
-              "type": "p",
-              "text": {
-                "en": "Four main delivery rhythm patterns: Single delivery, Multiple deliveries, Periodic deliveries, and Continuous delivery.",
-                "fa": "چهار الگوی اصلی ریتم تحویل: تحویل یک‌باره، تحویل‌های متعدد، تحویل دوره‌ای و تحویل مستمر."
+              "type": "img",
+              "src": "images/photo_5800759049203683766_y.jpg",
+              "alt": {
+                "en": "Figure – Project Control Cycle (Objectives → Planning → Data → Variance → Gap → Corrective → Monitoring)",
+                "fa": "شکل – چرخه کنترل پروژه"
+              },
+              "caption": {
+                "en": "Figure – Project Control Cycle (Objectives → Planning → Data → Variance → Gap → Corrective → Monitoring)",
+                "fa": "شکل – چرخه کنترل پروژه"
               }
             },
             {
               "type": "img",
-              "src": "images/photo_5800759049203683763_y.jpg",
+              "src": "images/photo_5800759049203683770_y.jpg",
               "alt": {
-                "en": "Figure – Four main delivery cadence patterns",
-                "fa": "شکل ۳ – چهار الگوی اصلی ریتم تحویل: یک‌باره، متعدد، دوره‌ای و مستمر."
+                "en": "Figure – Project Template Lifecycle: Discovery → Design → Develop → Deploy",
+                "fa": "شکل – چرخه عمر الگوی پروژه"
               },
               "caption": {
-                "en": "Figure – Four main delivery cadence patterns",
-                "fa": "شکل ۳ – چهار الگوی اصلی ریتم تحویل: یک‌باره، متعدد، دوره‌ای و مستمر."
-              }
-            }
-          ]
-        },
-        {
-          "h": {
-            "en": "Focus Areas (Process Groups view)",
-            "fa": "حوزه‌های تمرکز (نگاه گروه‌های فرایندی)"
-          },
-          "blocks": [
-            {
-              "type": "p",
-              "text": {
-                "en": "The five focus areas — Initiating, Planning, Executing, Monitoring & Controlling, and Closing — cut across the performance domains. Monitoring & Controlling runs throughout, not only at the end of execution.",
-                "fa": "پنج حوزه تمرکز — آغازین، برنامه‌ریزی، اجرا، نظارت و کنترل، و خاتمه — حوزه‌های عملکرد را پوشش می‌دهند. نظارت و کنترل در سراسر پروژه جریان دارد و محدود به پایان اجرا نیست."
-              }
-            },
-            {
-              "type": "img",
-              "src": "images/photo_5800759049203683764_y.jpg",
-              "alt": {
-                "en": "Figure – Five project management focus areas",
-                "fa": "شکل ۴ – پنج حوزه تمرکز مدیریت پروژه. نظارت و کنترل در کنار سایر حوزه‌ها جریان دارد."
-              },
-              "caption": {
-                "en": "Figure – Five project management focus areas",
-                "fa": "شکل ۴ – پنج حوزه تمرکز مدیریت پروژه. نظارت و کنترل در کنار سایر حوزه‌ها جریان دارد."
+                "en": "Figure – Project Template Lifecycle: Discovery → Design → Develop → Deploy",
+                "fa": "شکل – چرخه عمر الگوی پروژه"
               }
             }
           ]
@@ -871,6 +474,18 @@
               "text": {
                 "en": "Project governance is applicable across all project management approaches, including predictive, adaptive, and hybrid, with variations based on industry, organizational context, and project specifics. Governance consists of the framework, functions, and processes that guide project management decisions and activities to optimize the project's value delivery. This governance framework is holistic and integrative, considering all other performance domains.",
                 "fa": "Project governance is applicable across all project management approaches, including predictive, adaptive, and hybrid, with variations based on industry, organizational context, and project specifics. Governance consists of the framework, functions, and processes that guide project management decisions and activities to optimize the project's value delivery. This governance framework is holistic and integrative, considering all other performance domains."
+              }
+            },
+            {
+              "type": "img",
+              "src": "images/photo_5800759049203683763_y.jpg",
+              "alt": {
+                "en": "Various tools & techniques used in project management",
+                "fa": "ابزارها و تکنیک‌های مختلف مورد استفاده در مدیریت پروژه"
+              },
+              "caption": {
+                "en": "Various tools & techniques used in project management",
+                "fa": "ابزارها و تکنیک‌های مختلف مورد استفاده در مدیریت پروژه"
               }
             },
             {
@@ -2527,8 +2142,26 @@
           "h": {
             "en": "2.6 Resources Performance Domain"
           },
-          "p": [
-            "The Resources performance domain refers to how effectively and efficiently a project team plans for and utilizes its available resources. This performance domain encompasses both human resources (the project team itself) and physical or virtual resources (equipment, materials, supplies, facilities, infrastructure, software, testing environments, licenses, services, information, or documents). The Resources performance domain also covers resource availability, utilization, and maintenance."
+          "blocks": [
+            {
+              "type": "p",
+              "text": {
+                "en": "The Resources performance domain refers to how effectively and efficiently a project team plans for and utilizes its available resources. This performance domain encompasses both human resources (the project team itself) and physical or virtual resources (equipment, materials, supplies, facilities, infrastructure, software, testing environments, licenses, services, information, or documents). The Resources performance domain also covers resource availability, utilization, and maintenance.",
+                "fa": "The Resources performance domain refers to how effectively and efficiently a project team plans for and utilizes its available resources. This performance domain encompasses both human resources (the project team itself) and physical or virtual resources (equipment, materials, supplies, facilities, infrastructure, software, testing environments, licenses, services, information, or documents). The Resources performance domain also covers resource availability, utilization, and maintenance."
+              }
+            },
+            {
+              "type": "img",
+              "src": "images/photo_5800759049203683764_y.jpg",
+              "alt": {
+                "en": "Project Management Software & structured steps",
+                "fa": "نرم‌افزار مدیریت پروژه و گام‌های ساختاریافته"
+              },
+              "caption": {
+                "en": "Project Management Software & structured steps",
+                "fa": "نرم‌افزار مدیریت پروژه و گام‌های ساختاریافته"
+              }
+            }
           ]
         },
         {
@@ -3255,42 +2888,15 @@
               "type": "p",
               "text": {
                 "en": "Tailoring is the deliberate adaptation of the project management approach, governance, processes, tools and life cycle to the specific context of the organization and the project. It is not the same as simply deleting processes.",
-                "fa": "سفارشی‌سازی یعنی تطبیق آگاهانه رویکرد مدیریت پروژه، حاکمیت، فرایندها، ابزارها و چرخه عمر با زمینه خاص سازمان و پروژه. این کار با حذف ساده فرایندها یکی نیست."
+                "fa": "سفارشی‌سازی یعنی انطباق آگاهانه و هدفمند رویکرد مدیریت پروژه، حاکمیت، فرایندها، روش‌ها، ابزارها و مستندات با شرایط واقعی یک پروژه. این کار با حذف سلیقه‌ای فرآیندها یکی نیست."
               }
             },
             {
               "type": "callout",
               "variant": "tip",
               "text": {
-                "en": "Tailoring is required because every project is unique. A one-size-fits-all methodology creates waste or gaps.",
-                "fa": "سفارشی‌سازی ضروری است چون هر پروژه منحصربه‌فرد است. روش‌شناسی یکسان برای همه یا اتلاف ایجاد می‌کند یا شکاف."
-              }
-            }
-          ]
-        },
-        {
-          "h": {
-            "en": "Guiding Principles for Tailoring Decisions",
-            "fa": "اصول راهنمای تصمیم‌گیری در سفارشی‌سازی"
-          },
-          "blocks": [
-            {
-              "type": "p",
-              "text": {
-                "en": "Decisions should be driven by value, risk, complexity, constraints, stakeholder needs and organizational culture. Keep what adds value; adapt or replace what does not.",
-                "fa": "تصمیم‌ها باید بر اساس ارزش، ریسک، پیچیدگی، محدودیت‌ها، نیاز ذی‌نفعان و فرهنگ سازمانی گرفته شوند. آنچه ارزش می‌افزاید را نگه دارید؛ آنچه نمی‌افزاید را تطبیق دهید یا جایگزین کنید."
-              }
-            },
-            {
-              "type": "img",
-              "src": "images/photo_5800759049203683765_y.jpg",
-              "alt": {
-                "en": "Tailoring decision considerations",
-                "fa": "ملاحظات تصمیم‌گیری در سفارشی‌سازی"
-              },
-              "caption": {
-                "en": "Tailoring decision considerations",
-                "fa": "ملاحظات تصمیم‌گیری در سفارشی‌سازی"
+                "en": "A one-size-fits-all methodology creates either waste or gaps. The right approach is usually “just enough” formality — not too light and not bureaucratic.",
+                "fa": "روش‌شناسی یکسان برای همه یا اتلاف ایجاد می‌کند یا شکاف. رویکرد مناسب معمولاً «به‌اندازه کافی» رسمی است."
               }
             }
           ]
@@ -3305,33 +2911,33 @@
               "type": "ul",
               "items": [
                 {
-                  "en": "Select the initial development approach",
-                  "fa": "انتخاب رویکرد اولیه توسعه"
+                  "en": "1. Select the initial development approach",
+                  "fa": "۱. انتخاب رویکرد اولیه توسعه"
                 },
                 {
-                  "en": "Tailor at the organizational level",
-                  "fa": "سفارشی‌سازی در سطح سازمان"
+                  "en": "2. Tailor at the organizational level",
+                  "fa": "۲. سفارشی‌سازی در سطح سازمان"
                 },
                 {
-                  "en": "Tailor at the project level",
-                  "fa": "سفارشی‌سازی در سطح پروژه"
+                  "en": "3. Tailor at the project level",
+                  "fa": "۳. سفارشی‌سازی در سطح پروژه"
                 },
                 {
-                  "en": "Improve continuously",
-                  "fa": "بهبود مستمر"
+                  "en": "4. Improve continuously",
+                  "fa": "۴. بهبود مستمر"
                 }
               ]
             },
             {
               "type": "img",
-              "src": "images/photo_5800759049203683766_y.jpg",
+              "src": "images/photo_5800759049203683765_y.jpg",
               "alt": {
-                "en": "Four-step tailoring process",
-                "fa": "فرآیند چهار مرحله‌ای سفارشی‌سازی"
+                "en": "Figure – Human-in-the-Loop workflow (AI proposes, human reviews and decides)",
+                "fa": "شکل – جریان کار انسان در حلقه (هوش مصنوعی پیشنهاد می‌دهد، انسان بازبینی و تصمیم می‌گیرد)"
               },
               "caption": {
-                "en": "Four-step tailoring process",
-                "fa": "فرآیند چهار مرحله‌ای سفارشی‌سازی"
+                "en": "Figure – Human-in-the-Loop workflow (AI proposes, human reviews and decides)",
+                "fa": "شکل – جریان کار انسان در حلقه (هوش مصنوعی پیشنهاد می‌دهد، انسان بازبینی و تصمیم می‌گیرد)"
               }
             }
           ]
@@ -3347,7 +2953,7 @@
               "items": [
                 {
                   "en": "Project governance structure and decision rights",
-                  "fa": "ساختار حاکمیت پروژه و حدود اختیار"
+                  "fa": "ساختار حاکمیت و حدود اختیار"
                 },
                 {
                   "en": "Life cycle and development approach",
@@ -3362,60 +2968,41 @@
                   "fa": "ابزارها، تکنیک‌ها و مصنوعات"
                 },
                 {
-                  "en": "Roles and responsibilities",
-                  "fa": "نقش‌ها و مسئولیت‌ها"
-                },
-                {
-                  "en": "Reporting cadence and metrics",
-                  "fa": "ریتم گزارش‌دهی و شاخص‌ها"
+                  "en": "Roles, reporting cadence and metrics",
+                  "fa": "نقش‌ها، ریتم گزارش‌دهی و شاخص‌ها"
                 }
               ]
             },
             {
               "type": "img",
-              "src": "images/photo_5800759049203683767_y.jpg",
+              "src": "images/photo_5800759049203683768_y.jpg",
               "alt": {
-                "en": "Elements that can be tailored",
-                "fa": "عناصر قابل سفارشی‌سازی"
+                "en": "Figure – Models, Methods & Artifacts as options for enabling outcomes",
+                "fa": "شکل – مدل‌ها، روش‌ها و مصنوعات به‌عنوان گزینه‌های ایجاد نتیجه"
               },
               "caption": {
-                "en": "Elements that can be tailored",
-                "fa": "عناصر قابل سفارشی‌سازی"
-              }
-            },
-            {
-              "type": "callout",
-              "variant": "tip",
-              "text": {
-                "en": "Document the tailoring decisions and the rationale. This creates organizational learning and helps future projects start from a better baseline.",
-                "fa": "تصمیم‌های سفارشی‌سازی و منطق آن‌ها را مستند کنید. این کار یادگیری سازمانی ایجاد می‌کند و پروژه‌های بعدی را از نقطه شروع بهتری آغاز می‌کند."
+                "en": "Figure – Models, Methods & Artifacts as options for enabling outcomes",
+                "fa": "شکل – مدل‌ها، روش‌ها و مصنوعات به‌عنوان گزینه‌های ایجاد نتیجه"
               }
             }
           ]
         },
         {
           "h": {
-            "en": "Organizational vs Project-level Tailoring",
-            "fa": "سفارشی‌سازی سازمانی در مقابل پروژه‌ای"
+            "en": "Upgrade / Tailoring Process Example",
+            "fa": "مثال گام‌های فرآیند ارتقا / سفارشی‌سازی"
           },
           "blocks": [
             {
-              "type": "p",
-              "text": {
-                "en": "Organizational tailoring creates the standard framework, templates and governance model. Project-level tailoring adapts that framework to the unique needs of the individual project while staying inside the allowed boundaries.",
-                "fa": "سفارشی‌سازی سازمانی چارچوب استاندارد، قالب‌ها و مدل حاکمیت را می‌سازد. سفارشی‌سازی پروژه‌ای آن چارچوب را با نیازهای منحصربه‌فرد پروژه تطبیق می‌دهد و در محدوده مجاز باقی می‌ماند."
-              }
-            },
-            {
               "type": "img",
-              "src": "images/photo_5800759049203683768_y.jpg",
+              "src": "images/photo_5800759049203683769_y.jpg",
               "alt": {
-                "en": "Organizational framework vs project-specific adaptation",
-                "fa": "چارچوب سازمانی در مقابل تطبیق پروژه‌محور"
+                "en": "Figure – Upgrade Process Steps for Network Modernization",
+                "fa": "شکل – گام‌های فرآیند ارتقا برای نوسازی شبکه"
               },
               "caption": {
-                "en": "Organizational framework vs project-specific adaptation",
-                "fa": "چارچوب سازمانی در مقابل تطبیق پروژه‌محور"
+                "en": "Figure – Upgrade Process Steps for Network Modernization",
+                "fa": "شکل – گام‌های فرآیند ارتقا برای نوسازی شبکه"
               }
             }
           ]
