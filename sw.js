@@ -1,4 +1,4 @@
-const V = 'pars-academy-v9';
+const V = 'pars-academy-v10';
 const SHELL = ['./', 'index.html', 'css/styles.css', 'js/app.js', 'js/i18n.js', 'data/pmbok8.json', 'manifest.webmanifest', 'icons/logo.jpg', 'fonts/Estedad.woff2'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(V).then(c => c.addAll(SHELL))); self.skipWaiting(); });
 self.addEventListener('activate', e => {
