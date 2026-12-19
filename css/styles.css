@@ -128,7 +128,16 @@ textarea{width:100%;min-height:200px;border:1.5px solid #cbd5e4;border-radius:14
 textarea:focus{outline:2px solid #4b9bff}
 .read h3{margin:26px 0 6px;font-size:21px;color:var(--navy)}
 .read p{font-size:18px;line-height:1.85;margin:0 0 12px;max-width:760px}
+.read figure.read-img{margin:18px 0 22px;max-width:820px}
+.read figure.read-img img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line);background:#f8fafc;box-shadow:0 4px 14px rgba(15,23,42,.06)}
+.read figure.read-img figcaption{margin-top:8px;font-size:14px;color:var(--mute);line-height:1.5;text-align:center}
+.read .callout{background:#f0f7ff;border:1px solid #c7e0ff;border-radius:12px;padding:14px 16px;margin:14px 0;font-size:16px;line-height:1.7;max-width:760px}
+.read .callout.warn{background:#fff8e6;border-color:#f3dd9a}
+.read .callout.tip{background:#e8f7ed;border-color:#b6e3c3}
+.read ul,.read ol{margin:8px 0 14px 1.2em;padding:0;max-width:760px;font-size:17px;line-height:1.75}
+.read li{margin-bottom:6px}
 .actions{display:flex;gap:12px;margin-top:22px;flex-wrap:wrap}
+
 .note{background:#fff8e6;border:1px solid #f3dd9a;padding:12px 16px;border-radius:12px;margin-top:14px;font-size:14px}
 .good{background:#e8f7ed;border-color:#b6e3c3}
 

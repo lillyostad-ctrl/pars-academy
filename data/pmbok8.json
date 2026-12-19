@@ -37,29 +37,136 @@
           "h": {
             "en": "3.1 The Project Management Mindset"
           },
-          "p": [
-            "Project management is much more than a collection of performance domains, processes, and methods; it represents a mindset, sometimes referred to as a \"growth mindset,\" that is fundamental for executing strategy, fostering adaptability, driving change, and generating value. A mindset is a set of beliefs, ways of thinking, and habits that make sense of the behaviors and views of others as well as a way to interpret and deal with various situations. The project management mindset is described by three dimensions and six principles that guide the practice of project management mechanics.",
-            "The project management mindset is composed of three dimensions: proactive, ownership, and value-driven. This integrated mindset is essential in today's complex and rapidly changing business environment that should balance diverse customer needs and consider the increasing need for--and importance of--sustainability. Figure 3-1 provides an overview of the relationships among these dimensions and the correlation with the project management principles described in this section.",
-            "Embed Quality Into Processes and Deliverables",
-            "Be an Accountable Leader Build an Empowered Culture",
-            "Integrate Sustainability Within All Project Areas",
-            "Being proactive is a key habit that shapes effective project management and drives the team toward achieving strategic objectives. The proactive mindset in project management emphasizes systems thinking and appropriate levels of planning to help ensure that target quality thresholds are embedded within every phase of the project. The proactive mindset integrates the project management principles of Adopt a Holistic View and Embed Quality Into Processes and Deliverables, fostering a culture of continuous improvement and forward-thinking action (see Section 3.2 for details on the project management principles). The mindset enables project managers to anticipate challenges, address them promptly, and align processes with evolving project and stakeholder needs, thereby enhancing overall project resilience and success.",
-            "The ownership dimension focuses on the accountability of leaders and the development of a highperformance team culture. This dimension integrates the principles of Be an Accountable Leader and Build an Empowered Culture, ensuring that leadership is not just about making decisions but also about fostering a culture of accountability and collaboration. This mindset supports the development of strong, self-reliant teams that drive project success through shared ownership and commitment.",
-            "The value-driven dimension emphasizes delivering maximum value by seamlessly integrating sustainability throughout the project life cycle. This dimension incorporates the principles of Focus on Value and Integrate Sustainability Within All Project Areas. By aligning projects with organizational strategic objectives and emphasizing contributions to the broader community and the environment (i.e., achieving the triple bottom line of people, profit, and planet), this dimension helps ensure that project outcomes are both impactful and sustainable. Ultimately, the value-driven dimension promotes a balance between achieving measurable success and advancing broader sustainability goals.",
-            "By integrating the proactive, ownership, and value-driven mindset dimensions, organizations can create a solid framework for achieving exceptional project results. This holistic approach helps ensure that projects are planned and executed in a manner intended to meet or exceed target business objectives (proactive), lead with accountability and empowerment (ownership), and drive projects forward with a focus on value and sustainability (value-driven). Together, these dimensions enable organizations to deliver projects that not only drive the execution of an organization's strategy, but are also socially responsible and environmentally sustainable."
+          "blocks": [
+            {
+              "type": "p",
+              "text": {
+                "en": "Project management is much more than a collection of performance domains, processes, and methods; it represents a mindset, sometimes referred to as a \"growth mindset,\" that is fundamental for executing strategy, fostering adaptability, driving change, and generating value. A mindset is a set of beliefs, ways of thinking, and habits that make sense of the behaviors and views of others as well as a way to interpret and deal with various situations. The project management mindset is described by three dimensions and six principles that guide the practice of project management mechanics."
+              }
+            },
+            {
+              "type": "p",
+              "text": {
+                "en": "The project management mindset is composed of three dimensions: proactive, ownership, and value-driven. This integrated mindset is essential in today's complex and rapidly changing business environment that should balance diverse customer needs and consider the increasing need for--and importance of--sustainability. Figure 3-1 provides an overview of the relationships among these dimensions and the correlation with the project management principles described in this section."
+              }
+            },
+            {
+              "type": "img",
+              "src": "images/photo_5800759049203683747_y.jpg",
+              "alt": {
+                "en": "Project management mindset and principles overview",
+                "fa": "نمای کلی ذهنیت و اصول مدیریت پروژه"
+              },
+              "caption": {
+                "en": "Figure – Project Management Mindset dimensions and principles (PMBOK® 8)",
+                "fa": "شکل – ابعاد ذهنیت مدیریت پروژه و اصول (PMBOK® 8)"
+              }
+            },
+            {
+              "type": "p",
+              "text": {
+                "en": "Embed Quality Into Processes and Deliverables"
+              }
+            },
+            {
+              "type": "p",
+              "text": {
+                "en": "Be an Accountable Leader Build an Empowered Culture"
+              }
+            },
+            {
+              "type": "p",
+              "text": {
+                "en": "Integrate Sustainability Within All Project Areas"
+              }
+            },
+            {
+              "type": "p",
+              "text": {
+                "en": "Being proactive is a key habit that shapes effective project management and drives the team toward achieving strategic objectives. The proactive mindset in project management emphasizes systems thinking and appropriate levels of planning to help ensure that target quality thresholds are embedded within every phase of the project. The proactive mindset integrates the project management principles of Adopt a Holistic View and Embed Quality Into Processes and Deliverables, fostering a culture of continuous improvement and forward-thinking action (see Section 3.2 for details on the project management principles). The mindset enables project managers to anticipate challenges, address them promptly, and align processes with evolving project and stakeholder needs, thereby enhancing overall project resilience and success."
+              }
+            },
+            {
+              "type": "p",
+              "text": {
+                "en": "The ownership dimension focuses on the accountability of leaders and the development of a highperformance team culture. This dimension integrates the principles of Be an Accountable Leader and Build an Empowered Culture, ensuring that leadership is not just about making decisions but also about fostering a culture of accountability and collaboration. This mindset supports the development of strong, self-reliant teams that drive project success through shared ownership and commitment."
+              }
+            },
+            {
+              "type": "p",
+              "text": {
+                "en": "The value-driven dimension emphasizes delivering maximum value by seamlessly integrating sustainability throughout the project life cycle. This dimension incorporates the principles of Focus on Value and Integrate Sustainability Within All Project Areas. By aligning projects with organizational strategic objectives and emphasizing contributions to the broader community and the environment (i.e., achieving the triple bottom line of people, profit, and planet), this dimension helps ensure that project outcomes are both impactful and sustainable. Ultimately, the value-driven dimension promotes a balance between achieving measurable success and advancing broader sustainability goals."
+              }
+            },
+            {
+              "type": "p",
+              "text": {
+                "en": "By integrating the proactive, ownership, and value-driven mindset dimensions, organizations can create a solid framework for achieving exceptional project results. This holistic approach helps ensure that projects are planned and executed in a manner intended to meet or exceed target business objectives (proactive), lead with accountability and empowerment (ownership), and drive projects forward with a focus on value and sustainability (value-driven). Together, these dimensions enable organizations to deliver projects that not only drive the execution of an organization's strategy, but are also socially responsible and environmentally sustainable."
+              }
+            },
+            {
+              "type": "callout",
+              "variant": "tip",
+              "text": {
+                "en": "Tip: The three dimensions (proactive, ownership, value-driven) work together. Practice spotting which dimension is strongest in your current project.",
+                "fa": "نکته: سه بعد (پیش‌فعال، مالکیت، ارزش‌محور) با هم کار می‌کنند. تمرین کنید کدام بعد در پروژه فعلی‌تان قوی‌تر است."
+              }
+            }
           ]
         },
         {
           "h": {
             "en": "3.2 Principles and Performance Domains"
           },
-          "p": [
-            "Performance domains are designed to enable the practical application of project management principles and ensure this mindset is translated into effective practices and outcomes. These performance domains represent the mechanics of project management, including the knowledge, processes, and methods that are essential for effective project delivery.",
-            "The project management performance domains include Governance, Scope (including quality), Schedule, Finance, Stakeholders, Resources, and Risk. These performance domains are described in detail in A Guide to the Project Management Body of Knowledge (PMBOK",
-            "• Guide) [2].",
-            "Each performance domain plays an important role in operationalizing project management principles by providing a structured approach to managing various aspects of a project. Conversely, the project management principles serve as the foundation of the performance domains.",
-            "While all the principles relate to all performance domains, some are connected more strongly than others. For instance, the Adopt a Holistic View principle is supported by all performance domains, which",
-            "helps ensure that all project aspects are considered and aligned. The Embed Quality Into Processes and Deliverables and Focus on Value principles are primarily addressed within the Governance, Scope, Risk, Schedule, Finance, and Stakeholders performance domains, ensuring the deliverables genuinely help drive realization of the project's target business objectives. The Be an Accountable Leader principle intersects with the Governance, Stakeholders, and Risk performance domains, highlighting the importance of leadership in project success. Finally, the Integrate Sustainability Within All Project Areas and Build an Empowered Culture principles are relevant across all performance domains."
+          "blocks": [
+            {
+              "type": "p",
+              "text": {
+                "en": "Performance domains are designed to enable the practical application of project management principles and ensure this mindset is translated into effective practices and outcomes. These performance domains represent the mechanics of project management, including the knowledge, processes, and methods that are essential for effective project delivery."
+              }
+            },
+            {
+              "type": "p",
+              "text": {
+                "en": "The project management performance domains include Governance, Scope (including quality), Schedule, Finance, Stakeholders, Resources, and Risk. These performance domains are described in detail in A Guide to the Project Management Body of Knowledge (PMBOK"
+              }
+            },
+            {
+              "type": "img",
+              "src": "images/photo_5800759049203683748_y.jpg",
+              "alt": {
+                "en": "Principles and Performance Domains relationship",
+                "fa": "رابطه اصول و حوزه‌های عملکرد"
+              },
+              "caption": {
+                "en": "Figure – How principles map to performance domains",
+                "fa": "شکل – نگاشت اصول به حوزه‌های عملکرد"
+              }
+            },
+            {
+              "type": "p",
+              "text": {
+                "en": "• Guide) [2]."
+              }
+            },
+            {
+              "type": "p",
+              "text": {
+                "en": "Each performance domain plays an important role in operationalizing project management principles by providing a structured approach to managing various aspects of a project. Conversely, the project management principles serve as the foundation of the performance domains."
+              }
+            },
+            {
+              "type": "p",
+              "text": {
+                "en": "While all the principles relate to all performance domains, some are connected more strongly than others. For instance, the Adopt a Holistic View principle is supported by all performance domains, which"
+              }
+            },
+            {
+              "type": "p",
+              "text": {
+                "en": "helps ensure that all project aspects are considered and aligned. The Embed Quality Into Processes and Deliverables and Focus on Value principles are primarily addressed within the Governance, Scope, Risk, Schedule, Finance, and Stakeholders performance domains, ensuring the deliverables genuinely help drive realization of the project's target business objectives. The Be an Accountable Leader principle intersects with the Governance, Stakeholders, and Risk performance domains, highlighting the importance of leadership in project success. Finally, the Integrate Sustainability Within All Project Areas and Build an Empowered Culture principles are relevant across all performance domains."
+              }
+            }
           ]
         },
         {
@@ -86,8 +193,25 @@
           "h": {
             "en": "3.3.2 Principle in Action"
           },
-          "p": [
-            "To provide an example of this principle in action, consider a nonprofit, nongovernmental organization (NGO) that is launching a project to promote public health practices in a local community, supported by a dedicated volunteer team. Following a conventional, narrowly focused approach, the focus is on creating educational materials and then organizing events. However, midway through the project, the NGO learns of a local government initiative with similar goals, offering a funding grant for aligned efforts. Recognizing the potential for greater impact, the team adapts their communications to align with the government initiative, qualifying for the grant. While this introduces stricter policy and communication constraints, the project now has more resources and broader reach, enabling the NGO to make a more significant and lasting impact on public health in the community."
+          "blocks": [
+            {
+              "type": "p",
+              "text": {
+                "en": "To provide an example of this principle in action, consider a nonprofit, nongovernmental organization (NGO) that is launching a project to promote public health practices in a local community, supported by a dedicated volunteer team. Following a conventional, narrowly focused approach, the focus is on creating educational materials and then organizing events. However, midway through the project, the NGO learns of a local government initiative with similar goals, offering a funding grant for aligned efforts. Recognizing the potential for greater impact, the team adapts their communications to align with the government initiative, qualifying for the grant. While this introduces stricter policy and communication constraints, the project now has more resources and broader reach, enabling the NGO to make a more significant and lasting impact on public health in the community."
+              }
+            },
+            {
+              "type": "img",
+              "src": "images/photo_5800759049203683749_y.jpg",
+              "alt": {
+                "en": "Supporting illustration",
+                "fa": "تصویر آموزشی مرتبط"
+              },
+              "caption": {
+                "en": "Supporting figure from the chapter materials",
+                "fa": "شکل پشتیبان از مطالب فصل"
+              }
+            }
           ]
         },
         {
@@ -109,19 +233,91 @@
           "h": {
             "en": "3.4 Focus on Value"
           },
-          "p": [
-            "Value, also referred to as project value, is the ultimate success indicator and driver of projects. Value can be described and assessed using either measurable metrics, such as return on investment, or qualitative observations such as testimonials and societal benefits. Value represents the overall worth of the project outcomes and the net benefits to stakeholders (see Figure 3-3). This value encompasses the deliverables and their related outcomes, particularly from the perspective of key stakeholders. Value can be expressed in various ways, such as financial contributions to the sponsoring or receiving organization, social benefits, or the customer's perceived benefits from the project result. Regardless of their form, all projects exist to pursue target organizational objectives that are worth more than what is invested in pursuit of those objectives--often significantly more than what might be available via alternative investment options.",
-            "Project justification and organizational strategy, often detailed in a business case, provide the project team with the necessary information to make decisions that meet or exceed the intended business value. Desired outcomes should be clearly described, iteratively assessed, and updated throughout the project life cycle using quality gates, feedback loops, and regular reviews. The project team should adapt to changes and continuously evaluate alignment with the desired outputs, baselines,",
-            "Continually evaluate and adjust project alignment to business objectives and intended benefts and value.",
-            "Value per unit of investment is the ultimate indicator of project success.",
-            "Value can be realized throughout the project, at the end of the project, or following project completion.~~",
-            "Value, and the benefts that contribute to it, can be defned in quantitative and/or qualitative terms.",
-            "Project teams focus on outcomes that maximize value creation and meet or exceed target business objectives.",
-            "Project teams evaluate progress and adapt to maximize the expected value.",
-            "business case, and intended outcomes. If misalignment persists or the project is unlikely to deliver the intended value, it may be best to terminate the effort.",
-            "A focus on value aims to maximize the return on project investments for the customer, performing organization, and/or other stakeholders. This effort involves delivering the required functionality and quality by optimizing workflows with acceptable risk exposure, using minimal necessary resources, and avoiding unnecessary rework and other types of waste. In adaptive projects without a fixed scope, the project team collaborates with the customer to determine which features are worth the investment in both time and money.",
-            "The value contribution of project work can be short term or long term and may be intertwined with operational activities, making it challenging to isolate. When a project is part of a program, evaluating value at the program level is necessary to properly direct the project. The project value provides key data for portfolio management so that decisions can be made on which projects to select or continue based on their value contribution. A reliable evaluation of value should consider the entire context and life cycle of the project as well as its expected payback period, which may extend well beyond project closeout.",
-            "3.4.1Project Impact Shifting focus from deliverables to intended outcomes allows project teams to deliver on the project's vision or purpose, rather than merely creating a specific deliverable. While a deliverable may support the intended project outcome, it may not fully achieve the project's vision or purpose. For example, customers may want specific software because they believe it will resolve their business need for higher productivity. The software is the output of the project, but it does not enable productivity by itself. Adding a new deliverable, such as training in the use of the software, can enable a higher-value outcome. If the project's output fails to enable the desired productivity, then the value proposition of the project is undermined and may even become more harmful than helpful, given the investment in time and resources. Therefore, project teams, stakeholders, and in particular, team members, should understand both the deliverable and the intended outcome from the deliverable."
+          "blocks": [
+            {
+              "type": "p",
+              "text": {
+                "en": "Value, also referred to as project value, is the ultimate success indicator and driver of projects. Value can be described and assessed using either measurable metrics, such as return on investment, or qualitative observations such as testimonials and societal benefits. Value represents the overall worth of the project outcomes and the net benefits to stakeholders (see Figure 3-3). This value encompasses the deliverables and their related outcomes, particularly from the perspective of key stakeholders. Value can be expressed in various ways, such as financial contributions to the sponsoring or receiving organization, social benefits, or the customer's perceived benefits from the project result. Regardless of their form, all projects exist to pursue target organizational objectives that are worth more than what is invested in pursuit of those objectives--often significantly more than what might be available via alternative investment options."
+              }
+            },
+            {
+              "type": "img",
+              "src": "images/photo_5800759049203683750_y.jpg",
+              "alt": {
+                "en": "Supporting illustration",
+                "fa": "تصویر آموزشی مرتبط"
+              },
+              "caption": {
+                "en": "Supporting figure from the chapter materials",
+                "fa": "شکل پشتیبان از مطالب فصل"
+              }
+            },
+            {
+              "type": "p",
+              "text": {
+                "en": "Project justification and organizational strategy, often detailed in a business case, provide the project team with the necessary information to make decisions that meet or exceed the intended business value. Desired outcomes should be clearly described, iteratively assessed, and updated throughout the project life cycle using quality gates, feedback loops, and regular reviews. The project team should adapt to changes and continuously evaluate alignment with the desired outputs, baselines,"
+              }
+            },
+            {
+              "type": "p",
+              "text": {
+                "en": "Continually evaluate and adjust project alignment to business objectives and intended benefts and value."
+              }
+            },
+            {
+              "type": "p",
+              "text": {
+                "en": "Value per unit of investment is the ultimate indicator of project success."
+              }
+            },
+            {
+              "type": "p",
+              "text": {
+                "en": "Value can be realized throughout the project, at the end of the project, or following project completion.~~"
+              }
+            },
+            {
+              "type": "p",
+              "text": {
+                "en": "Value, and the benefts that contribute to it, can be defned in quantitative and/or qualitative terms."
+              }
+            },
+            {
+              "type": "p",
+              "text": {
+                "en": "Project teams focus on outcomes that maximize value creation and meet or exceed target business objectives."
+              }
+            },
+            {
+              "type": "p",
+              "text": {
+                "en": "Project teams evaluate progress and adapt to maximize the expected value."
+              }
+            },
+            {
+              "type": "p",
+              "text": {
+                "en": "business case, and intended outcomes. If misalignment persists or the project is unlikely to deliver the intended value, it may be best to terminate the effort."
+              }
+            },
+            {
+              "type": "p",
+              "text": {
+                "en": "A focus on value aims to maximize the return on project investments for the customer, performing organization, and/or other stakeholders. This effort involves delivering the required functionality and quality by optimizing workflows with acceptable risk exposure, using minimal necessary resources, and avoiding unnecessary rework and other types of waste. In adaptive projects without a fixed scope, the project team collaborates with the customer to determine which features are worth the investment in both time and money."
+              }
+            },
+            {
+              "type": "p",
+              "text": {
+                "en": "The value contribution of project work can be short term or long term and may be intertwined with operational activities, making it challenging to isolate. When a project is part of a program, evaluating value at the program level is necessary to properly direct the project. The project value provides key data for portfolio management so that decisions can be made on which projects to select or continue based on their value contribution. A reliable evaluation of value should consider the entire context and life cycle of the project as well as its expected payback period, which may extend well beyond project closeout."
+              }
+            },
+            {
+              "type": "p",
+              "text": {
+                "en": "3.4.1Project Impact Shifting focus from deliverables to intended outcomes allows project teams to deliver on the project's vision or purpose, rather than merely creating a specific deliverable. While a deliverable may support the intended project outcome, it may not fully achieve the project's vision or purpose. For example, customers may want specific software because they believe it will resolve their business need for higher productivity. The software is the output of the project, but it does not enable productivity by itself. Adding a new deliverable, such as training in the use of the software, can enable a higher-value outcome. If the project's output fails to enable the desired productivity, then the value proposition of the project is undermined and may even become more harmful than helpful, given the investment in time and resources. Therefore, project teams, stakeholders, and in particular, team members, should understand both the deliverable and the intended outcome from the deliverable."
+              }
+            }
           ]
         },
         {
@@ -151,25 +347,127 @@
           "h": {
             "en": "3.5 Embed Quality Into Processes and Deliverables"
           },
-          "p": [
-            "Quality is the degree to which a set of inherent characteristics of a project deliverable or process helps to meet or exceed the project's target objectives. Embedding quality includes the ability to satisfy customers and stakeholders' stated or implied needs as a matter of course, at or above target levels of efficiency (see Figure 3-4). The quality of the deliverable and the processes used to achieve it are measured by conformance to acceptance criteria, the definition of done (DoD), fitness for use, and overall efficiency. While quality thresholds typically address scope specifications, they can also apply to schedule and cost, especially for projects where the value proposition may be highly sensitive to those factors. Adopting a continuous improvement mindset optimizes processes, boosts efficiency, and enhances maturity growth for the whole organization, leading to better project outcomes and overall organizational success for present and future endeavors.",
-            "Foundational to embedding target quality thresholds is continuous improvement and waste elimination. These practices enable project teams to refine their processes, optimize resource utilization, and deliver outcomes that meet or exceed target objectives. Continuous improvement allows teams to proactively identify and address areas for enhancement in both deliverables and workflows, while waste elimination streamlines processes, conserving resources and improving performance. Quality spans several dimensions that apply to both deliverables and processes, including but not limited to the following:",
-            "• Performance. Do the deliverables or processes function as intended by the project team and other stakeholders?",
-            "• Conformity. Are the deliverables and processes aligned with specifications and fit for use?",
-            "• Reliability. Do the deliverables and processes maintain the consistency necessary to meet or exceed desired outcomes?",
-            "Embed Quality Into Processes and Deliverables",
-            "Embed quality into processes and deliverables to maintain a consistent focus on achieving target quality thresholds. This emphasis on quality helps to ensure outcomes that meet project objectives and align with the needs, requirements, and acceptance criteria set by relevant stakeholders.~",
-            "Project quality entails satisfying relevant stakeholders' expectations and fulflling project and product requirements.",
-            "Quality focuses on meeting acceptance criteria for deliverables.",
-            "Project quality entails ensuring project processes are appropriate and as effective as possible.",
-            "• Resilience. Can the deliverables and supporting processes cope with unforeseen failures and recover quickly?",
-            "• Satisfaction. Do the deliverables and processes elicit valuable feedback from customers and/or end users, including usability and user experience?",
-            "• Uniformity. Do the deliverables and processes demonstrate parity across similar outputs or workflows?",
-            "• Efficiency. Are the deliverables and processes optimized to produce the greatest output with the least input?",
-            "• Sustainability. Do the deliverables and processes contribute positively to economic, social, and environmental outcomes?",
-            "• Compliance. Do the deliverables and processes comply with regulatory requirements and relevant industry standards, as well as organizational standards?",
-            "Project teams measure quality using metrics and acceptance criteria based on project specifications. A specification is an attribute that is necessary to be present in a project deliverable to help meet or exceed a target objective. Quality is linked to the product acceptance criteria, as described in the project charter, statement of work (SOW), or other key documents. In some projects, as the project evolves through experimentation, these criteria should be regularly updated and refined. Ensuring these criteria are validated during the acceptance process is essential to meeting project objectives and delivering a successful product.",
-            "Quality is also relevant to the project approaches and activities used to produce the project's deliverables. Project teams can pursue the target quality thresholds of both the project and the product by providing training, conducting inspections, and performing testing. Additionally, project activities and processes are evaluated through reviews and audits. Both approaches aim to identify and prevent errors and defects, thereby maintaining an accelerated flow of completed work while pursuing target quality thresholds."
+          "blocks": [
+            {
+              "type": "p",
+              "text": {
+                "en": "Quality is the degree to which a set of inherent characteristics of a project deliverable or process helps to meet or exceed the project's target objectives. Embedding quality includes the ability to satisfy customers and stakeholders' stated or implied needs as a matter of course, at or above target levels of efficiency (see Figure 3-4). The quality of the deliverable and the processes used to achieve it are measured by conformance to acceptance criteria, the definition of done (DoD), fitness for use, and overall efficiency. While quality thresholds typically address scope specifications, they can also apply to schedule and cost, especially for projects where the value proposition may be highly sensitive to those factors. Adopting a continuous improvement mindset optimizes processes, boosts efficiency, and enhances maturity growth for the whole organization, leading to better project outcomes and overall organizational success for present and future endeavors."
+              }
+            },
+            {
+              "type": "img",
+              "src": "images/photo_5800759049203683755_y.jpg",
+              "alt": {
+                "en": "Supporting illustration",
+                "fa": "تصویر آموزشی مرتبط"
+              },
+              "caption": {
+                "en": "Supporting figure from the chapter materials",
+                "fa": "شکل پشتیبان از مطالب فصل"
+              }
+            },
+            {
+              "type": "p",
+              "text": {
+                "en": "Foundational to embedding target quality thresholds is continuous improvement and waste elimination. These practices enable project teams to refine their processes, optimize resource utilization, and deliver outcomes that meet or exceed target objectives. Continuous improvement allows teams to proactively identify and address areas for enhancement in both deliverables and workflows, while waste elimination streamlines processes, conserving resources and improving performance. Quality spans several dimensions that apply to both deliverables and processes, including but not limited to the following:"
+              }
+            },
+            {
+              "type": "p",
+              "text": {
+                "en": "• Performance. Do the deliverables or processes function as intended by the project team and other stakeholders?"
+              }
+            },
+            {
+              "type": "p",
+              "text": {
+                "en": "• Conformity. Are the deliverables and processes aligned with specifications and fit for use?"
+              }
+            },
+            {
+              "type": "p",
+              "text": {
+                "en": "• Reliability. Do the deliverables and processes maintain the consistency necessary to meet or exceed desired outcomes?"
+              }
+            },
+            {
+              "type": "p",
+              "text": {
+                "en": "Embed Quality Into Processes and Deliverables"
+              }
+            },
+            {
+              "type": "p",
+              "text": {
+                "en": "Embed quality into processes and deliverables to maintain a consistent focus on achieving target quality thresholds. This emphasis on quality helps to ensure outcomes that meet project objectives and align with the needs, requirements, and acceptance criteria set by relevant stakeholders.~"
+              }
+            },
+            {
+              "type": "p",
+              "text": {
+                "en": "Project quality entails satisfying relevant stakeholders' expectations and fulflling project and product requirements."
+              }
+            },
+            {
+              "type": "p",
+              "text": {
+                "en": "Quality focuses on meeting acceptance criteria for deliverables."
+              }
+            },
+            {
+              "type": "p",
+              "text": {
+                "en": "Project quality entails ensuring project processes are appropriate and as effective as possible."
+              }
+            },
+            {
+              "type": "p",
+              "text": {
+                "en": "• Resilience. Can the deliverables and supporting processes cope with unforeseen failures and recover quickly?"
+              }
+            },
+            {
+              "type": "p",
+              "text": {
+                "en": "• Satisfaction. Do the deliverables and processes elicit valuable feedback from customers and/or end users, including usability and user experience?"
+              }
+            },
+            {
+              "type": "p",
+              "text": {
+                "en": "• Uniformity. Do the deliverables and processes demonstrate parity across similar outputs or workflows?"
+              }
+            },
+            {
+              "type": "p",
+              "text": {
+                "en": "• Efficiency. Are the deliverables and processes optimized to produce the greatest output with the least input?"
+              }
+            },
+            {
+              "type": "p",
+              "text": {
+                "en": "• Sustainability. Do the deliverables and processes contribute positively to economic, social, and environmental outcomes?"
+              }
+            },
+            {
+              "type": "p",
+              "text": {
+                "en": "• Compliance. Do the deliverables and processes comply with regulatory requirements and relevant industry standards, as well as organizational standards?"
+              }
+            },
+            {
+              "type": "p",
+              "text": {
+                "en": "Project teams measure quality using metrics and acceptance criteria based on project specifications. A specification is an attribute that is necessary to be present in a project deliverable to help meet or exceed a target objective. Quality is linked to the product acceptance criteria, as described in the project charter, statement of work (SOW), or other key documents. In some projects, as the project evolves through experimentation, these criteria should be regularly updated and refined. Ensuring these criteria are validated during the acceptance process is essential to meeting project objectives and delivering a successful product."
+              }
+            },
+            {
+              "type": "p",
+              "text": {
+                "en": "Quality is also relevant to the project approaches and activities used to produce the project's deliverables. Project teams can pursue the target quality thresholds of both the project and the product by providing training, conducting inspections, and performing testing. Additionally, project activities and processes are evaluated through reviews and audits. Both approaches aim to identify and prevent errors and defects, thereby maintaining an accelerated flow of completed work while pursuing target quality thresholds."
+              }
+            }
           ]
         },
         {
