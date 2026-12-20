@@ -42,34 +42,35 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': 
 const t = k => STR[S.lang][k] ?? k;
 const L = o => (o == null ? '' : typeof o === 'string' ? o : o[S.lang] ?? o.en ?? Object.values(o)[0] ?? '');
 /** Render a single read section (backward-compatible with old {h,p} and new {h,blocks}). */
-function renderReadSection(s) {
-  const title = s.h ? `<h3 dir="auto">${esc(L(s.h))}</h3>` : '';
-  const blocks = Array.isArray(s.blocks) ? s.blocks : null;
-  if (blocks) {
-    return title + blocks.map(b => {
-      const type = b.type || (b.src ? 'img' : 'p');
-      if (type === 'img') {
-        const src = esc(b.src || '');
-        const alt = esc(L(b.alt || b.caption || ''));
-        const cap = L(b.caption || '');
-        return `<figure class="read-img"><img src="${src}" alt="${alt}" loading="lazy" decoding="async">${cap ? `<figcaption dir="auto">${esc(cap)}</figcaption>` : ''}</figure>`;
-      }
-      if (type === 'callout') {
-        const variant = b.variant ? ` ${esc(b.variant)}` : '';
-        return `<div class="callout${variant}" dir="auto">${esc(L(b.text || b))}</div>`;
-      }
-      if (type === 'ul' || type === 'ol') {
-        const tag = type;
-        const items = (b.items || []).map(it => `<li dir="auto">${esc(L(it))}</li>`).join('');
-        return `<${tag}>${items}</${tag}>`;
-      }
-      // default paragraph
-      return `<p dir="auto">${esc(L(b.text != null ? b.text : b))}</p>`;
-    }).join('');
+function renderBlock(b) {
+  const type = b.type || (b.src ? 'img' : 'p');
+  if (type === 'img') {
+    const src = esc(b.src || '');
+    const alt = esc(L(b.alt || b.caption || ''));
+    const cap = L(b.caption || '');
+    return `<figure class="read-img"><img src="${src}" alt="${alt}" loading="lazy" decoding="async">${cap ? `<figcaption dir="auto">${esc(cap)}</figcaption>` : ''}</figure>`;
   }
-  // legacy: h + p (string or array of strings)
-  const paras = (Array.isArray(s.p) ? s.p : [L(s.p)]).map(x => `<p dir="auto">${esc(x)}</p>`).join('');
-  return title + paras;
+  if (type === 'callout') {
+    const variant = b.variant ? ` ${esc(b.variant)}` : '';
+    return `<div class="callout${variant}" dir="auto">${esc(L(b.text || b))}</div>`;
+  }
+  if (type === 'ul' || type === 'ol') {
+    const tag = type;
+    const items = (b.items || []).map(it => `<li dir="auto">${esc(L(it))}</li>`).join('');
+    return `<${tag}>${items}</${tag}>`;
+  }
+  return `<p dir="auto">${esc(L(b.text != null ? b.text : b))}</p>`;
+}
+function renderReadSection(s) {
+  const titleText = L(s.h) || '';
+  const blocks = Array.isArray(s.blocks) ? s.blocks
+    : (Array.isArray(s.p) ? s.p.map(x => ({ type: 'p', text: x })) : (s.p ? [{ type: 'p', text: L(s.p) }] : []));
+  const body = blocks.map(renderBlock).join('');
+  // Expandable accordion: title is always visible; body expands on click
+  return `<details class="read-acc">
+    <summary class="read-sum" dir="auto"><span class="read-sum-t">${esc(titleText)}</span><span class="read-chev" aria-hidden="true"></span></summary>
+    <div class="read-body">${body}</div>
+  </details>`;
 }
 const nf = n => Number(n).toLocaleString(S.lang === 'fa' ? 'fa-IR' : 'en-US');
 const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
